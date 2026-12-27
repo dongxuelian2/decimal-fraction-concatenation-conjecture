@@ -738,6 +738,12 @@ It is also finite over the field of the two ratios in any
 matched pair of positions. The [change of scales](word-amplifications.md#scales)
 allows this even when the positional powers themselves are
 transcendental over the two amplification factors.
+If $|s_2|+|s_3|=o(S)$, [the joint locus is a surface](word-small-amplifications.md#result)
+over $F$. Thus the two ratios in every matched pair of weighted
+terms are algebraically independent over $F$. On a hypothetical
+curve the real place would determine both missing points, and
+[the two decimal primes](word-small-amplifications.md#finite)
+would force an additional one.
 
 On any unbounded sequence, over the decimal torus field $K$,
 the [three projections](word-sphere.md#result) to the numerator
