@@ -743,6 +743,16 @@ In DD the [two signs after this reduction](dd-shares.md#result)
 give finiteness for pairwise coprime denominators of arbitrary
 lengths, still under (V).
 
+For the [prime support of the numerator ratios](word-numerators.md#result)
+the genus-four curve gives a different restriction. In DD the
+product of distinct primes of the primitive numerator triple
+has logarithm $\gg m_1+m_2$. In A1 failure of such growth forces
+both projective points onto one decimal character, with
+$n_3\ge m_2+(s_2+s_3)-o(m_1+m_2)$ and both first numerators
+divisible by large powers of 10. In particular, fixing the prime
+support of **both** primitive triples gives finiteness in the
+two branches, with both common factors unrestricted.
+
 In degree one, a denominator ratio whose nondecimal prime
 support has logarithmic weight $o(m_1+m_2)$ must itself be
 [algebraic over the decimal powers](word-parameter.md#result).
