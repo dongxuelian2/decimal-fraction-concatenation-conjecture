@@ -760,7 +760,15 @@ divisible by large powers of 10. In particular, fixing the prime
 support of **both** primitive triples gives finiteness in the
 two branches, with both common factors unrestricted.
 
-In degree one, a denominator ratio whose nondecimal prime
+In degree one the [complete genus-one case](word-genus-one.md#result)
+is impossible in DD. In A1 it requires a curve defined over
+the small field after division of powers, with positive limits
+of all six normalized lengths and $m_3\le3g+o(m_1+m_2)$.
+The [descent](word-genus-one.md#descent) uses the divisor class
+of the denominator projection to control translations as well
+as the elliptic invariant.
+
+Also in degree one, a denominator ratio whose nondecimal prime
 support has logarithmic weight $o(m_1+m_2)$ must itself be
 [algebraic over the decimal powers](word-parameter.md#result).
 In DD the reason is that a rational curve with two individually
