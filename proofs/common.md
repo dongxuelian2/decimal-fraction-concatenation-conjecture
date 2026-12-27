@@ -668,7 +668,7 @@ For any fixed $(m_2, m_3)$, enumerating $b_2, b_3$, the divisors $b_1$ of $\math
 ---
 
 <a id="c12"></a>
-## C12. A common conic for DD and A1
+## C12. Three projections for DD and A1
 
 Assume $n_2+n_3>m_2+m_3$. Write $X=(10^{n_2+n_3},10^{n_3},1)^\top$,
 $a=(a_1,a_2,a_3)^\top$ and
@@ -722,9 +722,16 @@ by $m_1+m_2$. Apply the appropriate inequality to the largest
 length and use [C11](#c11) for the numerators.
 
 On any unbounded sequence, over the decimal torus field $K$,
-the two projective points are [algebraic over each other](word-dual.md#result).
-Adjoining either point gives the same transcendence degree as
-adjoining both. The [reverse implication](word-dual.md#local)
+the [three projections](word-sphere.md#result) to the numerator
+point, the denominator point and the normalized sphere point
+are all generically finite onto their images. Adjoining **any one**
+gives the same transcendence degree as adjoining all three.
+With the sphere point fixed the remaining equation defines
+a [line with three marked points](word-sphere.md#contacts).
+For moving sphere points, [a count of sections](word-sphere.md#count)
+and [the constant-coordinate case](word-sphere.md#circle)
+rule out a free line. For the other two projections the
+[denominator over the numerator](word-dual.md#local)
 uses a product of two logarithmic derivatives on the genus-four
 curve. For [the numerator over the denominators](word-curve.md#result)
 the three proofs use [specialization](word-specialization.md#result)
