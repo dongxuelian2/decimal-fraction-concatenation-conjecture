@@ -745,6 +745,21 @@ curve the real place would determine both missing points, and
 [the two decimal primes](word-small-amplifications.md#finite)
 would force an additional one.
 
+Whenever the weighted denominator point is generic on the
+plane over $F(L,N)$, let $\Delta_0=\Delta_{\mathrm{dec}}/
+\gcd(b_1,b_2,b_3)^2$. The [simple prime estimate](word-simple-primes.md#result)
+gives
+$$
+            \sum_{p\ne2,5,\ v_p(\Delta_0)=1}\log_{10}p
+                              \ge S-o(S).
+$$
+These primes are all $1\bmod 4$. The joint field has even
+degree over the denominator field and cannot be obtained by
+[adjoining the square root of a quadratic](word-quadratic-cover.md#result)
+in the three denominator terms over $F$. In the case of
+sublinear excesses a double cover must therefore have
+branch degree at least four.
+
 On any unbounded sequence, over the decimal torus field $K$,
 the [three projections](word-sphere.md#result) to the numerator
 point, the denominator point and the normalized sphere point
