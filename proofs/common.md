@@ -761,6 +761,16 @@ The proof uses [the first depth reduction](dd-shares.md#result),
 and [the two sign multiplicities](dd-shared-squares.md#even)
 at the remaining depth.
 
+In **A1** use the [gap power criterion](a1-gap-field.md#result)
+to test algebraicity over any chosen decimal powers including
+$10^g$. The shared integer $J$, either projective triple
+of **weighted word terms**, and the unit sphere point give
+equivalent tests. In particular if the shared primes have
+log weight $o(m_1+m_2)$, both words use just one divided
+gap power and [the orders at its two ends](a1-gap-field.md#thin)
+give $n_3\le m_1+m_2+o(m_1+m_2)$ and
+$m_1\le m_2+m_3+o(m_1+m_2)$.
+
 For the [prime support of the numerator ratios](word-numerators.md#result)
 the genus-four curve gives a different restriction. In DD the
 product of distinct primes of the primitive numerator triple
