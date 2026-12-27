@@ -688,6 +688,11 @@ For a moving conic, the same two-row minors control the
 
 ### Unconditional results
 
+* Fix the projective numerator point and the lengths of a
+  hypothetical lift. The [reverse projection](word-dual-differential.md#curve)
+  gives a smooth genus-four curve on the sphere. Its cubic
+  equation is $\sum_i B_i a_i/w_i=\alpha$ in the chart
+  $w_i=r_i/\mathcal R$.
 * [Uniform separation](word-separation.md#result) gives at most
   $10^{o(M)}$ projective numerator points at **each** denominator
   triple, with $M=m_1+m_2+m_3$. For large $M$ distinct points
@@ -717,11 +722,12 @@ by $m_1+m_2$. Apply the appropriate inequality to the largest
 length and use [C11](#c11) for the numerators.
 
 On any unbounded sequence, over the decimal torus field $K$,
-the numerator point $[a_1:a_2:a_3]$ is
-[algebraic over the denominator point](word-curve.md#result).
-Thus adjoining both projective points gives exactly the
-transcendence degree of $K(b_1/b_3,b_2/b_3)$ over $K$.
-The three proofs use [specialization](word-specialization.md#result)
+the two projective points are [algebraic over each other](word-dual.md#result).
+Adjoining either point gives the same transcendence degree as
+adjoining both. The [reverse implication](word-dual.md#local)
+uses a product of two logarithmic derivatives on the genus-four
+curve. For [the numerator over the denominators](word-curve.md#result)
+the three proofs use [specialization](word-specialization.md#result)
 in degree zero, [three parameters on a curve](word-curve.md#cost)
 in degree one and [a mixed derivative](word-conic.md#finite)
 in degree two.
