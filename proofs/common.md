@@ -773,6 +773,16 @@ factor from its values at roots on the unit circle.
 In [A1](a1-signed-ratio.md#quadratic) a quadratic for the
 third sphere coordinate forces the wrong sign.
 
+The [ratio of any two original fractions](word-fraction-ratio.md#criterion)
+is another equivalent test of algebraicity. In lowest terms
+$r_i/r_j=u/v$, the part of $\gcd(b_i,b_j)/C$ away from 2
+and 5 has **square** dividing $u^2+v^2$, where
+$C=\gcd(b_1,b_2,b_3)$. This
+[elementary divisibility](word-fraction-ratio.md#square)
+gives a [prime support bound](word-fraction-ratio.md#thin)
+under (V) for every pair in DD and the two adjacent pairs
+in A1.
+
 In **DD** the [shared prime bound](dd-shared-squares.md#result)
 gives, still under (V),
 $$
