@@ -759,6 +759,22 @@ lead to the same [rational graph](word-pair-rotation.md#result).
 There reducedness gives an integer in one orientation
 of the pair and a divisibility in the other.
 
+In either branch a [linear relation on the denominators](word-lines.md#result)
+with all three coefficients nonzero and algebraic over $K$
+forces both triples to be algebraic over $K$. In DD the
+[same conclusion](word-extra-parameters.md#apply) holds even
+when the coefficient field is enlarged by any finite list
+of parameters of height $O(S)$ with prime support of
+logarithmic weight $o(S)$, where $S=m_1+m_2$.
+In both branches [monotone weighted averages](word-lines.md#monotone)
+give the bound
+$$
+             S\ll 1+\sum_{p\ne2,5,\ v_p(Z)\ne0}\log_{10}p
+$$
+for each of the four ratios $Z$ obtained by taking a
+nonempty proper prefix or suffix of the denominator word
+with its positional powers retained and dividing by $\beta$.
+
 There is a [one-integer criterion](word-shares.md#result)
 for degree zero. Take the least common denominator of
 $\beta/(B_i b_i)$ for $i=1,2,3$, and discard factors of 2 and 5.
