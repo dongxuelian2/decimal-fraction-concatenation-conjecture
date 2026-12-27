@@ -748,7 +748,11 @@ prime factors have total log weight $o(m_1+m_2)$.
 The proof uses the affine surface $XYZ=XY+YZ+ZX$.
 In DD the [two signs after this reduction](dd-shares.md#result)
 give finiteness for pairwise coprime denominators of arbitrary
-lengths, still under (V).
+lengths, still under (V). More generally if the shared primes
+above have total log weight $o(m_1+m_2)$, the
+[dyadic weight calculation](dd-shared-weight.md#result)
+gives a single possible integer for $s_2+s_3$ from the limiting
+slope and $m_2+m_3$, and forces $n_2+n_3$ odd.
 
 For the [prime support of the numerator ratios](word-numerators.md#result)
 the genus-four curve gives a different restriction. In DD the
