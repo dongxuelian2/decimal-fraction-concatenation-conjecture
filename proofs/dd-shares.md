@@ -19,6 +19,10 @@ in DD. More generally in (1) one can allow arbitrary common
 factors and arbitrarily many distinct primes private to the
 three denominators.
 
+The [continuation at the shared depth](dd-shared-weight.md#result)
+and [the final sign comparison](dd-shared-squares.md#result)
+remove the second alternative in (1).
+
 The key arithmetic observation is that after specialization,
 the coefficient controlling the two-weight argument is
 $10^{m_3}b(0)/c$. Its dyadic depth can be any positive integer.

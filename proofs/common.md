@@ -746,13 +746,20 @@ The projective points are algebraic over $K$ if and only if this
 integer is algebraic over $K$. It suffices that its distinct
 prime factors have total log weight $o(m_1+m_2)$.
 The proof uses the affine surface $XYZ=XY+YZ+ZX$.
-In DD the [two signs after this reduction](dd-shares.md#result)
-give finiteness for pairwise coprime denominators of arbitrary
-lengths, still under (V). More generally if the shared primes
-above have total log weight $o(m_1+m_2)$, the
-[dyadic weight calculation](dd-shared-weight.md#result)
-gives a single possible integer for $s_2+s_3$ from the limiting
-slope and $m_2+m_3$, and forces $n_2+n_3$ odd.
+
+In **DD** the [shared prime bound](dd-shared-squares.md#result)
+gives, still under (V),
+$$
+       m_1+m_2\ll 1+\sum_{p\in\mathcal P}\log_{10}p ,
+$$
+where $\mathcal P$ consists of primes other than 2 and 5
+dividing two denominators after cancelling the common gcd
+of all three. Thus a fixed finite set of shared primes suffices
+for finiteness, with no restriction on the private primes.
+The proof uses [the first depth reduction](dd-shares.md#result),
+[descent in characteristic two](dd-shared-weight.md#descent)
+and [the two sign multiplicities](dd-shared-squares.md#even)
+at the remaining depth.
 
 For the [prime support of the numerator ratios](word-numerators.md#result)
 the genus-four curve gives a different restriction. In DD the

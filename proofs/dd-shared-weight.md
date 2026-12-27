@@ -4,6 +4,10 @@
 
 ## 1. The remaining depth in the share criterion
 
+This is an intermediate step toward the
+[bound for every dyadic depth](dd-shared-squares.md#result).
+The latter excludes the sequences considered here.
+
 Assume [(V)](window-torus.md#scope). Consider an unbounded
 sequence of DD lifts for which
 $\log\operatorname{rad} J=o(S)$ in the
