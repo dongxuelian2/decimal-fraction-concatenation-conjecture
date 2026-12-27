@@ -106,11 +106,12 @@ $$
 $$
 Otherwise (3) contradicts
 [the DD shared prime bound](dd-shared-squares.md#result).
-In **A1** we prove (4) for $(1,2)$ and $(2,3)$ below,
-and obtain a one-variable square condition for $(1,3)$.
-The [two dyadic tests](a1-outer-weights.md#result) then
-prove (4) for $(1,3)$ whenever $m_1\ge\epsilon S$
-for fixed $\epsilon>0$.
+In **A1** the same bound holds for **all three pairs**.
+We prove it for $(1,2)$ and $(2,3)$ below, and obtain
+a one-variable square condition for $(1,3)$.
+The [two dyadic tests](a1-outer-weights.md#result)
+and [the signs of the square root](a1-outer-poles.md#last)
+then prove (4) for $(1,3)$ as well.
 All these bounds are ineffective.
 
 In A1, assume $\mathfrak r(r_i/r_j)=o(S)$.
@@ -242,3 +243,6 @@ holds for the outer pair as well if
 $m_1-m_2\ge\epsilon S$ for fixed $\epsilon>0$.
 The [continuation](a1-outer-weights.md#second) uses (9)
 and the original sphere point at different weights.
+When $m_1=o(S)$ the [pole argument](a1-outer-poles.md#result)
+and [equal degrees calculation](a1-outer-cyclotomic.md#odd)
+reduce to [one incompatible coefficient](a1-outer-poles.md#last).
