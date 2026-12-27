@@ -768,6 +768,17 @@ in the three denominator terms over $F$. In the case of
 sublinear excesses a double cover must therefore have
 branch degree at least four.
 
+For the same generic denominator point the
+[closed image of the denominator and sphere](word-incidence.md#result)
+in the product of the plane and the quadric must be singular
+after division of powers. The open graph can meet the coordinate
+lines only over [twelve points](word-incidence.md#open).
+Adjunction then rules out smooth images of degree at least
+two over the sphere. In degree one the
+[conjugate sphere points](word-incidence.md#large) control
+the exceptional curves, with a separate argument for
+[two planes cutting the quadric](word-incidence.md#double).
+
 On any unbounded sequence, over the decimal torus field $K$,
 the [three projections](word-sphere.md#result) to the numerator
 point, the denominator point and the normalized sphere point
