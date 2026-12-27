@@ -310,6 +310,22 @@ $s+a=b_*$. Thus (4) gives
 $$
                         \bar J\ge m+\rho. \tag{12}
 $$
+
+<a id="numerical"></a>
+
+**Numerical lemma.** For later use, (2), (8), (12), the
+first two lines of (6) and the weaker gradient bound
+$$
+           h\le a+b_*+c_*-f+\nu_p(R_i)
+$$
+already imply (10) for an arbitrary sequence of lifts.
+Here $h$ can be any two real numbers indexed by $2,5$,
+and we retain the length notation and $E_i\le l_i$.
+The implication uses no height conjecture. Indeed (9)
+still holds and $n=2\rho$ still gives (10), so we can
+assume (11). In the proof below only this weaker gradient
+bound is needed for (14).
+
 We compare $J$ with $(m+c_*)/2+\rho$. Write
 $$
  F_0=UQ(UQ+2c),\qquad H_1=F_0-V^2b^2 .

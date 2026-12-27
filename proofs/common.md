@@ -688,6 +688,11 @@ For a moving conic, the same two-row minors control the
 
 ### Unconditional results
 
+* [Uniform separation](word-separation.md#result) gives at most
+  $10^{o(M)}$ projective numerator points at **each** denominator
+  triple, with $M=m_1+m_2+m_3$. For large $M$ distinct points
+  must differ on local congruence choices of total logarithmic
+  weight $\gg M$.
 * For $M=m_1+m_2+m_3$ the [count over both branches](word-spacing.md#result)
   is at most $10^{(33/35)M+o(M)}$, counting all numerator multiples.
   At fixed denominators, identifying proportional numerator triples

@@ -28,6 +28,8 @@ Both bounds are unconditional and uniform in the lengths. They hold
 also after summing over all length profiles with the same $M$, since
 [the elementary height bound](common.md#c11) gives $n_i\le6M+4$.
 These are counting bounds. They leave open whether any lift exists.
+For a uniform bound **before summing over the denominators** see
+[separation at a fixed denominator triple](word-separation.md#result).
 
 The starting point is a comparison of **two** possible lifts. Their
 distance on the unit sphere is measured by a rational bilinear form.
