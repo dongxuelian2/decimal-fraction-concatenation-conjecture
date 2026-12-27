@@ -711,16 +711,15 @@ controls $m_2$ by $m_1+m_3$, and the
 by $m_1+m_2$. Apply the appropriate inequality to the largest
 length and use [C11](#c11) for the numerators.
 
-There is also a dimension bound on any unbounded sequence.
-Over the decimal torus field, the two projective points
-$[b_1:b_2:b_3]$ and $[a_1:a_2:a_3]$ together have transcendence
-degree at most two. If the denominator point has degree of
-transcendence at most one, the conic adds at most one.
-For two independent ratios the
-[denominator plane argument](word-conic.md#result) shows that
-the conic point is algebraic. For two algebraic ratios
-[specialization](word-specialization.md#result) makes the
-numerator point algebraic as well.
+On any unbounded sequence, over the decimal torus field $K$,
+the numerator point $[a_1:a_2:a_3]$ is
+[algebraic over the denominator point](word-curve.md#result).
+Thus adjoining both projective points gives exactly the
+transcendence degree of $K(b_1/b_3,b_2/b_3)$ over $K$.
+The three proofs use [specialization](word-specialization.md#result)
+in degree zero, [three parameters on a curve](word-curve.md#cost)
+in degree one and [a mixed derivative](word-conic.md#finite)
+in degree two.
 
 Finally the [segment of exponents](word-radical.md#line)
 gives finiteness for DD if the ratios of denominators have
