@@ -664,3 +664,67 @@ m_1 \le 2(m_2 + m_3), \qquad n_i \le 12(m_2 + m_3) + 4 \quad (i = 1, 2, 3).
 $$
 
 For any fixed $(m_2, m_3)$, enumerating $b_2, b_3$, the divisors $b_1$ of $\mathrm{lcm}(b_2, b_3, b_2 \cdot 10^{m_3} + b_3)$, and the bounded numerators $a_1, a_2, a_3$, subject to digit lengths, blockwise coprimality, and the integer equations of [C02](#c02), decides that subdomain in finite time. $\square$
+
+---
+
+<a id="c12"></a>
+## C12. A common conic for DD and A1
+
+Assume $n_2+n_3>m_2+m_3$. Write $X=(10^{n_2+n_3},10^{n_3},1)^\top$,
+$a=(a_1,a_2,a_3)^\top$ and
+$$
+ Q=\frac{XX^\top}{\beta^2}-\operatorname{diag}(b_1^{-2},b_2^{-2},b_3^{-2}).
+$$
+The two branches have the same equation $a^\top Q a=0$.
+The first term of the numerator gives
+$b_1X_1>5\beta$, so the conic is nonsingular.
+Its **inverse matrix** connects two uses of this representation.
+For two lifts with the same denominators and lengths, the pairing
+$a^\top Q a'$ is a squared chord length times the product of
+the radii divided by two. The denominators of $Q^{-1}$ give
+[a lower bound on the pairing](word-spacing.md#spacing).
+For a moving conic, the same two-row minors control the
+[differential on the conic](word-conic.md#finite).
+
+### Unconditional results
+
+* For $M=m_1+m_2+m_3$ the [count over both branches](word-spacing.md#result)
+  is at most $10^{(33/35)M+o(M)}$, counting all numerator multiples.
+  At fixed denominators, identifying proportional numerator triples
+  before summing gives the bound $10^{(5/8)M+o(M)}$.
+* Fixing any two denominators gives finiteness in A1. Use
+  [C11](#c11), [the prefix bound](a1-two-denominators.md#theorem)
+  and [the middle gap](outer-denominators.md#result). In DD the
+  last argument treats fixed outer denominators with $s_3$ bounded.
+
+### Consequences under the truncated inequality (V)
+
+Assume [(V)](window-torus.md#scope). In either branch, with
+$m_{\rm mid}$ the middle value of the three denominator lengths,
+$$
+                     \max_i(m_i,n_i)\ll m_{\rm mid}.
+$$
+Indeed [C11](#c11) controls $m_1$ by $m_2+m_3$,
+[specialization of the words](word-specialization.md#middle)
+controls $m_2$ by $m_1+m_3$, and the
+[relative length bounds](word-conic.md#result) control $m_3$
+by $m_1+m_2$. Apply the appropriate inequality to the largest
+length and use [C11](#c11) for the numerators.
+
+There is also a dimension bound on any unbounded sequence.
+Over the decimal torus field, the two projective points
+$[b_1:b_2:b_3]$ and $[a_1:a_2:a_3]$ together have transcendence
+degree at most two. If the denominator point has degree of
+transcendence at most one, the conic adds at most one.
+For two independent ratios the
+[denominator plane argument](word-conic.md#result) shows that
+the conic point is algebraic. For two algebraic ratios
+[specialization](word-specialization.md#result) makes the
+numerator point algebraic as well.
+
+Finally the [segment of exponents](word-radical.md#line)
+gives finiteness for DD if the ratios of denominators have
+prime support in a fixed finite set. It gives a
+[one-variable description](word-radical.md#words) for A1
+under the same hypothesis. These bounds do not establish
+emptiness of either branch.
