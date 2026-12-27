@@ -781,7 +781,9 @@ $C=\gcd(b_1,b_2,b_3)$. This
 [elementary divisibility](word-fraction-ratio.md#square)
 gives a [prime support bound](word-fraction-ratio.md#thin)
 under (V) for every pair in DD and the two adjacent pairs
-in A1.
+in A1. For the [outer pair in A1](a1-outer-weights.md#result)
+the bound holds for $m_1\ge\epsilon(m_1+m_2)$ with
+any fixed $\epsilon>0$.
 
 In **DD** the [shared prime bound](dd-shared-squares.md#result)
 gives, still under (V),

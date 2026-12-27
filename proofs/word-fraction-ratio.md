@@ -108,6 +108,9 @@ Otherwise (3) contradicts
 [the DD shared prime bound](dd-shared-squares.md#result).
 In **A1** we prove (4) for $(1,2)$ and $(2,3)$ below,
 and obtain a one-variable square condition for $(1,3)$.
+The [two dyadic tests](a1-outer-weights.md#result) then
+prove (4) for $(1,3)$ whenever $m_1\ge\epsilon S$
+for fixed $\epsilon>0$.
 All these bounds are ineffective.
 
 In A1, assume $\mathfrak r(r_i/r_j)=o(S)$.
@@ -237,4 +240,5 @@ differ and $y$ is a unit at both primes, so
 gives $n=\ell$. This proves (7). In particular (4)
 holds for the outer pair as well if
 $m_1-m_2\ge\epsilon S$ for fixed $\epsilon>0$.
-The general outer case is left open by this argument.
+The [continuation](a1-outer-weights.md#second) uses (9)
+and the original sphere point at different weights.
