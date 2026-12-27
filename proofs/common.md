@@ -729,6 +729,16 @@ controls $m_2$ by $m_1+m_3$, and the
 by $m_1+m_2$. Apply the appropriate inequality to the largest
 length and use [C11](#c11) for the numerators.
 
+There is a formulation [with just two amplification factors](word-amplifications.md#result).
+Put $L=X_1/B_1,\ N=X_2/B_2$. Over $F(L,N)$, where $F$ is
+the field of small coefficients, the joint field of the two
+projective triples $[X_i a_i]$, $[B_i b_i]$ and the normalized
+sphere point is finite over the field of **any one** of them.
+It is also finite over the field of the two ratios in any
+matched pair of positions. The [change of scales](word-amplifications.md#scales)
+allows this even when the positional powers themselves are
+transcendental over the two amplification factors.
+
 On any unbounded sequence, over the decimal torus field $K$,
 the [three projections](word-sphere.md#result) to the numerator
 point, the denominator point and the normalized sphere point
