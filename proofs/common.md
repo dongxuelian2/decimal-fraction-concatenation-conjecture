@@ -747,6 +747,18 @@ in degree zero, [three parameters on a curve](word-curve.md#cost)
 in degree one and [a mixed derivative](word-conic.md#finite)
 in degree two.
 
+The [matched pair theorem](word-pair-surface.md#result) gives
+another choice of two coordinates. For **every** $i\ne j$,
+adjoining $a_i/a_j$ and $b_i/b_j$ gives the full joint
+transcendence degree. A dependence in degree two would
+leave a line over a curve, with the third denominator
+ratio a quotient of quadratics on the line. The
+[two distinct poles](word-pair-surface.md#distinct)
+and the [double pole](word-pair-tangent.md#result)
+lead to the same [rational graph](word-pair-rotation.md#result).
+There reducedness gives an integer in one orientation
+of the pair and a divisibility in the other.
+
 There is a [one-integer criterion](word-shares.md#result)
 for degree zero. Take the least common denominator of
 $\beta/(B_i b_i)$ for $i=1,2,3$, and discard factors of 2 and 5.
