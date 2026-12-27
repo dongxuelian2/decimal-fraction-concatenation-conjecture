@@ -764,6 +764,16 @@ All [geometric boundary curves](word-rational-surface.md#boundary)
 are rational as well, including every curve dominating
 a coordinate line of the denominator plane.
 
+There is also a [direction bound at shared primes](word-residue-cycle.md#result)
+in the sublinear range. For each pair prescribe any nonzero
+polynomial of bounded degree and small coefficient heights.
+The shared primes at which the corresponding ratio of weighted
+terms avoids its prescribed roots still have total log weight
+$\gg S$. Otherwise the nonzero residues of a logarithmic
+two-form give [one oriented cycle](word-residue-cycle.md#cycle),
+forcing a sphere point over the dyadic residue field which
+is impossible modulo four.
+
 Whenever the weighted denominator point is generic on the
 plane over $F(L,N)$, let $\Delta_0=\Delta_{\mathrm{dec}}/
 \gcd(b_1,b_2,b_3)^2$. The [simple prime estimate](word-simple-primes.md#result)
