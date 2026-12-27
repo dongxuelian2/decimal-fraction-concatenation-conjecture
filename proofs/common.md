@@ -717,6 +717,14 @@ For a moving conic, the same two-row minors control the
 
 ### Consequences under the truncated inequality (V)
 
+For all DD and A1 lifts, [fixed correspondences over the rationals](word-fixed-correspondences.md#result)
+give an absolute bound on the number of projective numerator
+points for given lengths and denominators, and on the number
+of projective denominator points for given lengths and numerators.
+In fact prescribing just $X_1/B_1,X_2/B_2$ and one of the two
+weighted projective points suffices. The [passage to a finite list](word-fixed-correspondences.md#fixed)
+uses both projections over rational constants.
+
 Assume [(V)](window-torus.md#scope). In either branch, with
 $m_{\rm mid}$ the middle value of the three denominator lengths,
 $$
