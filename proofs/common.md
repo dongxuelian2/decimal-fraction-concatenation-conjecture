@@ -721,6 +721,14 @@ in degree zero, [three parameters on a curve](word-curve.md#cost)
 in degree one and [a mixed derivative](word-conic.md#finite)
 in degree two.
 
+There is a [one-integer criterion](word-shares.md#result)
+for degree zero. Take the least common denominator of
+$\beta/(B_i b_i)$ for $i=1,2,3$, and discard factors of 2 and 5.
+The projective points are algebraic over $K$ if and only if this
+integer is algebraic over $K$. It suffices that its distinct
+prime factors have total log weight $o(m_1+m_2)$.
+The proof uses the affine surface $XYZ=XY+YZ+ZX$.
+
 In degree one, a denominator ratio whose nondecimal prime
 support has logarithmic weight $o(m_1+m_2)$ must itself be
 [algebraic over the decimal powers](word-parameter.md#result).
