@@ -728,6 +728,9 @@ The projective points are algebraic over $K$ if and only if this
 integer is algebraic over $K$. It suffices that its distinct
 prime factors have total log weight $o(m_1+m_2)$.
 The proof uses the affine surface $XYZ=XY+YZ+ZX$.
+In DD the [two signs after this reduction](dd-shares.md#result)
+give finiteness for pairwise coprime denominators of arbitrary
+lengths, still under (V).
 
 In degree one, a denominator ratio whose nondecimal prime
 support has logarithmic weight $o(m_1+m_2)$ must itself be
