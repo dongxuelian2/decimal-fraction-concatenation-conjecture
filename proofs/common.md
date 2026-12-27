@@ -721,6 +721,17 @@ in degree zero, [three parameters on a curve](word-curve.md#cost)
 in degree one and [a mixed derivative](word-conic.md#finite)
 in degree two.
 
+In degree one, a denominator ratio whose nondecimal prime
+support has logarithmic weight $o(m_1+m_2)$ must itself be
+[algebraic over the decimal powers](word-parameter.md#result).
+In DD the reason is that a rational curve with two individually
+rational missing points is impossible. The
+[highest coefficient of the second denominator](word-parameter.md#dd)
+would recover the free parameter from the decimal powers.
+In A1, [specialization with a free parameter](word-parameter.md#a1)
+gives $m_3\le3g+o(m_1+m_2)$ on such a curve and also in
+degree zero.
+
 Finally the [segment of exponents](word-radical.md#line)
 gives finiteness for DD if the ratios of denominators have
 prime support in a fixed finite set. It gives a
