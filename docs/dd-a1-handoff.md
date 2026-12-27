@@ -1,13 +1,108 @@
 # DD and A1 continuation notes
 
-Use the [frontier table](frontier.md) for the unconditional windows.
-The sequence arguments below assume the
-[truncated height inequality (V)](../proofs/window-torus.md#scope).
-**Finiteness leaves a possible finite exceptional set.** These
-arguments give no effective cutoff for checking it. The finite
-pure-prefix check still ends at $e=18$.
+**Both branches remain open.** The target in [C01](../proofs/common.md#c01)
+is emptiness, including isolated solutions. Even ruling out every
+unbounded sequence would leave a possible finite exceptional set.
+The arguments here give no effective cutoff for checking it.
 
-## Where the proofs end
+<a id="joint"></a>
+
+## Start here for both branches
+
+The proof index is [C12](../proofs/common.md#c12). Set $S=m_1+m_2$.
+Two unconditional results are the [DD bound](../proofs/dd-last-share.md#result)
+$\limsup n_3/S<6.22$ and the
+[count for fixed denominators](../proofs/word-separation.md#result)
+of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
+in either branch. Proportional triples count once.
+
+The rest of this joint argument assumes the
+[truncated height inequality (V)](../proofs/window-torus.md#scope).
+Start with the terms of the two words, retaining the positional
+weights inside each term. Put
+$$
+\begin{gathered}
+ A=(10^{m_2+m_3}b_1,10^{m_3}b_2,b_3),\qquad
+ C=(10^{n_2+n_3}a_1,10^{n_3}a_2,a_3),\\
+ (L_1,L_2,L_3)=(10^{s_2+s_3},10^{s_3},1),\qquad
+ w_i=(a_i/b_i)/\mathcal R .
+\end{gathered}
+$$
+The sphere and the word then read
+$$
+ \sum w_i^2=1,\qquad \sum (L_i w_i-1)A_i=0,\qquad
+ [C]=[L_i w_i A_i]_{i=1}^3 .
+$$
+With the [small field](../proofs/window-torus.md#scale) $F$ at scale
+$S$, use $K_0=F(L_1,L_2)$ and $E=K_0([A],[C],w_1,w_2,w_3)$.
+The [projection theorem](../proofs/word-amplifications.md#result)
+gives $h=\operatorname{trdeg}_{K_0}E\le2$. Either projective point
+or the sphere point alone gives the same $h$. The
+[fixed correspondences](../proofs/word-fixed-correspondences.md#result)
+also bound the number of opposite projective points uniformly for
+given $L_1,L_2$ and one point. The prescribed data can still vary.
+
+### What is left in each dimension
+
+* **Zero.** Test algebraicity using the shared integer $J$ in the
+  [projection theorem](../proofs/word-amplifications.md#result).
+  In DD use the [polynomial reduction](../proofs/word-specialization.md#one).
+  The [shared prime bound](../proofs/dd-shared-squares.md#result)
+  excludes negligible total log weight of the distinct shared
+  primes. Algebraicity of $J$ alone does not impose that bound.
+  In A1 use the [gap field equivalences](../proofs/a1-gap-field.md#result).
+* **One.** Check the base field before applying the
+  [split curve](../proofs/word-parameter.md#result) or
+  [genus-one](../proofs/word-genus-one.md#result) arguments.
+  They use the full decimal field $K=K_0(10^{m_2},10^{m_3})$.
+  Adjoining these powers may lower the relative dimension.
+  Conjugate missing points also require a separate argument.
+* **Two.** The [incidence image](../proofs/word-incidence.md#result)
+  of the denominator and the sphere must be singular. The
+  [degree over the denominator plane](../proofs/word-quadratic-cover.md#result)
+  is even. A resolution can be smooth while the image is singular,
+  so applying the smooth adjunction calculation to the resolution
+  would require controlling the change of canonical divisor.
+
+### Last proved step and open questions
+
+If $|s_2|+|s_3|=o(S)$ then $K_0=F$ and
+[only the surface remains](../proofs/word-small-amplifications.md#result).
+Its [smooth projective model](../proofs/word-rational-surface.md#result)
+is geometrically rational. Each component of the resolved boundary
+is rational and its dual graph has at most one independent cycle.
+The [residue argument](../proofs/word-residue-cycle.md#result)
+forces a pole on the open graph above some coordinate vertex.
+After removing the common gcd of the denominators, shared primes
+of total log weight $\gg S$ still remain when one excludes the
+roots of any prescribed nonzero polynomial over $F$ in the
+reduced direction $A_j/A_k$ for each shared pair. The bound is
+for the union of the three pairs. It does not select a fixed pair.
+
+The next question is whether the required pole can occur on a
+singular incidence image with this boundary. Keep the boundary
+separate from the full polar divisor of
+$d\log(A_1/A_3)\wedge d\log(A_2/A_3)$. The
+[single-cycle argument](../proofs/word-residue-cycle.md#cycle)
+for that larger divisor uses a contradiction hypothesis.
+
+One unfinished approach is to project to $\lambda=A_j/A_k$.
+For the remaining index $i$, poles of $A_k/A_i$ on a generic
+fibre lead to $\lambda(L_j p_j-H)+(L_k p_k-H)=0$ in homogeneous
+sphere coordinates. To use the
+[enlarged torus](../proofs/word-extra-parameters.md#result),
+first justify negligible outside prime support of $\lambda$
+or account for its cost. The residue theorem does not supply
+this hypothesis. Even with it, check the
+[quadratic field of the ends](../proofs/window-units.md#split)
+before splitting the curve. A square root of a new parameter
+need not be available in the rational sequence field.
+These steps remain open.
+
+## Earlier results for particular families
+
+Use the [frontier table](frontier.md) for the unconditional windows.
+The finite pure-prefix check still ends at $e=18$.
 
 | Family | Last proved result | Proof entry point |
 |---|---|---|
