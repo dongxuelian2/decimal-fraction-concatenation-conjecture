@@ -755,6 +755,24 @@ integer is algebraic over $K$. It suffices that its distinct
 prime factors have total log weight $o(m_1+m_2)$.
 The proof uses the affine surface $XYZ=XY+YZ+ZX$.
 
+There is also a [criterion using a single ratio](word-signed-ratio.md#result).
+With $D_i=\beta X_i a_i-\alpha B_i b_i$, any one
+$D_i/D_j$ for $i\ne j$ is algebraic over the powers
+exactly when both projective triples are. The sum of
+the three differences is zero. Fixing their ratios
+leaves three [regular functions](word-signed-ratio.md#regular)
+on the sphere. Moreover, in **both branches** and for
+**every pair** of indices,
+$$
+    m_1+m_2\ll 1+
+       \sum_{\substack{p\ne2,5\\v_p(D_i)\ne v_p(D_j)}}\log_{10}p
+                  \qquad (i\ne j).
+$$
+The last ratio in [DD](dd-signed-ratio.md#roots) determines a
+factor from its values at roots on the unit circle.
+In [A1](a1-signed-ratio.md#quadratic) a quadratic for the
+third sphere coordinate forces the wrong sign.
+
 In **DD** the [shared prime bound](dd-shared-squares.md#result)
 gives, still under (V),
 $$
