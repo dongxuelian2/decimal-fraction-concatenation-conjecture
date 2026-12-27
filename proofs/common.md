@@ -753,6 +753,17 @@ curve the real place would determine both missing points, and
 [the two decimal primes](word-small-amplifications.md#finite)
 would force an additional one.
 
+In this sublinear range the surface is
+[geometrically rational](word-rational-surface.md#result).
+Any positive-genus base of a ruling would have order zero
+for all its nonzero functions at the three places.
+On the remaining rational fibre the
+[degree comparison at a missing point](word-rational-surface.md#zero)
+works even when the first length is negligible.
+All [geometric boundary curves](word-rational-surface.md#boundary)
+are rational as well, including every curve dominating
+a coordinate line of the denominator plane.
+
 Whenever the weighted denominator point is generic on the
 plane over $F(L,N)$, let $\Delta_0=\Delta_{\mathrm{dec}}/
 \gcd(b_1,b_2,b_3)^2$. The [simple prime estimate](word-simple-primes.md#result)
