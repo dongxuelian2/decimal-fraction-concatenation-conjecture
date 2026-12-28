@@ -246,6 +246,13 @@ in the polynomial parameter is even. When $L$ is even, the
 [high coefficient of the first numerator](../proofs/a1-pure-negative.md#even)
 also requires $R\ge0$ and $R+2Z_0\ge0$.
 
+The [zero weight obstruction](../proofs/a1-pure-zero-weight.md#result)
+requires odd $R,L$ if $d=\deg_s 10^{e+1}$ is odd. This
+applies after reflection whenever $e$ is even and $\gamma\ge1$.
+Positive $R$ at odd $d$ requires $f\ge d+h$ and $2Z_0<-R$. At arbitrary degree the [positive zero
+of the second weight](../proofs/a1-pure-zero-weight.md#right)
+requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.
+
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).
 Evenness of the leading exponent alone does not give the residue

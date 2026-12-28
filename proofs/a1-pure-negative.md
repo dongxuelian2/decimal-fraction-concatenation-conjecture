@@ -19,7 +19,8 @@ $$
 In particular the entire range $\gamma>\ell$ is excluded.
 The first inequality means $2g-L<(2\gamma-\ell)(e+1)$.
 The polynomial degree $l$ of $W=10^L$ must be even.
-Further restrictions appear in Sections 4 and 5.
+Further restrictions appear in Sections 4 and 5 and at
+[zero weight](a1-pure-zero-weight.md#result).
 
 For arbitrary lifts with convergent length ratios and $e\to\infty$
 we assume [(V)](window-torus.md#scope) for the reduction.
@@ -279,7 +280,8 @@ $$
 
 Assume $L$ even. We have $\nu(x)=\nu(y)=a_0$ by the
 word comparison. The least term of $j$ is its constant.
-Hence $i_x=i_V-l/2$. Moreover $i_V\ge f$ in both cases. For $u=f$ this is the order of vanishing bound on $V$,
+Hence $i_x=i_V-l/2$. Moreover $i_V\ge f$ in both cases. For $u=f$ this is the order
+of vanishing bound on $V$,
 and for $u=l-f$ it follows from $i_z=i_V-f\ge0$.
 Thus $i_x\ge f-l/2>0$.
 

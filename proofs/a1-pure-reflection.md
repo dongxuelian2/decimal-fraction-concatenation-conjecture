@@ -37,7 +37,9 @@ For example this excludes $g/e\to1$ with $\log j=o(e)$,
 since then $\ell=1$. As in (1), the assertion for general
 limits uses (V), and that on the prescribed arithmetic rays
 is unconditional. Both tests work more generally if $q$ in
-Section 2 is odd.
+Section 2 is odd. The [zero weight obstruction](a1-pure-zero-weight.md#result)
+now forces even reduced numerator of $\ell$ and odd $L$ and
+$R$ in the entire range $\gamma\ge1$ with even $e$.
 
 <a id="primitive"></a>
 

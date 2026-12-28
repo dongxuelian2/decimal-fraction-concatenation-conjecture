@@ -156,6 +156,31 @@ def check_other_depths() -> None:
     assert Fraction(58, 100) + Fraction(31, 200) < 1
 
 
+def check_zero_weight() -> None:
+    X, Y, P, B, T, Q, j = sp.symbols("X Y P B T Q j")
+    conic = X**2 + Y**2 + P**2 - 2*(B*X + Y - T*Q*j)
+    rhs = X*Y + P*(X + Y) + B*X + Y - T*Q*j
+    assert sp.expand((X + Y + P)**2 - 2*rhs - conic) == 0
+
+    # The reduced denominator at beta=0 detects the valuation inequality.
+    for t in range(2, 80, 2):
+        for g2_L in range(1, 80):
+            slope = 3 - Fraction(g2_L, t)
+            even = slope.denominator % 2 == 0
+            assert even == ((g2_L & -g2_L) < (t & -t))
+
+    # The two weight intervals and the order of K at zero.
+    for d in range(1, 42):
+        for l in range(d + d % 2, 2*d, 2):
+            for f in range(l//2 + 1, l + 1):
+                for p in (1, d, 3*d):
+                    assert l - f < d + p
+                    for h in (0, 1, d):
+                        if f < d + h:
+                            assert l + d + p > l + f + p - h
+                    assert d + f + p - l > d - l//2
+
+
 def product_f2(a: set[int], b: set[int]) -> set[int]:
     out = set()
     for k in a:
@@ -184,6 +209,17 @@ def check_crossing() -> None:
             odd = F - even
             assert odd and even
             if l > q and l % 2 == 0:
+                H = {0}
+                # Recover H from J*H = 1+t^q over F_2.
+                for i in range(1, 2*q - l + 1):
+                    if i in product_f2(J, H):
+                        H.add(i)
+                assert product_f2(J, H) == {0, q}
+                r0 = min(k for k in H if k % 2)
+                assert r0 == min(odd)
+                # Odd powers in (10) and (11) of the zero weight test.
+                assert -l + r0 < -l//2
+                assert r0 in product_f2({0, q - l//2 + 1}, H)
                 # QJ = H*J^2. The first odd term of H divides q.
                 r = min(odd)
                 assert q % r == 0
@@ -228,5 +264,6 @@ if __name__ == "__main__":
     check_reflection()
     check_word_weights()
     check_other_depths()
+    check_zero_weight()
     check_crossing()
     print("A1 reflection and divisor checks passed.")
