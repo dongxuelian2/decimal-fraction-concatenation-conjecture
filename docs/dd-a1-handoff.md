@@ -249,7 +249,13 @@ also requires $R\ge0$ and $R+2Z_0\ge0$.
 The [zero weight obstruction](../proofs/a1-pure-zero-weight.md#result)
 requires odd $R,L$ if $d=\deg_s 10^{e+1}$ is odd. This
 applies after reflection whenever $e$ is even and $\gamma\ge1$.
-Positive $R$ at odd $d$ requires $f\ge d+h$ and $2Z_0<-R$. At arbitrary degree the [positive zero
+Positive $R$ at odd $d$ requires $f\ge d+h$ and $2Z_0<-R$.
+For either sign of $R$ at odd $d$, the
+[strict crossing](../proofs/a1-pure-strict-crossing.md#result)
+requires $j\equiv3\bmod4$, $e$ even and
+$k<\kappa(e-2)-3$. The [unit gap](../proofs/window-even-valuation.md#result)
+uses the parity of the base coefficients before adding terms.
+At arbitrary degree the [positive zero
 of the second weight](../proofs/a1-pure-zero-weight.md#right)
 requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.
 

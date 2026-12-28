@@ -19,10 +19,14 @@ and $\gamma\ge1$, [reflection](a1-pure-reflection.md#reflection)
 gives an odd $d$, so $L$ is odd and the reduced numerator
 of $\ell$ is even throughout that range. In particular $\ell>1$.
 For any $d$ there is also the following restriction on the
-actual integer difference $2g-L$ and its degree:
+actual integer difference $2g-L$ and its degree. We have
 $$
                         v_2(2g-L)<v_2(2f-l).                 \tag{2}
 $$
+
+In either sign of $R$ at odd $d$, the
+[strict crossing](a1-pure-strict-crossing.md#result)
+will also require $e$ even and $k<\kappa(e-2)-3$.
 
 We assume [(V)](window-torus.md#scope) for the reduction on
 arbitrary unbounded sequences with convergent length ratios.

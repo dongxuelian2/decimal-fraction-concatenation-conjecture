@@ -188,6 +188,34 @@ def product_f2(a: set[int], b: set[int]) -> set[int]:
     return out
 
 
+def check_strict_crossing() -> None:
+    # Parities in s = 2^a s' for the bases of the four summands.
+    for d in range(3, 36, 2):
+        for a in range(-d, d + 1):
+            q = int(sp.gcd(a, d))
+            A, D = a//q, d//q
+            assert (A + a*D) % 2 == 0
+        for l in range(d + 1, 2*d, 2):
+            N = l//2
+            for L in (1, 3, 17):
+                for shift in (-5, 0, 8):
+                    assert (L + shift*l - 1) % 2 == 0
+            for r in range(1, min(d - N, l - d) + 1, 2):
+                assert 3*r <= d and r < N
+                for p in (1, d, 4*d):
+                    m = d + p + N
+                    assert m > 2*N
+                    for tie in (False, True):
+                        # The top coefficients determine the only possible
+                        # Xi in (7). The residual low polynomial never vanishes.
+                        F = {0, m, N} if tie else {0, m}
+                        E = {r, m, 2*N, N, m + N} if tie else {r, m}
+                        candidate = {i - m for i in E if i >= m}
+                        residual = E ^ product_f2(candidate, F ^ candidate)
+                        assert residual == ({r, 2*N, N} if tie else {r})
+                        assert residual
+
+
 def check_crossing() -> None:
     # Enumerate reciprocal divisors of 1+t^q and test the degree
     # comparison in the final odd equation, with both choices of u.
@@ -265,5 +293,6 @@ if __name__ == "__main__":
     check_word_weights()
     check_other_depths()
     check_zero_weight()
+    check_strict_crossing()
     check_crossing()
     print("A1 reflection and divisor checks passed.")
