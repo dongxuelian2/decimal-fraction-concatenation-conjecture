@@ -147,11 +147,16 @@ of $K(B,b)$ over $K$.
   gives $n=o(t)$ and [the depth estimate](../proofs/dd-common-moving.md#depth)
   gives $w=o(t)$. Algebraicity of $D$ alone
   [suffices](../proofs/dd-moving-surface.md#result) to reach this case.
-  The remaining task is to exclude the identities with small $n,w$.
+  The [leading coefficient obstruction](../proofs/dd-odd-one-parameter.md#result)
+  leaves just one polynomial parameter and a positive rational limit
+  of $k_{12}/t$. Excluding the resulting identities with small $n,w$
+  remains open.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining
-  $D$ need not preserve it.
+  $D$ need not preserve it. When it does, a
+  [constant norm parameter](../proofs/dd-odd-one-parameter.md#constant)
+  in the Laurent description again forces a single decimal parameter.
 * **Two.** Start with [the sphere image](../proofs/dd-sphere-image.md#result),
   [the gap pairs](../proofs/dd-gap-independence.md#result) and
   [the two coordinate projections](../proofs/dd-axis-independence.md#result).
