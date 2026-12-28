@@ -223,9 +223,11 @@ moving regimes under (V).
   for $R\ge2$. The [first crossing](../proofs/a1-pure-first-crossing.md#result)
   now gives even $R$, even reduced numerator of $\ell$ and odd
   reduced denominator of $\kappa$ for both signs of $R$.
-  Use its [odd index](../proofs/a1-pure-first-crossing.md#index)
-  and the [real inequality](../proofs/a1-pure-four.md#real)
-  to restrict the remaining depths.
+  The [first odd index](../proofs/a1-pure-first-crossing.md#index)
+  $r$ divides $q$. The [relative index three exclusion](../proofs/a1-third-crossing.md#result)
+  gives $q/r\ge5$ and $X\ge5/2$ at every remaining depth.
+  For the next indices use the [cancellation test](../proofs/a1-third-crossing.md#local)
+  together with the [real inequality](../proofs/a1-pure-four.md#real).
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

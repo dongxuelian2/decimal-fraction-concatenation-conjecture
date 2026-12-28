@@ -85,6 +85,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-directions.md](proofs/a1-pure-directions.md) | Unconditional restrictions on simultaneous limiting directions with a prescribed divisor or cofactor |
 | [proofs/a1-pure-rays.md](proofs/a1-pure-rays.md) | Unconditional conic approximation for affine length families with a prescribed divisor polynomial |
 | [proofs/a1-pure-displacements.md](proofs/a1-pure-displacements.md) | Reflection at the degenerate conics for $\delta\ge g+2$ |
+| [proofs/a1-third-crossing.md](proofs/a1-third-crossing.md) | Exclusion of relative index three even when $\delta-g$ varies, with an intermediate weight and a rank test |
 | [proofs/a1-pure-four.md](proofs/a1-pure-four.md) | Finiteness for $1\le\delta-g\le4$ under (V), unconditional on prescribed polynomial rays |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |
 | [proofs/a1-pure-upper-crossing.md](proofs/a1-pure-upper-crossing.md) | Lower bound on the divisor length for $\delta\ge g+2$ under (V) |
@@ -153,5 +154,6 @@ python3 checks/a2/quartic_transport.py
 python3 checks/dd/canonical_asymptotics.py
 python3 checks/a1/joint_surplus.py
 python3 checks/a1/pure_displacements.py
+python3 checks/a1/third_index.py
 python3 checks/word_quartic.py
 ```
