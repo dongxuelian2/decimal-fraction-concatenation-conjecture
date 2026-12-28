@@ -690,12 +690,13 @@ For a moving conic, the same two-row minors control the
 
 * With $S=m_1+m_2$, the [last denominator share](word-last-difference.md#lowest)
   gives $\min(m_3,n_3)\log_{10}5<3S+3/2$ for both branches.
-  For **all DD** the [two approximations](dd-last-share.md#result)
-  give $\limsup n_3/S<6.22$ as $S\to\infty$. The first
-  uses the [prefix ratio](dd-last-share.md#prefix) at infinity
-  or at both decimal primes. The second uses
-  [four quantities on the sphere](dd-last-share.md#square).
-  The latter bound is ineffective.
+  For **all DD** the [last share bound](dd-last-share.md#result)
+  gives $\limsup n_3/S<6.02$ as $S\to\infty$.
+  The [prefix ratio](dd-last-share.md#prefix) at both decimal
+  primes excludes a longer second denominator. For a longer first
+  denominator, [two translates](dd-last-share.md#square) give
+  divisibilities used in the [double zero argument](dd-last-share.md#double).
+  This bound is ineffective.
 * Fix the projective numerator point and the lengths of a
   hypothetical lift. The [reverse projection](word-dual-differential.md#curve)
   gives a smooth genus-four curve on the sphere. Its cubic

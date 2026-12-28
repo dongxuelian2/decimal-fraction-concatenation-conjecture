@@ -7,45 +7,36 @@
 For the entire DD branch, with $S=m_1+m_2$,
 $$
        \boxed{\displaystyle\limsup_{S\to\infty}\frac{n_3}{S}
-                             <\frac{311}{50}=6.22 .}          \tag{1}
+                             <\frac{301}{50}=6.02 .}          \tag{1}
 $$
 Equivalently, there are an absolute $\epsilon>0$ and only
-finitely many exceptions to $n_3\le(6.22-\epsilon)S$.
+finitely many exceptions to $n_3\le(6.02-\epsilon)S$.
 The proof uses the ordinary Subspace Theorem. It is
 unconditional and gives no effective cutoff.
 
-Two ratios explain the choice of variables. Use
-$(B,b,c)=(b_1,b_2,b_3)$, $(x,y,z)=(a_1,a_2,a_3)$ and
+Write $(B,b,c)=(b_1,b_2,b_3)$, $(x,y,z)=(a_1,a_2,a_3)$ and
 $$
- \begin{gathered}
- Q=10^{m_2}B+b,\quad A=10^{n_2}x+y,\\
- \frac{u}{v}=\frac{10^{m_3}Q}{c},\quad (u,v)=1,\qquad
-                     \frac{Q}{e}\quad(e=10^{m_2}B\ \text{or}\ b).
- \end{gathered}
+ Q=10^{m_2}B+b,\qquad A=10^{n_2}x+y,\qquad
+ \frac uv=\frac{10^{m_3}Q}{c},\quad (u,v)=1 .
 $$
-The first ratio records the last term of the denominator
-word, since $1+u/v=\beta/c$. The second records one of
-the two terms of the prefix. The identity
-$$
-       \frac{u}{v}\cdot\frac{c}{10^{m_3}e}
-                =\frac{Q}{e}
-$$
-lets us measure how close the product is to 1. This works
-at infinity for the first choice of $e$ and at 2 and 5
-for the second. The sphere then supplies a second
-approximation, this time to $u(u+2v)$ at 2.
+The denominator word is $c(1+u/v)$. We first obtain the
+constant $6.3088835\ldots$ of the [canonical case](dd.md#dd-06)
+without its hypotheses. Near that bound one of $B,b$ has
+to be much longer than the other. A comparison of $Q/b$
+with 1 at both decimal primes rules out a longer $b$.
 
-The argument first obtains the constant
-$6.3088835\ldots$ of the [canonical case](dd.md#dd-06)
-without its hypotheses. The two additional approximations
-give (1).
+For a longer $B$, the sphere supplies a positive integer $K$.
+Two of its translates behave differently. The first contains
+the entire part of $u$ away from 2 and 5. The second contains
+the dyadic part of $B$. The last step uses polynomials with a
+double zero to exploit both divisibilities at once.
 
 <a id="sizes"></a>
 
 ## 2. Sizes and two inequalities
 
 Suppose there is a sequence with $S\to\infty$ and
-$n_3/S$ tending to a limit at least $6.22$. The lengths
+$n_3/S$ tending to a limit at least $6.02$. The lengths
 are $O(S)$ by [the elementary tail bound](word-last-difference.md#lowest)
 and [C11](common.md#c11). Use a nonprincipal ultrafilter and
 the field $F$ of rational sequences of logarithmic height $o(S)$,
@@ -107,7 +98,7 @@ $$
 $$
 If $a=1$, the first line and $W\le1+D$ give
 $M_0\le 3(1+D)/2+E\le3$. Otherwise $a\le\alpha_5$,
-and the last line gives $M_0<2.81$. Since $N/2\ge3.11$,
+and the last line gives $M_0<2.81$. Since $N/2\ge3.01$,
 we have $M=M_0\le3$.
 
 <a id="gap"></a>
@@ -145,10 +136,14 @@ increasing $\mathcal L$ accordingly for the rest of
 this section. All inequalities (4) persist. We get
 $$
  N\le 2M+2\rho+\mathcal L-W+\epsilon_0,\qquad
- \epsilon_0=\sum_{p=2,5}\max(0,W_p-N\alpha_p)<0.13 .          \tag{5}
+ \epsilon_0=\sum_{p=2,5}\max(0,W_p-N\alpha_p)<0.19 .          \tag{5}
 $$
-Indeed $W\le2$ and only 2 can contribute.
-If $T=0$, use $2M\le3W+2E$ and $W\le1+D$ in (5)
+Indeed $W\le2$ and only 2 can contribute. For $T=0$ we have
+$\epsilon_0=0$. Otherwise $W_2>N\alpha_2>1.8$, forcing
+$D>0.8$ and $W_5,E_5<0.2$. Equation (3) at 5 then gives
+$2M\alpha_5\le3W_5+2E_5<1$, contrary to (5).
+
+For $T=0$, use $2M\le3W+2E$ and $W\le1+D$ in (5)
 to get $N\le6+\epsilon_0$, impossible.
 For $a\le\alpha_5$ put $\lambda_a=(2-2a/3)/(2-4a/3)$.
 Combining (4) and (5) gives
@@ -157,7 +152,7 @@ $$
        -(2\lambda_a-1)\mathcal L
        -(4\lambda_a-2)E_P/3 .
 $$
-For $a\le\alpha_2$ the right side is below $5.52$.
+For $a\le\alpha_2$ the right side is below $5.57$.
 This leaves only
 $$
                  W=W_5>0,\qquad T=T_2>0.                    \tag{6}
@@ -178,7 +173,7 @@ $$
  N_*=2+3\lambda,\qquad \delta=N_*-N .
  \end{gathered}
 $$
-The preceding inequality shows $0\le\delta<0.089$.
+The preceding inequality shows $0\le\delta<0.289$.
 Useful enclosures are
 $$
  \begin{gathered}
@@ -193,16 +188,16 @@ They follow by substitution using, for example, the first
 100 terms of $\log_e x=2\sum_{j\ge0} t^{2j+1}/(2j+1)$,
 $t=(x-1)/(x+1)$, for 2 and 10 with the geometric tail bound.
 
-By (3), $N-2M>0.60$ and (6) we can write
+By (3), (4) and (6), we have $M\le M_*$ and
+$\Delta=N-2M>0.40$. Write
 $$
  \begin{aligned}
   W&=2(\alpha_5 M-E_5)/3+f,&
-  f&\ge\min(2I_5,0.60\alpha_5)/3,\\
+  f&\ge\min(2I_5,\Delta\alpha_5)/3,\\
   T&=2(\alpha_2 M-E_2)+g,&
-  g&\ge\min(2I_2,0.60\alpha_2).
+  g&\ge\min(2I_2,\Delta\alpha_2).
  \end{aligned}
 $$
-Here $M\le M_*$ follows from (4).
 Use the nonnegative error $j=2M+2\rho+\mathcal L-W-N$
 from (5). Substitution gives
 $$
@@ -213,222 +208,294 @@ $$
          \lambda(g+\sigma)+2(1-\rho)+j .
  \end{aligned}                                               \tag{7}
 $$
-In particular $I_5\le3f/2,\ I_2\le g/2$ since the
-other alternatives would exceed the budget in (7).
-The same two lines give $M_*-M\le\delta$ since
-$(\lambda-1/2)A_0=1$.
-For later use,
+In particular $g\ge\Delta\alpha_2$ is impossible. Indeed
+$\Delta>0.40+2g/A_0$ by the first line, so this would give
+$g>0.27$ whereas the second line gives $g<0.202$.
+Consequently $I_2\le g/2<0.101$. We will also use
 $$
  \begin{gathered}
- M>2.719,\quad \mathcal L<0.048,\quad E_5<0.072,\quad
- \rho>0.955,\quad I_2<0.032,\quad I_5<0.055,\\
- 1.22\le W<1.346,\qquad D\ge0.22,\quad E_2\le0.78 .
- \end{gathered}                                               \tag{8}
+ M_*-M\le\delta,\quad M>2.519,\quad
+ \mathcal L<0.155,\quad E_5<0.232,\quad \rho>0.855,\\
+ 1.02\le W<1.428,\qquad D\ge0.02,\qquad
+ W-W_*=-\mu(2\mathcal L+4E_5/3+f+g+\sigma)-2E_5/3+f .
+                                                               \tag{8}
+ \end{gathered}
 $$
+The first inequality uses $(\lambda-1/2)A_0=1$ in (7).
 For the lower bound on $W$ use (5) and
 $2M\le3W+T+2E$ to obtain $N\le5+W$ by (2).
-The upper bound uses $W\le W_*+f$.
-Consequently $[c]_p=M\alpha_p+I_p-W_p>E_p$ at
-both primes, so $[l]_p=0$.
-Writing $\ell=|l|_*$ and $\eta=|h|_*-W$, we now have
+
+At 5 we have $[c]_5=M\alpha_5+I_5-W>E_5$ by (8).
+At 2 the depth of $c$ tends to infinity and equals that
+of $\beta$ since $v_2(u)=1$. The dyadic condition
+[C05](common.md#c05) gives $H$ odd, so the word forces
+$c$ to have the greatest depth. Thus $l$ is coprime to 10.
+By the expression for $h$ in Section 3, $[h]_2=0$ and
+$[h]_5=W$ since $z$ is a unit and $N\alpha_5>W$.
+With $\ell=|l|_*,\ \eta=|h|_*-W,\ a_0=\rho-z_*$ we have
 $$
-      0\le\ell\le\mathcal L,\quad \eta\ge0,\qquad
-      j=\mathcal L-\ell+\eta+2(\rho-z_*) .                    \tag{9}
+ 0\le\ell\le\mathcal L,\qquad \eta\ge0,\qquad
+ j=\mathcal L-\ell+\eta+2a_0 .                                \tag{9}
 $$
+Here $a_0\ge0$ since $p_1+p_2=0$ and $p_1\ge-r$, $p_2\ge-s$.
 
 <a id="prefix"></a>
 
-## 5. An approximation from the prefix
+## 5. Excluding a longer second denominator
 
-Factor $u=R U$, where $R$ contains exactly the factors 2 and 5.
-Then $U\mid Q$. Set
+Write
 $$
- \begin{gathered}
- q_0=Q/U,\quad \xi=|U|_*=1+D-W,\qquad
- e=\begin{cases}
- 10^{m_2}B&r\ge s,\\ b&r<s,
- \end{cases}\\
- d=\gcd(v,e),\qquad
- C_1=q_0v/d,\quad C_2=R e/d,\qquad
- t=u/v,\quad \tau=C_1/C_2 .
- \end{gathered}
+ u=R U,\quad U=u^\circ,\qquad q_0=Q/U,\qquad
+ \xi=|U|_*=1+D-W .
 $$
-We will prove
+Here $U\mid Q$ by $uc=10^{m_3}Qv$ and $(u,v)=1$.
+For reference set
 $$
-        \xi\le \frac17+6\sigma+\mathcal L+
-                   \frac{13}7(1-\rho)+\frac67(I_2+I_5).      \tag{10}
+ \begin{aligned}
+ \Pi&=2-W_*>0.69111,\\
+ \Omega&=W-W_*+\mathcal L+E_5\\
+    &=(1-2\mu)\mathcal L+(1-4\mu)E_5/3
+               +(1-\mu)f-\mu(g+\sigma).
+ \end{aligned}
+ \qquad
+          \Pi=\xi+E_2+\Omega .                               \tag{10}
 $$
 
-### Independence
-
-The $2(k+1)$ numbers
+Suppose $s=\rho$. Then $[b]_2=I_2$ since
+$I_2<s\alpha_2$. Put
 $$
-                 (C_1,C_2)\,u^i v^{k-i},\qquad 0\le i\le k  \tag{11}
+ d=\gcd(v,b),\quad C_1=q_0v/d,\quad C_2=R b/d,\quad
+                 t=u/v,\quad \tau=C_1/C_2 .
 $$
-are independent over $F$ for every fixed $k$.
-Indeed $t$ is transcendental by its real size, so a
-dependence would make $\tau$ a rational function of $t$ over $F$.
-A nonconstant such function of degree $d'$ has logarithmic
-height divided by $S$ tending to $d'(1+D)$. Indeed clear
-the small coefficient denominators in relatively prime
-homogeneous forms of degree $d'$. Their resultant has
-height $o(S)$ and is nonzero, so the common divisor at
-$u,v$ has log size $o(S)$ by the two resultant identities
-for powers of the coordinates and $(u,v)=1$.
-The maximum real size has the required exponent as well,
-by dominance of the $u^{d'}$ term in at least one form.
-But the height of $\tau$ divided by $S$ has limit at most
-$1+W\le2+D<2(1+D)$ from $C_1,C_2$ and (8).
-
-Since $t\tau=Q/e$, we have $|\tau|_*=-|e|_*<0$.
-Also $[\tau]_5=I_5-W-[e]_5<0$. Thus the only possible
-degree is one, with a zero at infinity and a pole at zero
-as a function of $t$. This would give $Q/e\in F$.
-For $e=10^{m_2}B$, subtract 1 to get a nonzero element
-of size exponent $-r<0$. For $e=b$ we would also have
-$Q/(10^{m_2}B)\in F$, implying $I_5\ge s\alpha_5$,
-contrary to (8). This proves independence.
-
-### The three local bases
-
-Use (11) at infinity and replace $v$ by $u+2v$ in the
-monomials at each finite place, retaining $C_1,C_2$.
-Each copy of the degree-$k$ monomials contributes
-$k(k+1)\sigma/2$ before the factors $C_i$. Thus the total is
+Thus $t\tau=Q/b$. The six entries
 $$
-      k(k+1)\sigma+(k+1)\big(|C_1^\circ|_*+|C_2^\circ|_*\big).
+             (C_1,C_2)\,(u^2,uv,v^2)                          \tag{11}
 $$
-For $e=10^{m_2}B$ change the basis at infinity. For $e=b$
-make the same change at **both** finite places. Replace
-each of the $k$ entries containing $C_1 u$ by the entry
-with that factor changed to $C_1 u-C_2 v$. This is a basis
-since all the subtracted terms belong to the $C_2$ span.
-By $C_1u-C_2v=(Rv/d)(Q-e)$, the improvement per entry
-is $r$ at infinity in the first case, and in total at
-least $s-I_2-I_5$ in the second case.
+are independent over $F$. Indeed $t$ is transcendental by
+real size. A dependence would make $\tau$ a rational function
+of $t$ of degree at most two. Its degree cannot be two.
+A rational function of degree $d'$ over $F$ evaluated at $t$
+has logarithmic height divided by $S$ tending to $d'(1+D)$.
+Clear the small coefficient denominators in relatively prime
+homogeneous forms of degree $d'$. Their resultant has log size
+$o(S)$ and bounds the common divisor after evaluation at $u,v$,
+by the two resultant identities for powers of the coordinates.
+At infinity at least one form has a dominant $u^{d'}$ term.
+But the height exponent of $\tau$ is at most $1+W$ from
+$C_1,C_2$, and $1+W\le 2+D<2(1+D)$.
 
-For the cost of the two factors, denote by $b_*$ the
-denominator in $e$ and by $b'$ the other prefix denominator.
-Then $v/d\mid (b')^\circ$ and
+A degree-one function would have a zero at infinity and
+a pole at zero since $|\tau|_*=-s<0$ and
+$[\tau]_5=I_5-W-[b]_5<0$ by $I_5\le1$. Thus $Q/b$ would
+belong to $F$. Subtracting 1 then forces
+$I_2=[b]_2=s\alpha_2+[B]_2$, a contradiction.
+
+Use (11) at infinity and degree-two monomials in $u,u+2v$
+at each finite place. At the primes replace the factor
+$C_1u$ in each of its two occurrences by
+$C_1u-C_2v=(Rv/d)10^{m_2}B$. These are invertible changes
+since the subtractions lie in the $C_2$ span. Each occurrence
+gains at least $s-I$ in the sum over the primes, with
+$I=I_2+I_5$. Before these changes the total was
+$$
+          6\sigma+3\big(|C_1^\circ|_*+|C_2^\circ|_*\big) .
+$$
+Put $B_{10}=[B]_2+[B]_5$. Since $v/d\mid B^\circ$,
 $$
  \begin{aligned}
  |C_1^\circ|_*+|C_2^\circ|_*
- &\le W+|b_*^\circ|_*-2|d|_*\\
- &\le W+|b_*^\circ|_*+2|(b')^\circ|_*-2D\\
- &\le W+1-E+1-\rho-2D\\
- &=1-\xi+1-\rho+\mathcal L .
+ &\le 1-\xi-I+|b^\circ|_*+2|B^\circ|_*-D\\
+ &\le 1-\xi-I+\mathcal L+r-B_{10}.
  \end{aligned}
 $$
-Here $|q_0|_*=1-\xi=W-D$. The total after the change
-must be nonnegative. Take $k=6$ and divide by 7 to get
-(10). This choice of $k$ will allow the coefficient of
-$\sigma$ in the final bound to be at most $6\lambda$.
+Nonnegativity after the changes yields
+$$
+ \xi\le\tfrac13+2\sigma+\mathcal L+\tfrac53r-B_{10}-I/3 .
+$$
+Use $E_2\le B_{10}+I_2$ in (10) to conclude
+$$
+ \Pi-\tfrac13\le 2\sigma+\mathcal L+\tfrac53r+g/3+\Omega
+                    \le 1.09\delta .
+$$
+The last comparison follows term by term from (7) and (8).
+This contradicts $\delta<0.289$.
 
 <a id="square"></a>
 
-## 6. A second approximation from the sphere
+## 6. Two translates of a positive integer
 
-From $D=W+\xi-1$,
+We now have $r=\rho$, so $s<0.145$.
+Since $z_*=r-a_0>0.71$ and $p_1\le s$, we have
+$p_2=z_*$ and $|x|_*=a_0$. Put
 $$
- E_2=2-W-\xi-\mathcal L-E_5 .
+ \begin{gathered}
+ J=\frac{Bb}{lv}\in\mathbb Z_{>0},\qquad
+ \mathcal D=\frac{h^2 J^2 u(u+2v)}{10^{2m_3}},\qquad
+ d'=n_3-2m_3>0,\\
+ K=\frac{\mathcal D+b^4 x^2}{B},\qquad
+                   Z=10^{m_2}b^3 x^2 .
+ \end{gathered}
 $$
-Insert (10) and use
-$W=W_*-\mu(2\mathcal L+4E_5/3+f+g+\sigma)-2E_5/3+f$
-from (7). Since $I_2\le g/2,\ I_5\le3f/2$ we obtain
+The identity $uH=lv\,10^{n_3}A-vh$ and the sphere difference
+$h(2H-h)=l^2c^2((x/B)^2+(y/b)^2)$ give
+$$
+ \mathcal D=2uBb\,10^{d'}AhJ-Q^2(b^2x^2+B^2y^2).             \tag{12}
+$$
+In particular $K$ is a positive integer. Two expansions give
 $$
  \begin{aligned}
-  2-W_*-\tfrac17\le\;&E_2+(6-\mu)\sigma
-   +(2-2\mu)\mathcal L+(\tfrac13-4\mu/3)E_5\\
-   &+(\tfrac37-\mu)g+(1-\mu+\tfrac97)f
-                          +\tfrac{13}7(1-\rho).              \tag{12}
+ K+Z   &= 2ub\,10^{d'}AhJ-10^{m_2}Q b^2x^2-BQ^2y^2,\\
+ K+2Z  &= 2ub\,10^{d'}AhJ-B(10^{2m_2}b^2x^2+Q^2y^2).
  \end{aligned}
 $$
-Every term after $E_2$ is bounded by 4 times its counterpart
-in (7), so $E_2>0.548-4(0.089)>0.19$.
-If $s=\rho$ then $[B]_2\le r<0.045$, giving $[b]_2=E_2$
-and $I_2\ge\min(s\alpha_2,E_2)>0.19$. This contradicts (8).
-Therefore
+Consequently, with $Y=K+2Z$,
 $$
-          r=\rho,\qquad [B]_2=E_2,\qquad [b]_2=I_2\le s .
+            U\mid Y-Z,\qquad [Y]_2\ge [B]_2 .                \tag{13}
 $$
-In particular $x$ is odd. Since $z_*\ge\rho-j/2>0.91$
-and $p_1\le s$, we have $p_2=z_*$ and $|x|_*=\rho-z_*$.
+The second fact uses $[J]_2=[B]_2+[b]_2$. These formulas
+avoid any assumption of extra divisibility by $v$ in (12).
 
-### A four-dimensional space
+Define the exponents
+$$
+ \begin{aligned}
+ \Gamma&=3+2W-2M+2\eta-2\ell
+         =\sigma+3f+g+2j-4a_0,\\
+ G&=\Gamma+s,\qquad Z_*=4s+2a_0,\qquad Y_*=\max(G,Z_*).
+ \end{aligned}
+$$
+Here $|\mathcal D|_*=1+\Gamma$ by $|J|_*=1-D-\ell$.
+Also $Z_*\le2\delta<0.578$ by (7), so $b^4x^2$ is smaller
+than $\mathcal D$ in real exponent. Thus
+$$
+ |K|_*=G,\quad |Z|_*=Z_*,\quad |Y|_*=Y_*,
+ \qquad \xi\le Y_*,\quad E_2\le Y_* .                          \tag{14}
+$$
+The last inequality uses (13) and $[b]_2\le s$.
+In fact $Y_*\le2\delta$ by (7).
 
-Define
-$$
-      J_0=\frac{Bb}{lv}\in\mathbb Z_{>0},\qquad
-      C=\frac{10^{2m_3} b^4 x^2}{h^2 J_0^2}.
-$$
-We claim that
-$$
-      [C]_2=T,\qquad [u(u+2v)+C]_2\ge T+E_2-I_2 .            \tag{13}
-$$
-To see the reason for this choice of $C$, use
-$uH=lv\,10^{n_3}A-vh$ and multiply the sphere difference
-$h(2H-h)=l^2c^2((x/B)^2+(y/b)^2)$ by $u^2/h^2$. This gives
-$$
-  u(u+2v)=
-   \frac{2ulv\,10^{n_3}A}{h}
-       -C\left(\frac Qb\right)^2
-                   \left(1+\left(\frac{yB}{xb}\right)^2\right).
-$$
-Here $[h]_2=0$ by the second expression for $h$ in Section 3,
-as $[l]_2=0$, $v_2(u)=1$ and $z$ is odd.
-Hence
-$$
- [C]_2=2M\alpha_2-2E_2+2I_2,\qquad
- [Q/b-1]_2,\ [yB/(xb)]_2\ \ge E_2-I_2>0 .
-$$
-The first term has depth at least $N\alpha_2$,
-greater than $[C]_2+E_2-I_2$ by (8) and $N-2M>0.60$.
-This proves (13).
+<a id="double"></a>
 
-The four entries $u^2,uv,v^2,C$ are independent over $F$.
-Indeed
-$$
- |C|_*-2D=2M-2-2W+4s+2|x|_*+2\ell-2\eta
-                      \ \in (0,2)
-$$
-by (8), (9), $s<0.045$, $|x|_*\le j/2$ and $j<0.089$.
-Thus any relation has zero coefficient on $u^2$ by real
-size. At 5 we have
-$$
- [C]_5=2M\alpha_5+4[b]_5+2[x]_5-2W-2[J_0]_5>0 .
-$$
-Indeed $[h]_5=W$ by the gap formula since $[l]_5=0$,
-$z$ is a unit and $N\alpha_5>W$. Also $[J_0]_5\le2E_5$,
-so (8) gives the strict sign. Now $v^2$ is the only
-remaining entry of order zero at 5. Finally $uv$ has
-order zero at 2 and $C$ has positive order there.
-This proves independence.
+## 7. A double zero
 
-Use the degree-two monomials in $u,v$ at infinity, in
-$u,u+2v$ at both finite primes, and include $C$ at all
-three places. At 2 replace $C$ by $u(u+2v)+C$, gaining
-at least $E_2-I_2$. A common denominator outside 2 and 5
-comes from $(h^\circ J_0^\circ)^2$, of log size at most
-$2(\eta+\mathcal L-\ell)$ after division by $S$.
-In fact $|J_0^\circ|_*\le\mathcal L-\ell$ since $[l]_2=[l]_5=0$.
-Clearing this denominator in the four entries, the total
-cost from $C$ and the scaling is at most
-$4s+2|x|_*+6(\eta+\mathcal L-\ell)$ by the product formula.
-The three monomials contribute $3\sigma$. Thus (13) yields
+Let $k\ge2$ be fixed. We will prove
 $$
-          E_2\le3\sigma+5(1-\rho)+6j                         \tag{14}
+ \begin{aligned}
+ (3k+2)\xi\ \le\ &
+    4Y_*+(3k-2)(G+Z_*-s-E_2)\\
+    &+\tfrac12(3k^2-3k+2)\sigma .                            \tag{15}
+ \end{aligned}
 $$
-by (9) and $I_2\le s$.
+The different orders in (13) enter this estimate separately.
+The powers of $U$ are common divisors outside the decimal
+primes. The powers of 2 in $Y$ contribute to the local forms
+at 2.
 
-### Conclusion
+### No relation of the required bidegree
 
-Insert (14) in (12). The coefficient of $\sigma$ is
-$9-\mu<6\lambda$, and that of $1-\rho$ is
-$5+13/7<12$. All other coefficients are at most six times
-their counterparts in (7). Hence
+First $G\ne Z_*$. Otherwise (10) and (14) imply
 $$
-          0.548<2-W_*-\tfrac17\le6\delta<0.534 ,
+ \Pi\le 2Y_*+\Omega
+     =\tfrac27(4G+3Z_*)+\Omega\le\tfrac{16}7\delta .
 $$
-a contradiction. This rules out every limiting value
-$N\ge6.22$. Boundedness of the lengths relative to $S$
-gives (1), including a uniform strict margin.
+For the last inequality use $4G+3Z_*=4(\sigma+3f+g+2j+4s)-10a_0$
+and compare coefficients using (7) and (10). This contradicts
+$\delta<0.289$.
+
+Thus $Y/Z$ is transcendental over $F$. Indeed either $Y/Z$
+or $Y/Z-2=K/Z$ has nonzero real exponent. Moreover
+$$
+ 2Y_*<1+D,
+$$
+since $E_2\le Y_*$, $3Y_*\le6\delta$ and
+$\mathcal L+E_5<0.232$ by (7).
+There is no polynomial relation over $F$ between $u/v$ and
+$Y/Z$ of degree at most two in the latter. Otherwise
+clear the small coefficient denominators, homogenize to
+degree two in $Y,Z$ and remove any initial power of $u/v$.
+The constant term in $u/v$ is a nonzero integer of real
+exponent at most $2Y_*$. But it is divisible by $u$, by
+the rational root test, a contradiction.
+
+### The vector space and its bases
+
+Use bihomogeneous polynomials of degrees $(k,2)$ in
+$(u,v)$ and $(Y,Z)$, vanishing to order at least two at
+$(u/v,Y/Z)=(0,1)$. The dimension is $3k$ since the value
+and the two first-order conditions are independent.
+The preceding paragraph proves that evaluation is injective.
+
+For $0\le i\le k$ put $h_i=\max(0,2-i)$. Use the following
+basis at infinity, with $0\le a\le 2-h_i$.
+$$
+    u^i v^{k-i}(Y-Z)^{h_i}K^a Z^{2-h_i-a} .                  \tag{16}
+$$
+At 5 replace $K^a$ by $Y^a$. These are bases since for each
+$i$ the last two factors span all binary forms of degree
+$2-h_i$. By (13) every entry of (16) is divisible by $U^2$.
+Divide all coordinates at every place by this integer.
+
+At 2 put $\lambda_i=\min(2,k-i)$ and take
+$$
+ (u+2v)^i v^{k-i-\lambda_i} u^{\lambda_i}
+              Y^a Z^{\lambda_i-a}(Y-Z)^{2-\lambda_i},
+               \qquad 0\le a\le\lambda_i,\quad 0\le i\le k .
+                                                               \tag{17}
+$$
+All these forms vanish to order at least two at the same
+point. They are independent by the lowest terms at
+$(u/v,Y/Z)=(-2,0)$. In the local coordinates $u/v+2,Y/Z$
+each has a nonzero term with exponents $(i,a)$ and all
+other terms increase at least one exponent while decreasing
+neither. There are $3k$ entries, so they too form a basis.
+
+### Counting the exponents
+
+For each $a=0,1,2$, the indices at infinity and 5 run from
+$a$ to $k$, and those at 2 run from 0 to $k-a$. Thus the
+contribution of the first pair $u,v$, before division by $U^2$,
+is
+$$
+ \sum_{a=0}^2 (k-a+1)\left(a\xi+\frac{k-a}{2}\sigma\right)
+       =(3k-2)\xi+\frac{3k^2-3k+2}{2}\sigma .
+$$
+Here the sum at infinity uses $kD+i$ per entry, that at
+5 uses $iW$, and that at 2 uses $iT$. Division by $U^2$
+subtracts $6k\xi$.
+
+At infinity the sums of the powers of $Y-Z,K,Z$ in (16)
+are $4,3k-2,3k-2$ respectively. At 5 the displayed powers
+of $Z$ are unchanged. At 2 the sums of the powers of $Y,Z$
+in (17) are both $3k-2$. The other factors in this second
+pair of variables have nonnegative order. Finally
+$$
+         [Y]_2+[Z]_2+[Z]_5\ge [B]_2+s+3[b]_2\ge E_2+s .
+$$
+Nonnegativity of the total now proves (15).
+
+<a id="finish"></a>
+
+## 8. Finishing the estimate
+
+Set $c_k=4/(3k+2)$ and $d_k=(3k^2-3k+2)/(6k+4)$.
+By (10), (14) and (15),
+$$
+ \begin{aligned}
+ \Pi&\le c_k(Y_*+E_2)+(1-c_k)(G+Z_*-s)+d_k\sigma+\Omega\\
+    &\le (1+c_k)(\sigma+3f+g+2j+4s)+d_k\sigma+\Omega .
+ \end{aligned}
+$$
+Indeed $Y_*$ and $G+Z_*-s$ are both at most the
+parenthesized expression. Average $k=6,7$. The means satisfy
+$\bar c<0.187$ and $\bar d<2.542$.
+The coefficients of $j$ and $s$ are then at most $2.374$
+and $4.748$. That of $\sigma$ is at most
+$1.187+2.542-\mu<2.374\lambda$.
+The coefficients of $f,g,\mathcal L,E_5$ are at most
+$4.126,0.751,0.128,0$ respectively by (10).
+Comparing with (7) gives
+$$
+           0.69111<\Pi\le2.374\delta<2.374\cdot0.289<0.687 .
+$$
+This contradiction rules out all limiting values $N\ge6.02$.
+Boundedness of the lengths relative to $S$ gives (1) with a
+uniform strict margin.

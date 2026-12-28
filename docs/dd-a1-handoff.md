@@ -11,7 +11,7 @@ The arguments here give no effective cutoff for checking it.
 
 The proof index is [C12](../proofs/common.md#c12). Set $S=m_1+m_2$.
 Two unconditional results are the [DD bound](../proofs/dd-last-share.md#result)
-$\limsup n_3/S<6.22$ and the
+$\limsup n_3/S<6.02$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)
 of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
 in either branch. Proportional triples count once.

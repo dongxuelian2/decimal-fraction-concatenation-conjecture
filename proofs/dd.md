@@ -6,6 +6,12 @@ The $\mathrm{DD}$ branch satisfies $s_3 > 0$ and $s_2 + s_3 > 0$. Throughout thi
 
 ## 1. Surplus Simplex, Original Gap System, and Determinants
 
+The [global bound from the last denominator share](dd-last-share.md#result) gives
+$\limsup_{S\to\infty} n_3/S<6.02$ unconditionally. It excludes sequences
+approaching the canonical slope in Section 6. It gives no effective cutoff
+for the finite exceptions. The [calculation checks](../checks/dd/last_share.py)
+cover the sphere expansions, the polynomial bases and the coefficients.
+
 **Surplus simplex.** From $10^{s_1 + s_2 + d_3 - 1} < \alpha / \beta = \mathcal{R} < \sqrt{3}\cdot 10^{\max(s_1, s_2, d_3) + 1}$, comparing exponents gives $s_1 + s_2 + d_3 - \max(s_1, s_2, d_3) \le 2$. Outside the $d_3$-dominated cone one always has $n_3 \le 7 S + 4$; inside the $d_3$-dominated cone necessarily $d_3 = \max(s_1, s_2, d_3)$ and $s_1 + s_2 \le 2$.
 
 **Original gap parametrization.** Put $T = 10^{m_3}$, $\omega = \gcd(T, b_3)$, $L = T / \omega$, $\tau = b_3 / \omega$ ($\gcd(L, \tau) = 1$), $e = H - y_3 = L a$ ($`a \in \mathbb{Z}_{>0}`$), and $`\mathcal{G} = q_{\mathrm{lcm}} A_{12} 10^d - Q H = \tau a`$. Then $L a \mid (y_1^2 + y_2^2)$, the slope lock $1/10 \le \tau / L < 1$ and $L J = W^2$ ($W = L \Xi$, $\Xi = \lvert \mathcal{M} - C_0 a \rvert$) hold, and squarefree gap elimination yields $d_3 \le 3 S + \lvert s_1 - s_2 \rvert + 2 \le 5 S$, $m_3 \le 6 S + 2$ (for $S \ge 5$), and $\kappa^3(\kappa + 2 G) < 10^{8 S + 4}$.
