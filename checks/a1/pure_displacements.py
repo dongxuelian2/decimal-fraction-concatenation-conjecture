@@ -63,6 +63,42 @@ def check_reflection() -> None:
     assert sp.cancel(R.dot(S) + A**2 * I - disc * U * U1) == 0
 
 
+def check_integer_gap() -> None:
+    # Eliminate the y-coordinate in (7) of the fourth-depth argument.
+    m, M, j, Z, P, V, U, y = sp.symbols("m M j Z P V U y")
+    Q = 1 + M
+    F = Q * m**2 + j - P * m
+    word = F * y - m**2 * M * Z * x - U + Q * m * V / j
+    sphere = 2 * V * (j * y - U) - m * (j**2 * x**2 + U**2)
+    E = F * j * x - 2 * m * M * Z * V
+    identity = j * x * E + F * U**2 + 2 * (m * Q - P) * V * U + 2 * Q * V**2
+    assert sp.expand(m * identity - (2 * j * V * word - F * sphere)) == 0
+
+    t, h = sp.symbols("t h")
+    d, f = 3 * t, 2 * t
+    assert sp.expand(d + 4 * f - 2 * h - (3 * f - h)) == 5 * t - h
+    u, j0 = sp.symbols("u j0")
+    fixed = {m: u**2 / 10, M: u**3, P: 10**4, j: j0 * (1 + u)}
+    a = sp.expand(100 * (F * j).subs(fixed) / j0)
+    assert a == sp.expand((1 + u) * (u**4 + u**7 + 100 * j0 * (1 + u) - 10**5 * u**2))
+    a2 = sp.Poly(a.subs(j0, 1), u, modulus=2)
+    matrix = sp.Matrix(6, 6, lambda i, k: a2.nth(6 + i - k))
+    assert matrix.det() % 2 == 1
+
+    # Worst endpoints in the real comparison for a_* >= 7, 5, and 3.
+    R = sp.Rational
+    for v in (2, 3, 4):
+        upper = v + R(151, 1000)
+        assert upper < 4 + R(v - 1, 3)
+        assert upper < R(1, 2) + R(25, 8) + R(v - 1, 3)
+        assert upper < 3 + R(2 * v - 2, 5)
+        assert upper < R(1, 2) + R(15, 4) + R(v - 1, 3)
+        if v < 4:
+            assert upper < R(1, 2) + R(9, 4) + R(v - 1, 3)
+    assert R(3091, 1000) < R(9, 4) + R(6, 1) / R(20, 3)
+    assert R(3091, 1000) < R(9, 4) + R(7, 1) / R(22, 3)
+
+
 def product_f2(a: set[int], b: set[int]) -> set[int]:
     out = set()
     for k in a:
@@ -90,6 +126,13 @@ def check_crossing() -> None:
             even = {i for i in F if i % 2 == 0}
             odd = F - even
             assert odd and even
+            if l > q and l % 2 == 0:
+                # QJ = H*J^2. The first odd term of H divides q.
+                r = min(odd)
+                assert q % r == 0
+                assert r <= min(l - q, (2 * q - l) // 2)
+                if q == 3 * r:
+                    assert l == 4 * r and J == {0, r}
             for h in range(1, 6):
                 scale = 2**h
                 D = 2 * scale
@@ -126,5 +169,6 @@ if __name__ == "__main__":
     check_divisors()
     check_degrees()
     check_reflection()
+    check_integer_gap()
     check_crossing()
     print("A1 reflection and divisor checks passed.")

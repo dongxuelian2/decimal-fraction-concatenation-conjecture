@@ -209,17 +209,23 @@ moving regimes under (V).
 * For $\delta\le g$ one needs $2g\ge L+\epsilon e$.
   [Reflection](../proofs/a1-pure-reflection.md#result) gives
   further parity restrictions when $e$ is even.
-* For $\delta\ge g+2$ one needs $L=2\delta$, $\delta-g=o(e)$,
+* For $\delta>g$ the [first four depths](../proofs/a1-pure-four.md#result)
+  are finite under (V), unconditionally on prescribed arithmetic
+  rays with a fixed divisor polynomial. For $\delta\ge g+5$ one
+  needs $L=2\delta$, $\delta-g=o(e)$,
   $e$ even and $j\equiv3\bmod4$. Now
   [(1) of the upper crossing](../proofs/a1-pure-upper-crossing.md#result)
   also gives $(1+\epsilon)e\le L\le(2-\epsilon)e$ outside
   a finite set. Write $\ell=\lim L/e$, $\kappa=\lim k/e$,
   $R=L-\ell(e+1)$ and $Z_0=k-\kappa(e+1)$. On the identities
   [reflection](../proofs/a1-pure-displacements.md#result)
-  gives $Z_0\le0$ and excludes $R=1$. At $R\ge2$ one needs
-  even $R$, $R-1+2Z_0<0$, even reduced numerator of $\ell$
-  and odd reduced denominator of $\kappa$. The two remaining
-  ranges are $R\le0$ and these positive even displacements.
+  gives $Z_0\le0$ and the upper crossing gives $R-1+2Z_0<0$
+  for $R\ge2$. The [first crossing](../proofs/a1-pure-first-crossing.md#result)
+  now gives even $R$, even reduced numerator of $\ell$ and odd
+  reduced denominator of $\kappa$ for both signs of $R$.
+  Use its [odd index](../proofs/a1-pure-first-crossing.md#index)
+  and the [real inequality](../proofs/a1-pure-four.md#real)
+  to restrict the remaining depths.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

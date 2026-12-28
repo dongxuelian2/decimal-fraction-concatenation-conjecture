@@ -85,6 +85,8 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-directions.md](proofs/a1-pure-directions.md) | Unconditional restrictions on simultaneous limiting directions with a prescribed divisor or cofactor |
 | [proofs/a1-pure-rays.md](proofs/a1-pure-rays.md) | Unconditional conic approximation for affine length families with a prescribed divisor polynomial |
 | [proofs/a1-pure-displacements.md](proofs/a1-pure-displacements.md) | Reflection at the degenerate conics for $\delta\ge g+2$ |
+| [proofs/a1-pure-four.md](proofs/a1-pure-four.md) | Finiteness for $1\le\delta-g\le4$ under (V), unconditional on prescribed polynomial rays |
+| [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |
 | [proofs/a1-pure-upper-crossing.md](proofs/a1-pure-upper-crossing.md) | Lower bound on the divisor length for $\delta\ge g+2$ under (V) |
 | [proofs/a1-pure-inert.md](proofs/a1-pure-inert.md) | Separation from the large-divisor endpoint and dyadic restrictions on the displacements |
 | [proofs/a1-pure-binomial.md](proofs/a1-pure-binomial.md) | Exclusion of the first displacement using a binomial cofactor and a characteristic-two order constraint |
