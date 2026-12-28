@@ -164,8 +164,12 @@ of $K(B,b)$ over $K$.
   [suffices](../proofs/dd-moving-surface.md#result) to reach this case.
   The [leading coefficient obstruction](../proofs/dd-odd-one-parameter.md#result)
   leaves just one polynomial parameter and a positive rational limit
-  of $k_{12}/t$. Excluding the resulting identities with small $n,w$
-  remains open.
+  of $k_{12}/t$. The [two crossings](../proofs/dd-moving-crossings.md#result)
+  require $k_{12}\le\kappa(t+1)$ with $\kappa=\lim k_{12}/t$.
+  If $\nu_1(D)<-1$ for the normalized polynomial gcd,
+  they give $\kappa\le1/3$. At equality the initial forms at
+  both crossings are prescribed. Excluding these identities
+  and the opposite order of the terms remains open.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining

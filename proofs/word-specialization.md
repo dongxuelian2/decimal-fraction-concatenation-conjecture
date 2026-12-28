@@ -430,4 +430,6 @@ The second requires $q\ne0$ and makes $N^2-1$ a sum of two
 squares, again impossible modulo 4. This contradiction
 proves dependence. Since $U,V$ are small, the minimal torus
 now has rank one. Nonnegative orders give ordinary polynomials
-in a divided generator of positive weight, as claimed.
+in a divided generator of positive weight, as claimed. The
+[dyadic crossing argument](dd-moving-crossings.md#result)
+then bounds the displacement when $m_3+v_2(b)>v_2(c)$.

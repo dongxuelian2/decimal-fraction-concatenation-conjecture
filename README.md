@@ -51,6 +51,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-ratio.md](proofs/dd-moving-ratio.md) | The strict depth bound with only the two original denominators counted |
 | [proofs/dd-moving-surface.md](proofs/dd-moving-surface.md) | A log surface argument reducing algebraicity of both DD denominators to that of their common divisor |
 | [proofs/dd-odd-one-parameter.md](proofs/dd-odd-one-parameter.md) | A rational slope and a single decimal parameter for algebraic odd DD prefixes under (V) |
+| [proofs/dd-moving-crossings.md](proofs/dd-moving-crossings.md) | A DD displacement bound with moving common divisor and a one-third slope in one crossing order |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |
 | [proofs/dd-common-growth.md](proofs/dd-common-growth.md) | The complementary bound for large common divisors and two unconditional ranges at fixed prefix ratio |
 | [proofs/dd-dyadic-gap.md](proofs/dd-dyadic-gap.md) | Both signs of the polynomial sphere at every dyadic depth, finite strips and $m_2\ll\log(2D)$ under (V) with a moving cofactor |

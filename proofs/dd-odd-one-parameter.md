@@ -141,7 +141,10 @@ nonnegative size exponents give nonnegative powers of $s$.
 The conclusions include the numerators $x,y$ and the quotient
 $\alpha/R$ by the [Laurent description](dd-moving-divisor.md#laurent).
 In particular the proof gives rationality of $\lambda$ without
-an a priori bound for $k-\lambda(t+1)$.
+an a priori bound for $k-\lambda(t+1)$. The
+[dyadic crossings](dd-moving-crossings.md#result) subsequently
+give $k\le\lambda(t+1)$ and a one-third slope bound for
+one order of the terms.
 
 <a id="constant"></a>
 
