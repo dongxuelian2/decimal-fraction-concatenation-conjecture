@@ -7,9 +7,11 @@ The $\mathrm{DD}$ branch satisfies $s_3 > 0$ and $s_2 + s_3 > 0$. Throughout thi
 ## 1. Surplus Simplex, Original Gap System, and Determinants
 
 The [global bound from the last denominator share](dd-last-share.md#result) gives
-$\limsup_{S\to\infty} n_3/S<6.02$ unconditionally. It excludes sequences
+$\limsup_{S\to\infty} n_3/S\le 6$ unconditionally. It excludes sequences
 approaching the canonical slope in Section 6. It gives no effective cutoff
-for the finite exceptions. The [calculation checks](../checks/dd/last_share.py)
+for the finite exceptions. The [endpoint](dd-last-share.md#endpoint)
+$n_3/S\to 6$ would require $m_2+n_1=o(S)$ and $\liminf m_3/S\ge11/4$.
+The [calculation checks](../checks/dd/last_share.py)
 cover the sphere expansions, the polynomial bases and the coefficients.
 
 **Surplus simplex.** From $10^{s_1 + s_2 + d_3 - 1} < \alpha / \beta = \mathcal{R} < \sqrt{3}\cdot 10^{\max(s_1, s_2, d_3) + 1}$, comparing exponents gives $s_1 + s_2 + d_3 - \max(s_1, s_2, d_3) \le 2$. Outside the $d_3$-dominated cone one always has $n_3 \le 7 S + 4$; inside the $d_3$-dominated cone necessarily $d_3 = \max(s_1, s_2, d_3)$ and $s_1 + s_2 \le 2$.

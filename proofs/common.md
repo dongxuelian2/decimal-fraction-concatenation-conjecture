@@ -691,7 +691,7 @@ For a moving conic, the same two-row minors control the
 * With $S=m_1+m_2$, the [last denominator share](word-last-difference.md#lowest)
   gives $\min(m_3,n_3)\log_{10}5<3S+3/2$ for both branches.
   For **all DD** the [last share bound](dd-last-share.md#result)
-  gives $\limsup n_3/S<6.02$ as $S\to\infty$.
+  gives $\limsup n_3/S\le 6$ as $S\to\infty$.
   The [prefix ratio](dd-last-share.md#prefix) at both decimal
   primes excludes a longer second denominator. For a longer first
   denominator, [two translates](dd-last-share.md#square) give
