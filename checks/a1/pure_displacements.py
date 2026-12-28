@@ -4,6 +4,8 @@ This checks the polynomial computations and characteristic-two recursions.
 It does not verify the height hypotheses or establish finiteness by search.
 """
 
+from fractions import Fraction
+
 import sympy as sp
 
 x = sp.Symbol("x")
@@ -63,40 +65,52 @@ def check_reflection() -> None:
     assert sp.cancel(R.dot(S) + A**2 * I - disc * U * U1) == 0
 
 
-def check_integer_gap() -> None:
-    # Eliminate the y-coordinate in (7) of the fourth-depth argument.
-    m, M, j, Z, P, V, U, y = sp.symbols("m M j Z P V U y")
-    Q = 1 + M
-    F = Q * m**2 + j - P * m
-    word = F * y - m**2 * M * Z * x - U + Q * m * V / j
-    sphere = 2 * V * (j * y - U) - m * (j**2 * x**2 + U**2)
-    E = F * j * x - 2 * m * M * Z * V
-    identity = j * x * E + F * U**2 + 2 * (m * Q - P) * V * U + 2 * Q * V**2
-    assert sp.expand(m * identity - (2 * j * V * word - F * sphere)) == 0
+def check_word_weights() -> None:
+    # Completing the square in (3) of the positive-difference proof.
+    m, Q, j, B, P, U, y = sp.symbols("m Q j B P U y")
+    V = m * U / j
+    q = Q * j * (x**2 + y**2) - 2 * P * (B * x + y) * U + (Q * m**2 / j + 2) * U**2
+    rhs = x*y + V*(x+y) + (P*(B*x+y)*U - U**2)/(Q*j)
+    assert sp.cancel(((x + y + V)**2 - 2*rhs) * Q*j - q) == 0
 
-    t, h = sp.symbols("t h")
-    d, f = 3 * t, 2 * t
-    assert sp.expand(d + 4 * f - 2 * h - (3 * f - h)) == 5 * t - h
-    u, j0 = sp.symbols("u j0")
-    fixed = {m: u**2 / 10, M: u**3, P: 10**4, j: j0 * (1 + u)}
-    a = sp.expand(100 * (F * j).subs(fixed) / j0)
-    assert a == sp.expand((1 + u) * (u**4 + u**7 + 100 * j0 * (1 + u) - 10**5 * u**2))
-    a2 = sp.Poly(a.subs(j0, 1), u, modulus=2)
-    matrix = sp.Matrix(6, 6, lambda i, k: a2.nth(6 + i - k))
-    assert matrix.det() % 2 == 1
-
-    # Worst endpoints in the real comparison for a_* >= 7, 5, and 3.
-    R = sp.Rational
-    for v in (2, 3, 4):
-        upper = v + R(151, 1000)
-        assert upper < 4 + R(v - 1, 3)
-        assert upper < R(1, 2) + R(25, 8) + R(v - 1, 3)
-        assert upper < 3 + R(2 * v - 2, 5)
-        assert upper < R(1, 2) + R(15, 4) + R(v - 1, 3)
-        if v < 4:
-            assert upper < R(1, 2) + R(9, 4) + R(v - 1, 3)
-    assert R(3091, 1000) < R(9, 4) + R(6, 1) / R(20, 3)
-    assert R(3091, 1000) < R(9, 4) + R(7, 1) / R(22, 3)
+    # Sample admissible weights before irrational perturbation.
+    # The strict inequalities in the proof persist by continuity.
+    cases = [0, 0, 0]
+    for q0 in range(3, 36, 2):
+        for l in range(q0 + 1, 2*q0, 2):
+            for r in sp.divisors(q0):
+                if 2*r > 2*q0 - l or r > l - q0:
+                    continue
+                for D in (1, 3):
+                    d, f = q0*D, l*D//2
+                    for p in (1, f, 4*f):
+                        n = d + f + p
+                        N = Fraction(2*n, D)
+                        assert N > 2*l
+                        assert n > 2*f + p
+                        assert n - 2*f > r*D
+                        for R in range(-2*q0, 4, 2):
+                            # A tie, a strict B crossing and strict W
+                            # crossings including the endpoint omega=1.
+                            alpha_w = Fraction(1 - R, l)
+                            for offset in (-1, 0, Fraction(1, 3), 1):
+                                z0 = (1 - R + offset - N*alpha_w)/2
+                                alpha_b = (1 - R - 2*z0)/N
+                                star = max(alpha_w, alpha_b)
+                                if 2*r*star < 1 or z0 > 0:
+                                    continue
+                                if alpha_w > alpha_b:
+                                    alpha = -2*z0/(N - l)
+                                    assert R < 0
+                                    cases[2] += 1
+                                else:
+                                    alpha = star
+                                    cases[int(alpha_w == alpha_b)] += 1
+                                W = R + l*alpha
+                                PB = (R + 2*z0 + N*alpha)/2
+                                assert 0 < PB < min(2, W, (r + 1)*alpha)
+    assert min(cases) > 0
+    print("Weight checks (B first, tie, W first):", cases)
 
 
 def product_f2(a: set[int], b: set[int]) -> set[int]:
@@ -169,6 +183,6 @@ if __name__ == "__main__":
     check_divisors()
     check_degrees()
     check_reflection()
-    check_integer_gap()
+    check_word_weights()
     check_crossing()
     print("A1 reflection and divisor checks passed.")

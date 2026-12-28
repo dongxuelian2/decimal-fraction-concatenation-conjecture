@@ -18,8 +18,8 @@ $$
 $$
 This includes **all nonpositive** $R$. The proof also gives a
 lower bound for the first crossing and a parity test at a second
-crossing. The [real comparison and coefficient gap](a1-pure-four.md#result)
-will use both to exclude $v=2,3,4$.
+crossing. The [word calculation](a1-pure-large.md#result)
+uses these weights to exclude all $v\ge2$.
 
 For sequences of arbitrary lifts we assume
 [(V)](window-torus.md#scope) for the reduction. The argument on

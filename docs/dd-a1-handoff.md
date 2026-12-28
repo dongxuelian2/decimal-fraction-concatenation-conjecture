@@ -203,31 +203,21 @@ before using the following two reductions.
 
 Return to $b_1=b_2=10^e$, $b_3=10^{e+\delta}j$ and
 $L=e+\mathrm{digits}(j)$. The [one-variable reduction](../proofs/a1-pure-torus.md#statement)
-and [slope bounds](../proofs/a1-pure-norm.md#result) leave two
-moving regimes under (V).
+and [slope bounds](../proofs/a1-pure-norm.md#result) leave
+$\delta\le g$ and $2g\ge L+\epsilon e$ for unbounded families
+under (V). [Reflection](../proofs/a1-pure-reflection.md#result)
+gives further parity restrictions when $e$ is even.
 
-* For $\delta\le g$ one needs $2g\ge L+\epsilon e$.
-  [Reflection](../proofs/a1-pure-reflection.md#result) gives
-  further parity restrictions when $e$ is even.
-* For $\delta>g$ the [first four depths](../proofs/a1-pure-four.md#result)
-  are finite under (V), unconditionally on prescribed arithmetic
-  rays with a fixed divisor polynomial. For $\delta\ge g+5$ one
-  needs $L=2\delta$, $\delta-g=o(e)$,
-  $e$ even and $j\equiv3\bmod4$. Now
-  [(1) of the upper crossing](../proofs/a1-pure-upper-crossing.md#result)
-  also gives $(1+\epsilon)e\le L\le(2-\epsilon)e$ outside
-  a finite set. Write $\ell=\lim L/e$, $\kappa=\lim k/e$,
-  $R=L-\ell(e+1)$ and $Z_0=k-\kappa(e+1)$. On the identities
-  [reflection](../proofs/a1-pure-displacements.md#result)
-  gives $Z_0\le0$ and the upper crossing gives $R-1+2Z_0<0$
-  for $R\ge2$. The [first crossing](../proofs/a1-pure-first-crossing.md#result)
-  now gives even $R$, even reduced numerator of $\ell$ and odd
-  reduced denominator of $\kappa$ for both signs of $R$.
-  The [first odd index](../proofs/a1-pure-first-crossing.md#index)
-  $r$ divides $q$. The [relative index three exclusion](../proofs/a1-third-crossing.md#result)
-  gives $q/r\ge5$ and $X\ge5/2$ at every remaining depth.
-  For the next indices use the [cancellation test](../proofs/a1-third-crossing.md#local)
-  together with the [real inequality](../proofs/a1-pure-four.md#real).
+The [positive-difference theorem](../proofs/a1-pure-large.md#result)
+gives finiteness for $\delta>g$ under (V), unconditionally
+on prescribed polynomial rays in the stated strict range.
+For $\delta\ge g+2$ the key step is the
+[equality of four Gauss valuations](../proofs/a1-pure-large.md#equal).
+The [choice of weight](../proofs/a1-pure-large.md#weight) then
+prevents cancellation of the high coefficients of $PBx$ in
+the word. For $\delta\le g$ the factor $10^L$ need not
+equal $10^{2\delta}$, so the equation requires a different
+normalization.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

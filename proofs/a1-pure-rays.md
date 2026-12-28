@@ -52,8 +52,8 @@ of these conditions fails throughout.
   [split divisor argument](a1-pure-split.md#finish) give
   **finiteness throughout** on every such prescribed ray.
   The [first crossing](a1-pure-first-crossing.md#result) and
-  [coefficient gap](a1-pure-four.md#result) extend finiteness on
-  those rays to $\delta-g=2,3,4$.
+  [word argument](a1-pure-large.md#result) extend finiteness
+  to every $\delta>g$ under (1).
 
 In all applications one can take finitely many rays and finitely
 many divisor polynomials. The proof allows all three numerators
