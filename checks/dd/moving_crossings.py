@@ -82,8 +82,39 @@ def check_second() -> None:
     print(f"Second crossing: {count} support checks, {endpoint} at equality.")
 
 
+def check_roots() -> None:
+    ratios = set()
+    factorizations = 0
+    for m in range(1, 17):
+        Y = 1 ^ (1 << m)
+        for C in range(1, 1 << (m + 1), 2):
+            Cp, remainder = divide_f2(Y, C)
+            if remainder:
+                continue
+            factorizations += 1
+            for e0 in range(2*m + 1):
+                TA = C << (5*m + e0)
+                for weight in (-1, 0):
+                    initial = TA ^ int(weight == 0)
+                    if divide_f2(initial, Y)[1]:
+                        continue
+                    if weight == -1:
+                        assert C == Y and Cp == 1
+                    else:
+                        assert C == 1
+                    gap = 1 + weight + Fraction(e0, 2*m)
+                    if gap.denominator != 1:
+                        continue
+                    assert e0 in (0, 2*m)
+                    e = e0 + C.bit_length() - 1
+                    ratios.add((Fraction(2*m + e, 3*m), gap))
+    assert ratios == {(Fraction(2, 3), 1), (1, 0), (Fraction(4, 3), 2), (Fraction(5, 3), 1)}
+    print(f"Root assignments: {factorizations} factorizations, {len(ratios)} alternatives.")
+
+
 if __name__ == "__main__":
     check_sphere()
     check_first()
     check_second()
+    check_roots()
     print("DD moving divisor checks passed.")

@@ -323,8 +323,10 @@ of $g$ vary linearly throughout, so
 $$
                            \alpha-\sigma=d/(2m)=3/2 .
 $$
-These necessary equalities do not assert that the endpoint
-is attained.
+The [root calculation](dd-moving-roots.md#result) now
+requires $\deg D=2m$ and leaves four possible limiting
+length ratios. These equalities do not assert that the
+endpoint is attained.
 
 The [finite checks](../checks/dd/moving_crossings.py)
 verify the weight identities and the characteristic-two
