@@ -785,9 +785,17 @@ $$
 These primes are all $1\bmod 4$. The joint field has even
 degree over the denominator field and cannot be obtained by
 [adjoining the square root of a quadratic](word-quadratic-cover.md#result)
-in the three denominator terms over $F$. In the case of
-sublinear excesses a double cover must therefore have
-branch degree at least four.
+in the three denominator terms over $F$. For a double
+cover with reduced branch equation over $F$, the
+[square-value test](word-square-values.md#result) requires
+a singular point at the first or third coordinate vertex.
+With sublinear excesses the branch degree is
+[at least six](word-quartic-plane.md#result). For quartics
+the [vertex conditions](word-quartic-vertices.md#result)
+and [coefficient comparison](word-quartic-equations.md#result)
+leave just one equation with $L_2=1$. On its rational
+plane model the forced base multiplicities give incompatible
+bounds on the height of the sphere point.
 
 For the same generic denominator point the
 [closed image of the denominator and sphere](word-incidence.md#result)

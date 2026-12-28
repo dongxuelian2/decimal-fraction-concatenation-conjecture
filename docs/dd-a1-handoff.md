@@ -79,6 +79,19 @@ roots of any prescribed nonzero polynomial over $F$ in the
 reduced direction $A_j/A_k$ for each shared pair. The bound is
 for the union of the three pairs. It does not select a fixed pair.
 
+There is a further constraint on quadratic extensions.
+The [square-value inequality](../proofs/word-square-values.md#test)
+forces the branch curve to be singular at the first or third
+vertex. In the sublinear range a double cover must have
+**branch degree at least six**. The
+[quartic vertex test](../proofs/word-quartic-vertices.md#result)
+forces a double point at the first vertex. The
+[remaining equations](../proofs/word-quartic-equations.md#result)
+reduce to a single quartic with $L_2=1$, excluded by
+[the plane calculation](../proofs/word-quartic-plane.md#result).
+The extension degree can also be even and greater than two,
+where no square root description of the whole field is available.
+
 The next question is whether the required pole can occur on a
 singular incidence image with this boundary. Keep the boundary
 separate from the full polar divisor of
@@ -86,7 +99,11 @@ $d\log(A_1/A_3)\wedge d\log(A_2/A_3)$. The
 [single-cycle argument](../proofs/word-residue-cycle.md#cycle)
 for that larger divisor uses a contradiction hypothesis.
 
-One unfinished approach is to project to $\lambda=A_j/A_k$.
+One approach is to project to $\lambda=A_j/A_k$.
+For a quartic double cover and a ratio of negligible outside
+support, the [two missing points](../proofs/word-quartic-vertices.md#ratio)
+force a conic. The [coefficient test](../proofs/word-quartic-equations.md#conic)
+needs the additional small length and nonsquare hypotheses there.
 For the remaining index $i$, poles of $A_k/A_i$ on a generic
 fibre lead to $\lambda(L_j p_j-H)+(L_k p_k-H)=0$ in homogeneous
 sphere coordinates. To use the
@@ -97,7 +114,7 @@ this hypothesis. Even with it, check the
 [quadratic field of the ends](../proofs/window-units.md#split)
 before splitting the curve. A square root of a new parameter
 need not be available in the rational sequence field.
-These steps remain open.
+These steps remain open in general.
 
 ## Earlier results for particular families
 
@@ -193,12 +210,16 @@ moving regimes under (V).
   [Reflection](../proofs/a1-pure-reflection.md#result) gives
   further parity restrictions when $e$ is even.
 * For $\delta\ge g+2$ one needs $L=2\delta$, $\delta-g=o(e)$,
-  $e$ even and $j\equiv3\bmod4$. Start with the
-  [displacement signs](../proofs/a1-pure-inert.md#signs).
-  To reuse the [simple-root test](../proofs/window-dyadic-root.md#result)
-  at $v(MZ)=0$, check the odd degree after dividing the parameter,
-  the strict weight interval for $10^\delta$, and the odd terms
-  in $Qj$. These checks are open for a general displacement.
+  $e$ even and $j\equiv3\bmod4$. Now
+  [(1) of the upper crossing](../proofs/a1-pure-upper-crossing.md#result)
+  also gives $(1+\epsilon)e\le L\le(2-\epsilon)e$ outside
+  a finite set. Write $\ell=\lim L/e$, $\kappa=\lim k/e$,
+  $R=L-\ell(e+1)$ and $Z_0=k-\kappa(e+1)$. On the identities
+  [reflection](../proofs/a1-pure-displacements.md#result)
+  gives $Z_0\le0$ and excludes $R=1$. At $R\ge2$ one needs
+  even $R$, $R-1+2Z_0<0$, even reduced numerator of $\ell$
+  and odd reduced denominator of $\kappa$. The two remaining
+  ranges are $R\le0$ and these positive even displacements.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

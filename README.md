@@ -24,6 +24,10 @@ The global conjecture states that this equation has no solutions in positive red
 | Path | Responsibility and Contents |
 |---|---|
 | [docs/dd-a1-handoff.md](docs/dd-a1-handoff.md) | DD and A1 proof dependencies, open cases and starting points for further work |
+| [proofs/word-square-values.md](proofs/word-square-values.md) | Monomial inequality for square values under (V) and the necessary singularity of a branch divisor |
+| [proofs/word-quartic-vertices.md](proofs/word-quartic-vertices.md) | The first vertex of a quartic double cover and the two missing points over a ratio |
+| [proofs/word-quartic-equations.md](proofs/word-quartic-equations.md) | Reduction to one quartic with $L_2=1$ under (V) for sublinear excesses |
+| [proofs/word-quartic-plane.md](proofs/word-quartic-plane.md) | Excluding that equation by the degree and base points of the map to the sphere |
 | [docs/frontier.md](docs/frontier.md) | Three-tier open frontier map, six proven $r=24$ barriers, and paper outline |
 | [proofs/common.md](proofs/common.md) | Carrier partition, integer sphere recovery, prime-power complement divisibility, Gaussian norm, and height bounds |
 | [proofs/a2-reduction.md](proofs/a2-reduction.md) | A2 13 first blocks, odd-tail effective bound $m_2 < 10^{100000+32400 m_3}$, even-tail 2/5-adic split, and smooth closure |
@@ -79,6 +83,8 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/window-torus.md](proofs/window-torus.md) | A differential test and a torus reduction conditional on the truncated height inequality (V) |
 | [proofs/a1-pure-directions.md](proofs/a1-pure-directions.md) | Unconditional restrictions on simultaneous limiting directions with a prescribed divisor or cofactor |
 | [proofs/a1-pure-rays.md](proofs/a1-pure-rays.md) | Unconditional conic approximation for affine length families with a prescribed divisor polynomial |
+| [proofs/a1-pure-displacements.md](proofs/a1-pure-displacements.md) | Reflection at the degenerate conics for $\delta\ge g+2$ |
+| [proofs/a1-pure-upper-crossing.md](proofs/a1-pure-upper-crossing.md) | Lower bound on the divisor length for $\delta\ge g+2$ under (V) |
 | [proofs/a1-pure-inert.md](proofs/a1-pure-inert.md) | Separation from the large-divisor endpoint and dyadic restrictions on the displacements |
 | [proofs/a1-pure-binomial.md](proofs/a1-pure-binomial.md) | Exclusion of the first displacement using a binomial cofactor and a characteristic-two order constraint |
 | [proofs/a1-pure-split.md](proofs/a1-pure-split.md) | Finiteness at $\delta=g+1$ from two dyadic weights and the split cyclotomic factors |
@@ -143,4 +149,6 @@ python3 checks/a2/decimal_rays.py
 python3 checks/a2/quartic_transport.py
 python3 checks/dd/canonical_asymptotics.py
 python3 checks/a1/joint_surplus.py
+python3 checks/a1/pure_displacements.py
+python3 checks/word_quartic.py
 ```
