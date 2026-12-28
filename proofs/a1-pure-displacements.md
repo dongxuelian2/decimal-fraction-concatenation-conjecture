@@ -255,10 +255,13 @@ multiplier in that primitive representative. Then
 $$
  \begin{aligned}
  \deg x&=d+f-h,&\deg y&=n-h,\\
- \deg z&=2f-h,&\deg H_1&=3f+p-h .
+ \deg z&=2f-h,&\deg H_1&=4f+p-h .
  \end{aligned}                                                \tag{7}
 $$
-In particular $H_1(0)=z(0)\ne0$ and $x(0)y(0)\ne0$.
+Indeed $\deg j=2f-d$, and $mj y$ has degree
+$f+(2f-d)+(d+f+p-h)=4f+p-h$, strictly greater than the
+degrees of $mj x$ and $z$. Thus the sphere gives the last
+entry and $\deg U=2f+p-h$. In particular $H_1(0)=z(0)\ne0$ and $x(0)y(0)\ne0$.
 The field is specialized to rational coefficients throughout.
 The following polynomial identity will keep track of the two
 lines at a zero of the discriminant:
@@ -289,8 +292,9 @@ $$
     \deg I\le 2(n-h)\quad\text{if }I\ne0,\qquad
     R_1R_1'+R_2R_2'=-A_0^2 I+\mathcal D UU'.                \tag{9}
 $$
-The first bound uses (7) and the second identity follows
-by expansion and the formula for $U$.
+The first bound uses (7), since
+$2\deg H_1-\deg(Wj^2)=2(4f+p-h)-(6f-2d)=2(n-h)$.
+The second identity follows by expansion and the formula for $U$.
 
 At a simple root $s_0\ne0$ of $\mathcal D$ over $\mathbb Q_2$,
 suppose the following hold:

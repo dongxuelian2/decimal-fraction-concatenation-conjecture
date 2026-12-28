@@ -30,6 +30,20 @@ def check_divisors() -> None:
         assert f.diff().eval(root) % 11 == derivative
 
 
+def check_degrees() -> None:
+    d, f, p, h = sp.symbols("d f p h", positive=True)
+    deg_j, deg_m, deg_W = 2 * f - d, f, 2 * f
+    n = d + f + p
+    deg_x, deg_y, deg_z = d + f - h, n - h, 2 * f - h
+    deg_H = sp.expand(deg_m + deg_j + deg_y)
+    assert deg_H == 4 * f + p - h
+    assert sp.expand(deg_H - deg_m - deg_j - deg_x) == p
+    assert sp.expand(deg_H - deg_z) == 2 * f + p
+    assert sp.expand(deg_H - deg_W) == 2 * f + p - h
+    assert sp.expand(2 * deg_H - deg_W - 2 * deg_j - 2 * deg_y) == 0
+    assert sp.expand(2 * deg_y - 2 * (2 * f + p)) == 2 * (d - f - h)
+
+
 def check_reflection() -> None:
     B, P, W, j, h = sp.symbols("B P W j h")
     X, Y, U, X1, Y1, U1 = sp.symbols("X Y U X1 Y1 U1")
@@ -110,6 +124,7 @@ def check_crossing() -> None:
 
 if __name__ == "__main__":
     check_divisors()
+    check_degrees()
     check_reflection()
     check_crossing()
     print("A1 reflection and divisor checks passed.")
