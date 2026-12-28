@@ -11,6 +11,8 @@ $\limsup_{S\to\infty} n_3/S\le 6$ unconditionally. It excludes sequences
 approaching the canonical slope in Section 6. It gives no effective cutoff
 for the finite exceptions. The [endpoint](dd-last-share.md#endpoint)
 $n_3/S\to 6$ would require $m_2+n_1=o(S)$ and $\liminf m_3/S\ge11/4$.
+Assuming (V), the [last gap ratios](word-last-gap-ratios.md#endpoint)
+exclude this endpoint too, giving $\limsup n_3/S<6$.
 The [calculation checks](../checks/dd/last_share.py)
 cover the sphere expansions, the polynomial bases and the coefficients.
 

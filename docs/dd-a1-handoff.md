@@ -38,6 +38,18 @@ $$
 $$
 With the [small field](../proofs/window-torus.md#scale) $F$ at scale
 $S$, use $K_0=F(L_1,L_2)$ and $E=K_0([A],[C],w_1,w_2,w_3)$.
+The [last gap ratios](../proofs/word-last-gap-ratios.md#result)
+give a lower bound for the primes of two quantities in either
+prefix order. In the notation above these are
+$$
+    \frac{A_i(A_i+A_j)}{A_jA_3},\qquad
+    \frac{(A_i+A_j)(1-w_3)}{A_j w_i},
+    \qquad \{i,j\}=\{1,2\}.
+$$
+The sum of the logarithms of the primes outside 2 and 5 in
+their reduced numerators and denominators is $\gg S$.
+This excludes the DD endpoint under (V).
+
 The [projection theorem](../proofs/word-amplifications.md#result)
 gives $h=\operatorname{trdeg}_{K_0}E\le2$. Either projective point
 or the sphere point alone gives the same $h$. The

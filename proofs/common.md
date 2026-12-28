@@ -695,7 +695,8 @@ For a moving conic, the same two-row minors control the
   The [prefix ratio](dd-last-share.md#prefix) at both decimal
   primes excludes a longer second denominator. For a longer first
   denominator, [two translates](dd-last-share.md#square) give
-  divisibilities used in the [double zero argument](dd-last-share.md#double).
+  divisibilities used in the [vanishing argument](dd-last-share.md#double)
+  and the [order estimate on a possible curve](dd-last-share.md#curve).
   This bound is ineffective.
 * Fix the projective numerator point and the lengths of a
   hypothetical lift. The [reverse projection](word-dual-differential.md#curve)
@@ -717,6 +718,11 @@ For a moving conic, the same two-row minors control the
   last argument treats fixed outer denominators with $s_3$ bounded.
 
 ### Consequences under the truncated inequality (V)
+
+The [last gap ratios](word-last-gap-ratios.md#result) in either
+prefix order require a set of primes outside 2 and 5 of total
+logarithmic weight $\gg S$ in DD and A1. This yields the
+[strict DD bound](word-last-gap-ratios.md#endpoint) $\limsup n_3/S<6$.
 
 For all DD and A1 lifts, [fixed correspondences over the rationals](word-fixed-correspondences.md#result)
 give an absolute bound on the number of projective numerator
