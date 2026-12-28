@@ -24,8 +24,8 @@ $$
 Thus $D$ has a single least index $J$ at $\alpha$, as does
 $I$, since $Y$ has only the constant term there.
 The equality concerns the initial form and does not set the
-degree of $D$. At the [one-third endpoint](dd-moving-roots.md#result)
-we know its degree is $J$ as well.
+degree of $D$. The [disc argument](dd-moving-discs.md#result)
+subsequently proves $\deg D=J$ for every slope.
 
 The key is a local polynomial divisibility argument. This
 also gives a reason to keep the full square of the common
@@ -123,7 +123,6 @@ At this crossing $V$ uses only odd powers of $S_0^{b_*}$,
 where $b_*$ is the even reduced denominator of
 $\theta_\alpha$. It cannot have both the terms at $j,2j$.
 Therefore $M=2j$, proving (1).
-
 
 <a id="evaluation"></a>
 

@@ -6,6 +6,7 @@ These finite checks do not verify the hypothesis (V).
 """
 
 from fractions import Fraction
+from math import gcd
 
 import sympy as sp
 
@@ -180,6 +181,63 @@ def check_slope_gap() -> None:
     print("Slope gap (p, r, exceptional r):", counts)
 
 
+def check_discs() -> None:
+    U, V, W, B = sp.symbols("U V W B")
+    Q = U*W - V*B
+    assert sp.expand(((1 - U**2)*W + U*V*B)**2 - (V*B)**2
+                     - (1 - U**2)*(W**2 - Q**2)) == 0
+    # When a remainder of order i occurs, the lower weight terms
+    # must have a tied minimum order to cancel below degree 2*j.
+    cases = 0
+    for j in range(1, 31):
+        for i in range(j):
+            for a in range((j + 1)//2):
+                for t in range(1, 19):
+                    for b in range(5, 12):
+                        # Weights in quarters of the valuation of 2.
+                        weights = (2*t, 4 + t, 2*b)
+                        orders = (2*i, j + i, 2*a)
+                        low = [u for w, u in zip(weights, orders) if w == min(weights)]
+                        assert min(low) < 2*j and low.count(min(low)) == 1
+                        cases += 1
+    print(f"Disc remainder: {cases} weight and order comparisons.")
+
+
+def check_paired_degrees() -> None:
+    cases = {(a, u, v) for a in (3, 5) for u in range(2, 9) for v in range(1, u)
+             if gcd(u, v) == 1 and u + v <= gcd(8, a*u + v)}
+    assert cases == {(3, 5, 1), (5, 3, 1)}
+    for k in range(1, 10):
+        for _, u, _ in cases:
+            for P in range((1 << k) + 1, 1 << (k + 1), 2):
+                assert divide_f2((1 << (8*k)) + 1, (1 << (k*u)) + P)[1]
+    slopes = set()
+    for u in range(1, 101):
+        for v in range(u):
+            if gcd(u, v) > 1 or (u - v) % 2 == 0:
+                continue
+            g = 4
+            N, k = g*u, g*v
+            m = N - k
+            J = 12*N - 3*m//2
+            b = J - 2*N
+            e0 = J - 8*N + m
+            d = 2*J - m
+            L = d + e0 - b
+            assert 3*e0 == J and d + J + e0 == 4*b
+            assert L == 3*b - J == 18*N - 3*m
+            assert gcd(4*J, L) == 3*g
+            if N + k > 3*g:
+                continue
+            P = 1 ^ ((1 << k) if k else 0)
+            C = square_f2(P) ^ (P << N)
+            assert not divide_f2((1 << (4*J)) + 1, C)[1]
+            assert not divide_f2((1 << L) + 1, C)[1]
+            slopes.add((u, v, Fraction(m, d)))
+    assert slopes == {(1, 0, Fraction(1, 20)), (2, 1, Fraction(1, 44))}
+    print("Paired slopes at z0 = 3:", sorted(slopes))
+
+
 if __name__ == "__main__":
     check_sphere()
     check_first()
@@ -187,4 +245,6 @@ if __name__ == "__main__":
     check_roots()
     check_binomial_gap()
     check_slope_gap()
+    check_discs()
+    check_paired_degrees()
     print("DD moving divisor checks passed.")

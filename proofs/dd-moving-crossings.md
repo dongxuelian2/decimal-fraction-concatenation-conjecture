@@ -47,6 +47,10 @@ We give additional restrictions at equality in Section 5.
 The [exact first indices](dd-moving-indices.md#result) and
 [gap below equality](dd-moving-gap.md#result) further require
 $\kappa\le7/29$ or $\kappa=1/3$ in (2).
+The [root discs](dd-moving-discs.md#result) give equality
+in the degree bound throughout (2), with
+[three possible slopes](dd-moving-list.md#result) when
+both quotients have roots at the second crossing.
 
 <a id="data"></a>
 

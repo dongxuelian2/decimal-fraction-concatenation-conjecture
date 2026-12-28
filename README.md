@@ -56,6 +56,9 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-indices.md](proofs/dd-moving-indices.md) | The exact first indices and a root evaluation inequality for the polynomial common divisor |
 | [proofs/dd-binomial-gap.md](proofs/dd-binomial-gap.md) | A binomial divisibility lemma over the two-element field with an exceptional family |
 | [proofs/dd-moving-gap.md](proofs/dd-moving-gap.md) | Exclusion of $7/29<\kappa<1/3$ in the same crossing order |
+| [proofs/dd-moving-discs.md](proofs/dd-moving-discs.md) | Exact degree of the DD common divisor at every slope in this order |
+| [proofs/dd-moving-pairs.md](proofs/dd-moving-pairs.md) | The last digit excess and an extra binomial from the paired roots |
+| [proofs/dd-moving-list.md](proofs/dd-moving-list.md) | Three possible slopes at the paired second crossing and a binomial condition in the other case |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |
 | [proofs/dd-common-growth.md](proofs/dd-common-growth.md) | The complementary bound for large common divisors and two unconditional ranges at fixed prefix ratio |
 | [proofs/dd-dyadic-gap.md](proofs/dd-dyadic-gap.md) | Both signs of the polynomial sphere at every dyadic depth, finite strips and $m_2\ll\log(2D)$ under (V) with a moving cofactor |
