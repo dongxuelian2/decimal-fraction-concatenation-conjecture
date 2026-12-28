@@ -215,9 +215,17 @@ For $\delta\ge g+2$ the key step is the
 [equality of four Gauss valuations](../proofs/a1-pure-large.md#equal).
 The [choice of weight](../proofs/a1-pure-large.md#weight) then
 prevents cancellation of the high coefficients of $PBx$ in
-the word. For $\delta\le g$ the factor $10^L$ need not
-equal $10^{2\delta}$, so the equation requires a different
-normalization.
+the word.
+
+For $\delta\le g$ the [position of the least term](../proofs/a1-pure-bound.md#location)
+gives $\ell/2<\gamma\le1+\ell/2<2$ with $\gamma=\lim g/e$
+and $\ell=\lim L/e$. If $\gamma>\ell$, the
+[negative weights](../proofs/a1-pure-negative.md#result)
+require $\delta=g$, $e$ even and $R=L-\ell(e+1)\ge3$ odd.
+At even $R$ the least term of the second numerator cannot
+cancel in the word. At odd $R$ the square on the left
+of (4) can have the same weight as $-CU^2$, so this argument
+does not force that term of the numerator.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

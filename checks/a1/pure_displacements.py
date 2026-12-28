@@ -113,6 +113,35 @@ def check_word_weights() -> None:
     print("Weight checks (B first, tie, W first):", cases)
 
 
+def check_other_depths() -> None:
+    # Eliminate the third coordinate, then complete the square.
+    A, D, C, U, y = sp.symbols("A D C U y")
+    t = D*x + A*y - (1 + C)*U
+    sphere = x**2 + y**2 - U*(2*t + U)
+    rhs = x*y + U*(x + y) + U*(D*x + A*y - C*U)
+    assert sp.expand((x + y + U)**2 - 2*rhs - sphere) == 0
+
+    d, f, l, h, i = sp.symbols("d f l h i")
+    # Formula (5) in a1-pure-bound.md when delta=g.
+    for shift in (l, 2*d):
+        k = f + i  # position in V
+        index_z = k + f - shift
+        assert sp.expand(l - h - index_z) == l + shift - 2*f - h - i
+    # At negative weight and even R, the leading degree of y is
+    # i_V - l. The two competitors start above its upper bound.
+    index_z = (i + l) + f - 2*d
+    assert sp.expand(l - h - index_z) == 2*d - f - h - i
+    upper = 2*d - f - h
+    assert sp.expand((2*d - l) - upper) == f - l + h
+    assert sp.expand((2*f - l) - (2*d - l)) == 2*(f - d)
+    # Constants used for T in the first two displacement tests.
+    assert 2**10 > 10**3 and 2**100 < 10**31
+    assert Fraction(7, 30) < Fraction(24, 100)
+    assert Fraction(231, 400) < Fraction(58, 100)
+    assert Fraction(5, 2)*Fraction(24, 100) < 1
+    assert Fraction(5, 2)*Fraction(58, 100) < 2
+
+
 def product_f2(a: set[int], b: set[int]) -> set[int]:
     out = set()
     for k in a:
@@ -184,5 +213,6 @@ if __name__ == "__main__":
     check_degrees()
     check_reflection()
     check_word_weights()
+    check_other_depths()
     check_crossing()
     print("A1 reflection and divisor checks passed.")
