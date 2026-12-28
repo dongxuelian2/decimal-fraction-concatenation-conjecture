@@ -166,5 +166,5 @@ $$
 $$
 The [algebra checks](../checks/a1/pure_displacements.py)
 verify the completed square and the degree comparisons.
-For the stricter displacement bounds see
-[the negative-weight calculation](a1-pure-negative.md#result).
+The [second sphere difference and real comparison](a1-pure-negative.md#result)
+rule out (7), improving the bound to $\gamma\le\ell$.

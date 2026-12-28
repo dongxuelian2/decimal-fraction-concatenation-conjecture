@@ -127,19 +127,33 @@ def check_other_depths() -> None:
         k = f + i  # position in V
         index_z = k + f - shift
         assert sp.expand(l - h - index_z) == l + shift - 2*f - h - i
-    # At negative weight and even R, the leading degree of y is
-    # i_V - l. The two competitors start above its upper bound.
-    index_z = (i + l) + f - 2*d
-    assert sp.expand(l - h - index_z) == 2*d - f - h - i
-    upper = 2*d - f - h
-    assert sp.expand((2*d - l) - upper) == f - l + h
-    assert sp.expand((2*f - l) - (2*d - l)) == 2*(f - d)
-    # Constants used for T in the first two displacement tests.
+    # The second sphere difference and the high term of Bx.
+    p = sp.Symbol("p")
+    for u in (f, l - f):
+        deg_H, deg_z = l + u + f + p - h, l + u - f - h
+        deg_mjx = u + (l - d) + (d + f - h)
+        deg_V = deg_H - u
+        assert sp.expand(2*deg_mjx - deg_H) == l + u + f - p - h
+        assert sp.expand(deg_mjx - deg_z) == 2*f
+        assert sp.expand(f + deg_V - l) == 2*f + p - h
+        assert sp.expand(f - u + deg_z) == l - h
+        high = d + f + p + (f + i - l/2)
+        assert sp.expand(high - (2*f + p - h)) == d - l/2 + h + i
+        assert sp.expand(high - l) == sp.expand((d - l/2) + (2*f - l) + p + i)
+
+    # Verify the real comparison and the sign of the gap on [1, 2].
+    ell, gamma, kappa = sp.symbols("ell gamma kappa")
+    gap = (5 + ell)/4 - gamma*kappa/(1 + kappa)
+    lower = gap.subs({gamma: 1 + ell/2, kappa: 2 + 2*ell})
+    assert sp.cancel(4*(3 + 2*ell)*lower) == 7 + ell - 2*ell**2
+    assert sp.expand(1 + (2 - ell)*(3 + 2*ell)) == 7 + ell - 2*ell**2
+    assert sp.cancel(2*(1 + gamma/(1 + kappa)) - (2*gamma - (ell + 1)/2) - 2*gap) == 0
+    # Constants used for T and log_10(sqrt(2)) in the first two tests.
     assert 2**10 > 10**3 and 2**100 < 10**31
     assert Fraction(7, 30) < Fraction(24, 100)
     assert Fraction(231, 400) < Fraction(58, 100)
-    assert Fraction(5, 2)*Fraction(24, 100) < 1
-    assert Fraction(5, 2)*Fraction(58, 100) < 2
+    assert Fraction(24, 100) + Fraction(31, 200) < Fraction(1, 2)
+    assert Fraction(58, 100) + Fraction(31, 200) < 1
 
 
 def product_f2(a: set[int], b: set[int]) -> set[int]:

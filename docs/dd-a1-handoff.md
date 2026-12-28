@@ -237,15 +237,14 @@ The [choice of weight](../proofs/a1-pure-large.md#weight) then
 prevents cancellation of the high coefficients of $PBx$ in
 the word.
 
-For $\delta\le g$ the [position of the least term](../proofs/a1-pure-bound.md#location)
-gives $\ell/2<\gamma\le1+\ell/2<2$ with $\gamma=\lim g/e$
-and $\ell=\lim L/e$. If $\gamma>\ell$, the
-[negative weights](../proofs/a1-pure-negative.md#result)
-require $\delta=g$, $e$ even and $R=L-\ell(e+1)\ge3$ odd.
-At even $R$ the least term of the second numerator cannot
-cancel in the word. At odd $R$ the square on the left
-of (4) can have the same weight as $-CU^2$, so this argument
-does not force that term of the numerator.
+For $\delta\le g$ the [initial term](../proofs/a1-pure-bound.md#location)
+and the [second sphere difference](../proofs/a1-pure-negative.md#result)
+give $\ell/2<\gamma\le\ell<2$ with $\gamma=\lim g/e$
+and $\ell=\lim L/e$. In particular $2Y<R$ for the
+displacements from these slopes at $e+1$. The degree of $10^L$
+in the polynomial parameter is even. When $L$ is even, the
+[high coefficient of the first numerator](../proofs/a1-pure-negative.md#even)
+also requires $R\ge0$ and $R+2Z_0\ge0$.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

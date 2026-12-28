@@ -1,177 +1,307 @@
-# A1. The negative weights above the divisor slope
+# A1. A displacement inequality for the remaining pure depths
 
 <a id="result"></a>
 
-## 1. Necessary displacements
+## 1. No slope above the divisor length
 
-Continue the [upper bound on the pure depths](a1-pure-bound.md#result)
-in its notation. If $\gamma>\ell$ on the polynomial identities,
-then
+Use the [pure equal prefixes and notation](a1-pure-bound.md#notations)
+with $\delta\le g$, in particular
 $$
- \boxed{\quad
- \delta=g,\qquad \frac{5+\ell}{4}<\gamma\le 1+\ell/2,\qquad
- R\ge3\ \text{odd},\qquad e\ \text{even},\qquad
- 2Y\ge R-1+\gamma q/r>R .\quad}                              \tag{1}
+ \ell=\lim L/e,\quad \gamma=\lim g/e,\quad \kappa=\lim k/e,\qquad
+ R=L-\ell(e+1),\quad Y=g-\gamma(e+1),\quad Z_0=k-\kappa(e+1).
 $$
-Here $q,r$ are given in Section 3. For $\gamma\le\ell$ we make
-no assertion about these signs. As in the preceding proof the
-polynomial calculations are unconditional. For arbitrary sequences
-the reduction uses [(V)](window-torus.md#scope).
+On the polynomial identities we prove
+$$
+ \boxed{\qquad 2Y<R,\qquad
+      \ell/2<\gamma\le\ell<2,\qquad
+      \kappa\le\ell+\gamma+\lim\delta/e .\qquad}              \tag{1}
+$$
+In particular the entire range $\gamma>\ell$ is excluded.
+The first inequality means $2g-L<(2\gamma-\ell)(e+1)$.
+The polynomial degree $l$ of $W=10^L$ must be even.
+Further restrictions appear in Sections 4 and 5.
 
-We already know $\delta=g$, $\lambda_b=-T<0$ and
+For arbitrary lifts with convergent length ratios and $e\to\infty$
+we assume [(V)](window-torus.md#scope) for the reduction.
+The assertions on individual displacements hold along the
+chosen ultrafilter, or on the subsequence of rational
+coefficient specializations. The argument on the polynomial
+identities is unconditional and applies to the
+[prescribed rays](a1-pure-rays.md#result) in the strict range
+there.
+
+### A bound from the other difference on the sphere
+
+We have $\ell/2<\gamma\le1+\ell/2$ by the
+[initial bound](a1-pure-bound.md#result). Use the
+[primitive representatives](a1-pure-reflection.md#primitive)
+with degrees $d,f,p,l,u$ for $M,G,Z,W,m$ and degree loss $h$.
+Since
 $$
-                  R>2T,\qquad 2Y\ge R,\qquad Z_0>\kappa T .
+          (H_1-mjy)(H_1+mjy)=(mjx)^2+z^2,
 $$
-In particular $R$ is a positive integer. We will use the norm
+and $H_1/(mjy)$ has limit 1 at infinity,
 $$
-           \Delta=1+B^2-G^2 Q^2-2G^2 Qj/W                   \tag{2}
+       0\le\deg(H_1-mjy)=l+u+f-p-h .
 $$
-at the real and dyadic places.
+In fact $mjx$ has degree $l+u+f-h$, strictly above that of
+$z$. Thus $\kappa\le\ell+u/d+\gamma\le\ell+2\gamma\le2+2\ell$.
+In particular
+$$
+ \frac{\gamma\kappa}{1+\kappa}
+ \le\frac{(2+\ell)(1+\ell)}{3+2\ell}
+ <\frac{5+\ell}{4}.                                         \tag{2}
+$$
+The last gap is $(7+\ell-2\ell^2)/(4(3+2\ell))>0$.
+
+<a id="balance"></a>
+
+## 2. The negative balanced weight
+
+Put $\lambda_b=-(Y+Z_0)/(1+\gamma+\kappa)$.
+If $\lambda_b\ge0$ then the
+[balanced comparison](a1-pure-norm.md#comparison) gives
+$2Y<-2\gamma\lambda_b\le-\ell\lambda_b<R$.
+Suppose now that $\lambda_b=-T<0$. The same comparison gives
+$$
+     R>2T,\qquad (1+\gamma)T>Y,\qquad Z_0>\kappa T .
+$$
+In particular $R$ is a positive integer. We use
+$$
+       \Delta=1+B^2-G^2Q^2-2G^2Qj/W,\qquad B=MGZ,\quad Q=1+M.
+$$
+For a dyadic weight $-t$ on $M$ with $T<t<Z_0/\kappa$,
+the weight of $GQ$ is negative and strictly below that of $B$.
+By [inequality (6)](a1-pure-norm.md#comparison), $R-2t>0$.
+Taking a limit gives
+$$
+                            2Z_0\le \kappa R .                \tag{3}
+$$
+If $2Y\ge R$, this would force
+$$
+       (1+\gamma+\kappa)T=Y+Z_0\le (1+\kappa)Y,
+       \qquad Y\ge\left(1+\frac{\gamma}{1+\kappa}\right)T.    \tag{4}
+$$
+
+Here are two useful consequences of the
+[second sign test](a1-pure-norm.md#sign). If $R-2T<1$ we
+must have
+$$
+ R-2T\ge2((1+\gamma)T-Y)>
+        2\log_{10}(1+10^T)-\log_{10}2
+        \ge T+\log_{10}2 .                                   \tag{5}
+$$
+In particular $R-2T\ge1$ whenever $R\ge3$. Also $T<0.24$
+for $R=1$ and $T<0.58$ for $R=2$, using the lower bound
+$2T-\log_{10}2$ in (5) for the latter.
+If $R=1,2$ and $\gamma\le1$ then
+$Y<\gamma T+\log_{10}\sqrt2<R/2$ by the real estimate
+$10^{Y-\gamma T}(1+10^{-T})<\sqrt2$.
+It remains to consider $R\ge3$ or $\gamma>1$.
 
 <a id="real"></a>
 
-## 2. A real lower bound including split factors
+## 3. A real lower bound including split factors
 
-We first justify a choice of sign for the real argument. Write
-$s_0=10^{-a/d}$ so $M(s_0)=1$, and put $D=d/\gcd(a,d)$.
-We may assume $4\nmid D$. Indeed for any rational irreducible
-factor $F$ of $Q$, normalized at zero, $F(s_0 X)$ has coefficients
-which are algebraic integers in a cyclotomic field. Its roots are
-roots of unity. A nonzero coefficient at index $i$ implies that
-$10^{-ai/d}$ lies in that field. Its exponent can have reduced
-denominator at most two. In fact for denominator $b'>2$ one
-would obtain $10^{1/b'}$ by Bézout, and the field generated by
-this real radical is not Galois by Eisenstein at 2 and the
-nonreal conjugates. This is impossible in an abelian extension.
+Write $s_0=10^{-a/d}$ so $M(s_0)=1$ and put $D=d/\gcd(a,d)$.
+We can choose a sign $\sigma$ such that
+$$
+                M(\sigma s_0)=1,\qquad J(\sigma s_0)\ge1,
+                   \qquad j=j_0 J,\quad J(0)=1,              \tag{6}
+$$
+after a possible division of all degrees.
+When $R\ge3$, $e$ is even by the
+[parity test](a1-pure-norm.md#result), so the
+[odd factorization](a1-pure-inert.md#factor) gives (6)
+directly with $\sigma=1$.
 
-Thus $D\mid 2i$. If $4\mid D$, all rational irreducible factors
-of $Q$ are even. The
+For $\gamma>1$, consider any rational irreducible
+factor $F$ of $Q$, normalized at zero. The coefficients
+of $F(s_0 X)$ are algebraic integers in a cyclotomic field,
+since its roots are roots of unity. A nonzero coefficient
+at index $i$ implies that $10^{-ai/d}$ lies in that field.
+Its exponent has reduced denominator at most two. For
+denominator $b'>2$ one would obtain $10^{1/b'}$ by Bézout,
+and the field generated by this real radical is not Galois
+by Eisenstein at 2 and the nonreal conjugates. This is
+impossible in an abelian extension.
+
+Thus $D\mid 2i$. If $4\mid D$, every rational irreducible
+factor of $Q$ is even. The
 [reflection at opposite arguments](a1-pure-reflection.md#reflection)
-now divides the degrees by two or gives a contradiction.
-For clarity, its use of the odd factorization is only to make
-each irreducible factor of $j$ even, so that the sign in
-$H_1=\pm z$ is the same at opposite roots. Here $d$ is even,
-$l=d+\deg j$ is even, $f>d$, $u=f$, and the degree and
-constant-term data are exactly those of that proof. Its estimates
+divides the degrees by two or gives a contradiction.
+Indeed its use of the odd factorization in the pole check
+is only to make each irreducible factor of $j$ even. Here
+$d,l$ are even, $u=f$ or $l-f$, and $f>d$. Its equations
 (5)–(7) exclude odd $f$ and force the reflection polynomial
 to vanish for even $f$. This also gives even $p$, so the
-monomials and the primitive triple descend. Repetition terminates.
-
-If $D$ is odd, $J(s_0)$ is a positive integer. If $D$ is twice
-an odd number, $d$ is even and $J(s_0)$ and $J(-s_0)$ are
-conjugate algebraic integers in $\mathbb Q(\sqrt{10})$,
-allowing equality. Indeed the coefficients of $J(s_0 X)$
-at even indices are rational, and those at odd indices are
-rational multiples of $\sqrt{10}$. Both values are positive
-since $Q$ has no real zero. Their product is a positive integer.
-Consequently we can choose $\sigma\in\{1,-1\}$ with
-$$
-                  M(\sigma s_0)=1,\qquad J(\sigma s_0)\ge1 .
-$$
+monomials and primitive triple descend. Repeat until
+$4\nmid D$. This replacement preserves the displacements.
+For odd $D$ the values at $s_0$ are rational algebraic
+integers. For $D$ twice an odd number the coefficients
+of $J(s_0 X)$ at even indices are rational and the odd
+ones are rational multiples of $\sqrt{10}$.
+Now $J(s_0),J(-s_0)$ are conjugate algebraic integers,
+allowing equality, and both are positive since $d$ is
+even and $Q$ has no real zero. Their product is a positive
+integer. This proves (6).
 
 Take $s=\sigma s_0\,10^{-T/d}$, so $M=10^{-T}$ and $B^2=1$.
 For $0<z_0<1$ and $|\zeta|=1$ we have
-$|1-z_0\zeta|^2\ge z_0 |1-\zeta|^2$. Multiplying for
-$J(\sigma s_0 X)$ gives
-$$
-                   J(s)\ge10^{-(\ell-1)T/2}.
-$$
+$|1-z_0\zeta|^2\ge z_0|1-\zeta|^2$. Multiplying for
+$J(\sigma s_0 X)$ gives $J(s)\ge10^{-(\ell-1)T/2}$.
 At the original decimal argument the
 [leading coefficient of $J$](a1-pure-norm.md#norm) and the
-digit lower bound on $j$ give $j_0\ge(1-o(1))10^R$.
-The error tends to zero since the degrees are fixed, the
-coefficient heights are $o(e)$ and $b\asymp e$.
-Using just the last negative term in (2) now gives
+digit lower bound give $j_0\ge(1-o(1))10^R$.
+Using $\Delta\ge0$ and just its last negative term gives
 $$
-  1>(1-o(1))(1+10^{-T})\,10^{\,2Y-(2\gamma-(\ell+1)/2)T}.  \tag{3}
+  1>(1-o(1))(1+10^{-T})\,10^{\,2Y-(2\gamma-(\ell+1)/2)T}.  \tag{7}
 $$
-If $\gamma\le(5+\ell)/4$, the exponent is at least $R-2T$.
-To control the error even for unbounded displacements, note
-that $R-2T\ge1$ when $R\ge3$. Otherwise the
-[second sign test](a1-pure-norm.md#sign) would force
-$2((1+\gamma)T-Y)\le R-2T<1$, whereas the real bound (7)
-there gives
+Under (4) the exponent is bounded below by
 $$
-     2((1+\gamma)T-Y)>2\log_{10}(1+10^T)-\log_{10}2
-                       \ge T+\log_{10}2                       \tag{4}
+             2T\left(\frac{5+\ell}{4}
+                     -\frac{\gamma\kappa}{1+\kappa}\right)>0
 $$
-and $T>(R-1)/2\ge1$. For bounded $R$ the factor
-$1+10^{-T}$ alone gives a uniform gain. This proves the
-strict lower bound on $\gamma$.
-
-In all cases $2\gamma-(\ell+1)/2\le(3+\ell)/2<5/2$.
-If $R=1$ or 2, we have $T<0.24$ or $T<0.58$, respectively.
-Indeed if $R-2T\ge1$ this follows immediately. Otherwise the
-same sign test gives the upper bound $R-2T$ in (4).
-Use (4) for $R=1$ and replace its last lower bound by
-$2T-\log_{10}2$ for $R=2$. Thus $R-5T/2$ has a fixed
-positive lower bound, contradicting (3). This proves $R\ge3$.
+by (2). This contradicts (7). For $T\le1$ use the factor
+$1+10^{-T}$ and for $T\ge1$ use the fixed gap in (2).
+Hence $2Y<R$. By the
+[necessary condition above $\ell$](a1-pure-bound.md#negative)
+this also excludes $\gamma>\ell$ and proves (1).
 
 <a id="odd"></a>
 
-## 3. An odd coefficient
+## 4. A restriction on negative balanced weights
 
-The [parity test](a1-pure-norm.md#result) gives even $e$.
-After [reflection](a1-pure-reflection.md#result) we may use
-odd $d$. Put $q=\gcd(a,d)$, $D=d/q$, $X=10^{a/q}s^D$.
-Then $Q=1+X^q$ and $J$ is an integer polynomial in $X$.
-Let $r$ be the first odd index of $Q/J$ modulo two in $X$.
-This exists by squarefreeness and $\ell<2$. It is also
-the first odd index of $QJ$ modulo two, counting from
-either end by reciprocity.
+We claim
+$$
+                     \lambda_b<0\quad\Longrightarrow\quad
+                     R\in\{1,2\}.                           \tag{8}
+$$
+Suppose $R\ge3$. Then $R-2T\ge1$ by (5), $e$ is even
+and $Z_0>0$. Put $q=\gcd(a,d)$, necessarily odd.
 
-Use the dyadic weight $-t_0$ on $M$ with
+If $\gamma<1$, the [simple root test](a1-pure-inert.md#signs)
+requires $2Y>R-2$. But (7) gives
+$2Y<(2\gamma-(\ell+1)/2)T+o(1)$, with the coefficient
+strictly below 1. This is impossible for $T\le (R-1)/2$
+and $R\ge3$.
+
+If $\gamma\ge1$, use [reflection](a1-pure-reflection.md#reflection)
+to take $d$ odd. Write $Q=1+X^q$ with
+$X=10^{a/q}s^D$, $D=d/q$. The first odd index $r$ of
+$Q/J$ with odd coefficient in $X$ exists by squarefreeness
+modulo two. It is also the first such index of $QJ$,
+counting from either end by reciprocity.
+Give $M$ the weight $-t_0$, with
 $$
-                     t_0=(1+2Y-R)/(2\gamma)>0 .
+                 t_0=\max(0,(1+2Y-R)/(2\gamma)).
 $$
-Then $t_0<T$. In fact at $-T$ the last term of (2)
-has weight $1+2Y-R-2\gamma T<0$, by $R-2T\ge1$
-and $(1+\gamma)T>Y$. At $-t_0$ the last term has
-weight zero, and its highest power has degree $2f$.
-The terms $B^2,G^2 Q^2$ have positive weight, the latter
-since $R-2t_0>1$. Hence $\Delta$ has weight zero.
-Its coefficient at $2f-rD$ is unmatched by the other
-terms and has weight $rt_0/q$. The
-[odd-degree inequality](a1-pure-reflection.md#odd) gives
-$rt_0/q\ge1/2$, proving $2Y\ge R-1+\gamma q/r>R$.
+At $-T$ the last term of $\Delta$ has weight
+$1+2Y-R-2\gamma T<0$ since $R-2T\ge1$ and $(1+\gamma)T>Y$.
+Thus $t_0<T$. At $-t_0$ this term has weight at most zero,
+strictly below the weights of $B^2,G^2Q^2$ by
+$R-2t_0>1$. Its highest degree is $2f$. The coefficient
+of $\Delta$ at odd degree $2f-rD$ has this minimum weight
+plus $rt_0/q$. Indeed the only odd term of $G^2Q^2$
+is at degree $2f+d$. The
+[odd-degree test](a1-pure-reflection.md#odd) gives
+$rt_0/q\ge1/2$. But $2Y<R$ and $\gamma\ge1$ give $t_0<1/2$,
+and $r\le q$. This proves (8).
 
 <a id="even"></a>
 
-## 4. The second numerator rules out even $R$
+## 5. A positive weight and a restriction on even $L$
 
-Suppose $R$ is even. Give $M$ weight $-t$, with $t$ irrational,
-slightly larger than
+Use $\lambda,w,\beta,\epsilon_0,a_0,V$ from the
+[word comparison](a1-pure-bound.md#location).
+There exists a **positive** irrational $\lambda$ with
+$w,\beta,\epsilon_0>0$. In fact this holds near $\lambda_b$
+if $\lambda_b\ge0$. Otherwise $R>0$, $2Y<R$ and $Z_0>0$
+give it near zero. On this interval $w=R+\ell\lambda$.
+By (4) of that comparison at least one of $w,1-w$ lies
+in $2\Gamma$. Comparing the coefficients of the irrational
+weight of $s$ gives
 $$
-               t_1=(2Y-R)/(2\gamma)>0 .
+                              l\ \text{even}.                \tag{9}
 $$
-Here $t_1<t_0<T$. The weights of
-[the word comparison](a1-pure-bound.md#location) satisfy
+If $L$ is even too, then $w$ belongs to $2\Gamma$ since the
+coefficient of $s^l$ in $W$ is $10^{L-bl}$.
+We will prove
 $$
-   w=R-2t>1,\qquad \beta=\gamma(t-t_1)>0,\qquad
-   \epsilon_0=w/2+Z_0-\kappa t>0 .
-$$
-Choose $\beta<t/d$ and $\beta<w$. Since $w\in2\Gamma$,
-we have $\nu(x)=\nu(y)=a_0=\nu(U)-w/2$.
-Write $i=i_y$. By the exponent of the initial term of
-$j$ at negative weight, $i_V=i+l$. Then (5) of the
-word comparison and $i_z\le l-h$ give
-$$
-                      i\le2d-f-h<2d-l .
+              L\ \text{even}\quad\Longrightarrow\quad
+              R\ge0,\qquad R+2Z_0\ge0 .                     \tag{10}
 $$
 
-In the original word use $m=G$ to write
+### Choosing the weight
+
+On the positive half-line put
 $$
-              y+Bx=h_0 z+h_0 G V+G V/W .
+ \lambda_0=\max(0,-R/\ell),\qquad
+ \epsilon_0(\lambda)=R/2+Z_0+(1+\kappa+\ell/2)\lambda .
 $$
-Here $\nu(B)>0$ since $t<T$. The three terms on the right
-have values $a_0-\beta$, $a_0-\beta+w$, $a_0-\beta$,
-respectively, by (2)–(3) of the word comparison.
-But $G V/W$ starts in degree at least $2f-l>2d-l$.
-In the product $h_0 z$ the highest term of $h_0$
-has degree $2d-l$, so it too cannot contribute to degree $i$.
-All lower terms of $h_0$ have weight at least $t/d$
-above its highest term. This follows from the endpoint
-rule at weight zero on $M$, followed by the perturbation
-to $-t$. They therefore contribute only above weight $a_0$.
-The term of $y$ at degree $i$ cannot cancel. This excludes
-even $R$ and completes (1).
+Suppose first that $R<0$. Then $\lambda_b>\lambda_0$
+and $Y+\gamma\lambda_0<0$. We must have
+$Z_0+(1+\kappa)\lambda_0\le0$, or the sphere comparison
+would require $w>0$ even just below $\lambda_0$.
+In fact the inequality is strict. Otherwise take a nearby
+irrational $\lambda>\lambda_0$. Then
+$$
+ \begin{gathered}
+ 0<w=\ell(\lambda-\lambda_0)<1,\qquad
+ P=GQ,\qquad \nu(P)<\nu(B)<0,\\
+              2\nu(B/P)=2(1+\kappa)(\lambda-\lambda_0)>w .
+ \end{gathered}
+$$
+Use the [second sign test](a1-pure-norm.md#sign), specifically
+its calculation (8) with $U=(1+B)/P$ there.
+It requires only $0<w<1$, $R<0$ and $\nu(U^2)>w$
+at this positive weight. Indeed the expansion of $2j/(WQ)$
+at zero has nonnegative powers of weight at least $1-R>1$,
+and the remaining nonconstant terms through weight one
+have strictly negative powers. The constant $-1$ contradicts
+the one-sided norm test. Thus $\epsilon_0(\lambda_0)<0$.
+
+If $R\ge0$ and $R+2Z_0<0$, the same strict negativity holds
+at $\lambda_0=0$. In either case $\lambda_b>0$.
+In fact if $\lambda_b<0$ then $R,Z_0>0$, and if
+$\lambda_b=0$ the balanced inequalities give $R>0$, $Y<0$,
+$Z_0=-Y>0$.
+Since $\epsilon_0(\lambda_b)=\beta(\lambda_b)>0$,
+the zero of $\epsilon_0$ lies strictly between
+$\lambda_0$ and $\lambda_b$. At that zero $w,\beta>0$,
+since $\beta=R/2-Y-(\gamma-\ell/2)\lambda$ is decreasing.
+Choose an irrational $\lambda$ slightly above the zero, with
+$$
+           0<\epsilon_0<\min(w,\beta,\lambda/d).             \tag{11}
+$$
+
+### A coefficient of the first numerator
+
+Assume $L$ even. We have $\nu(x)=\nu(y)=a_0$ by the
+word comparison. The least term of $j$ is its constant.
+Hence $i_x=i_V-l/2$. Moreover $i_V\ge f$ in both cases. For $u=f$ this is the order of vanishing bound on $V$,
+and for $u=l-f$ it follows from $i_z=i_V-f\ge0$.
+Thus $i_x\ge f-l/2>0$.
+
+Use the word in the form
+$$
+        Bx+y=(G/m)h_0 z+G h_0V+G V/W,\qquad h_0=Q/j .
+$$
+The least term of $Bx$ has weight $a_0-\beta+\epsilon_0$
+and degree $d+f+p+i_x$. The weights of $y$ and $G h_0V$
+are $a_0$ and $a_0-\beta+w$, both too high by (11).
+The degree of $G V/W$ is $2f+p-h$, too low since
+$d>l/2$. Also
+$$
+            d+f+p+i_x\ge d+2f+p-l/2>l\ge\deg((G/m)z) .
+$$
+So the constant term of $h_0$ cannot contribute at this
+degree in $(G/m)h_0z$. Its other terms have weights at
+least $\lambda/d$ by the [endpoint rule](a1-pure-norm.md#norm)
+at zero and the positive perturbation to $\lambda$.
+Since $(G/m)h_0z$ has weight $a_0-\beta$, none of these
+terms can cancel the least term of $Bx$. This contradiction
+proves (10).
+
+The [algebra checks](../checks/a1/pure_displacements.py) include
+the degree and slope comparisons used in this proof.
