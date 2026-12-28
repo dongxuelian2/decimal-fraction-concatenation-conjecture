@@ -44,6 +44,9 @@ term reaches the weight of the last term while the first
 still has strictly higher weight. In particular (2)
 concerns only one of the possible orders of the crossings.
 We give additional restrictions at equality in Section 5.
+The [exact first indices](dd-moving-indices.md#result) and
+[gap below equality](dd-moving-gap.md#result) further require
+$\kappa\le7/29$ or $\kappa=1/3$ in (2).
 
 <a id="data"></a>
 

@@ -167,7 +167,9 @@ of $K(B,b)$ over $K$.
   of $k_{12}/t$. The [two crossings](../proofs/dd-moving-crossings.md#result)
   require $k_{12}\le\kappa(t+1)$ with $\kappa=\lim k_{12}/t$.
   If $\nu_1(D)<-1$ for the normalized polynomial gcd,
-  they give $\kappa\le1/3$. At equality the
+  the [exact indices](../proofs/dd-moving-indices.md#result)
+  and [binomial divisor test](../proofs/dd-moving-gap.md#result)
+  give $\kappa\le7/29$ or $\kappa=1/3$. At $1/3$ the
   [roots at the second crossing](../proofs/dd-moving-roots.md#result)
   require $\lim m_1/m_2\in\{2/3,1,4/3,5/3\}$ and
   $\lim(\log_{10}D)/m_2=2/3$. Excluding these identities
