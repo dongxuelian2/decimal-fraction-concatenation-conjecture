@@ -59,6 +59,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-discs.md](proofs/dd-moving-discs.md) | Exact degree of the DD common divisor at every slope in this order |
 | [proofs/dd-moving-pairs.md](proofs/dd-moving-pairs.md) | The last digit excess and an extra binomial from the paired roots |
 | [proofs/dd-moving-list.md](proofs/dd-moving-list.md) | Three possible slopes at the paired second crossing and a binomial condition in the other case |
+| [proofs/dd-moving-negative.md](proofs/dd-moving-negative.md) | The opposite crossing order with negative initial valuation of the second fraction |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |
 | [proofs/dd-common-growth.md](proofs/dd-common-growth.md) | The complementary bound for large common divisors and two unconditional ranges at fixed prefix ratio |
 | [proofs/dd-dyadic-gap.md](proofs/dd-dyadic-gap.md) | Both signs of the polynomial sphere at every dyadic depth, finite strips and $m_2\ll\log(2D)$ under (V) with a moving cofactor |

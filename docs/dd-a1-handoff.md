@@ -178,8 +178,11 @@ of $K(B,b)$ over $K$.
   second crossing, [the list](../proofs/dd-moving-list.md#result)
   reduces to $(s_3,\kappa)=(2,1/3),(3,1/20),(3,1/44)$.
   Otherwise use the [remaining binomial](../proofs/dd-moving-list.md#unpaired).
-  Excluding these identities and the opposite order of
-  the terms remains open.
+  In the [opposite order](../proofs/dd-moving-negative.md#result)
+  with $\nu_\alpha(G)<0$ we have $\kappa<1/9$ and
+  $-2<k_{12}-\kappa(t+1)<-1$. Excluding these identities
+  and treating $\nu_\alpha(G)\ge0$ in the latter order
+  remain open.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining

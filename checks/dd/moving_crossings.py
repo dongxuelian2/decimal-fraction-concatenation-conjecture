@@ -238,6 +238,38 @@ def check_paired_degrees() -> None:
     print("Paired slopes at z0 = 3:", sorted(slopes))
 
 
+def check_negative_first() -> None:
+    # Eliminate Q from (6) and (7) in the opposite crossing order.
+    d, h, r, m, eta = sp.symbols("d h r m eta")
+    lower = (2*h + 1 + eta)*(r + m)
+    upper = (1 - eta)*(d - 2*r - m)
+    assert sp.expand(upper - lower - ((1 - eta)*d - (2*h + 3 - eta)*r
+                                      - (2*h + 2)*m)) == 0
+    counts = [0, 0]
+    for h in (1, 2):
+        for d in range(2, 101):
+            for r in range(1, d):
+                for m in range(1, r + 1):
+                    if (2*h + 3)*r + (2*h + 2)*m >= d:
+                        continue
+                    for eta in (Fraction(1, 16), Fraction(1, 4), Fraction(1, 2)):
+                        if (2*h + 3 - eta)*r + (2*h + 2)*m > (1 - eta)*d:
+                            continue
+                        a = d*(2*h + 1 + eta)/(d - 2*r - m)
+                        b = d*(1 - eta)/(r + m)
+                        assert a <= b
+                        assert Fraction(m, d) <= (1 - eta)/(4*h + 5 - eta) < Fraction(1, 4*h + 5)
+                        assert (2*h + 3)*r < d
+                        for Q in (a, b):
+                            p = -Q
+                            w = h - (d - r)*Q/d
+                            assert 1 < 1 + eta + m*Q/d <= min(2, p - 2*w)
+                            assert eta + (r + m)*Q/d <= 1
+                        counts[h - 1] += 1
+    assert min(counts) > 0
+    print("Negative first valuation (h = 1, 2):", counts)
+
+
 if __name__ == "__main__":
     check_sphere()
     check_first()
@@ -247,4 +279,5 @@ if __name__ == "__main__":
     check_slope_gap()
     check_discs()
     check_paired_degrees()
+    check_negative_first()
     print("DD moving divisor checks passed.")
