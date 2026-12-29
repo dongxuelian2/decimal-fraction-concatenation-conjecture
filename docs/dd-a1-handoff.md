@@ -122,6 +122,17 @@ forces a double point at the first vertex. The
 [remaining equations](../proofs/word-quartic-equations.md#result)
 reduce to a single quartic with $L_2=1$, excluded by
 [the plane calculation](../proofs/word-quartic-plane.md#result).
+In every remaining degree the branch equation must also have
+[a triple point in the torus or a triple root on a Newton edge](../proofs/word-branch-triangles.md#result),
+allowing higher multiplicities in both alternatives. The proof
+uses a [mixed area bound](../proofs/word-newton-area.md#result)
+with the two decimal places kept separate. After the
+[side contacts](../proofs/word-branch-contacts.md#result) the
+only small polygons to test lie in
+[triangles](../proofs/word-branch-conic.md#triangles) or
+[parallelograms](../proofs/word-branch-parallelograms.md#first).
+The [checks](../checks/word/branch_area.py) cover the support
+identity, the area gains and the coefficient comparisons.
 The extension degree can also be even and greater than two,
 where no square root description of the whole field is available.
 

@@ -821,6 +821,12 @@ and [coefficient comparison](word-quartic-equations.md#result)
 leave just one equation with $L_2=1$. On its rational
 plane model the forced base multiplicities give incompatible
 bounds on the height of the sphere point.
+Under the same sublinear hypothesis every remaining double
+cover requires [multiplicity at least three](word-branch-triangles.md#result)
+on the plane torus or in an edge polynomial at a nonzero root.
+The [mixed area argument](word-newton-area.md#result) bounds
+the Newton polygon independently of the branch degree
+when the square-value test can use power two.
 
 For the same generic denominator point the
 [closed image of the denominator and sphere](word-incidence.md#result)

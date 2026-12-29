@@ -36,6 +36,9 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/word-quartic-vertices.md](proofs/word-quartic-vertices.md) | The first vertex of a quartic double cover and the two missing points over a ratio |
 | [proofs/word-quartic-equations.md](proofs/word-quartic-equations.md) | Reduction to one quartic with $L_2=1$ under (V) for sublinear excesses |
 | [proofs/word-quartic-plane.md](proofs/word-quartic-plane.md) | Excluding that equation by the degree and base points of the map to the sphere |
+| [proofs/word-newton-area.md](proofs/word-newton-area.md) | A degree-independent bound on Newton polygon area from the square-value inequality |
+| [proofs/word-branch-triangles.md](proofs/word-branch-triangles.md) | Under (V) with sublinear excesses, a double cover requires a triple point on the torus or a triple edge root |
+| [proofs/word-branch-contacts.md](proofs/word-branch-contacts.md) | Double contacts at the three sides, [triangles](proofs/word-branch-conic.md), [parallelograms](proofs/word-branch-parallelograms.md) and [algebra checks](checks/word/branch_area.py) |
 | [docs/frontier.md](docs/frontier.md) | Three-tier open frontier map, six proven $r=24$ barriers, and paper outline |
 | [proofs/common.md](proofs/common.md) | Carrier partition, integer sphere recovery, prime-power complement divisibility, Gaussian norm, and height bounds |
 | [proofs/a2-reduction.md](proofs/a2-reduction.md) | A2 13 first blocks, odd-tail effective bound $m_2 < 10^{100000+32400 m_3}$, even-tail 2/5-adic split, and smooth closure |
