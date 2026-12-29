@@ -14,7 +14,7 @@ $$
 $$
 The [finite calculation](#run) gives
 $$
-       \boxed{ r>32,\qquad r\mid\gcd(d_*,e+1) . }             \tag{1}
+       \boxed{ r>48,\qquad r\mid\gcd(d_*,e+1) . }             \tag{1}
 $$
 For the divisibility, $d_*/\gcd(d_*,e+1)$ divides every index
 of $J_*$ by equality of valuations with the constant term,
@@ -27,7 +27,7 @@ $$
 $$
 in the polynomial reduction, irrespective of $\gamma$ or the
 degree of $M$. Here $3\mid d_*$ and $r=3$. More generally if
-$M=T^n$ with $n\le32$ and $W,Z,j$ are polynomials in the
+$M=T^n$ with $n\le48$ and $W,Z,j$ are polynomials in the
 same monomial $T$, the reduced degree is at most $n$.
 The assertion on identities is unconditional. To use this on
 arbitrary sequences of lifts one needs
@@ -176,6 +176,7 @@ g++ -O3 -std=c++17 checks/a1/pure_residue.cpp -o residue
 python checks/a1/pure_residue_inputs.py 7 | ./residue --direct
 python checks/a1/pure_residue_inputs.py 7 | ./residue
 python checks/a1/pure_residue_inputs.py 32 | ./residue
+python checks/a1/pure_residue_inputs.py 48 | ./residue
 ~~~
 
 The [solver](../checks/a1/pure_residue.cpp) prints cumulative
@@ -188,8 +189,13 @@ strict range. The direct mode omits both shortcuts.
 | 7 | direct | 18 | 1099648 | 409 | 5 | 0 | 0 | 47889 | 0 |
 | 7 | both shortcuts | 18 | 409 | 409 | 5 | 26 | 76 | 739 | 0 |
 | 32 | both shortcuts | 290 | 183167 | 183167 | 29 | 25746 | 90719 | 177350 | 0 |
+| 48 | both shortcuts | 892 | 1294940 | 1294940 | 45 | 158653 | 741719 | 1040780 | 0 |
 
-At bound 32 there were 3219314 rectangle tests. The last two
-columns of the solver output count points checked individually
-and surviving points. Every row finished with zero survivors.
-This proves (1).
+The last two rows cover 118656 and 593928 conics, with
+3219314 and 18304442 rectangle tests, respectively. We reused
+the rows common to the two runs. The 48 calculation retains 256
+of the 290 old rows and adds 636. In the other 34 old rows a
+test of even powers is subsumed by a test of all powers.
+The last two columns of the solver output count points checked
+individually and surviving points. Every row finished with zero
+survivors. This proves (1).

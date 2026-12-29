@@ -410,7 +410,7 @@ $r=d/\gcd(d,l,p,\operatorname{supp}J)$, where $p=\deg Z$.
 The [determinant at both ends](../proofs/a1-pure-residue.md#ends)
 reduces the problem to a necessary conic test in degree $r$ or $2r$.
 The [coefficient calculation](../proofs/a1-pure-residue-test.md#result)
-gives $r>32$ and $r\mid\gcd(d,e+1)$ independently of the last step.
+gives $r>48$ and $r\mid\gcd(d,e+1)$ independently of the last step.
 
 The [negative dyadic weight](../proofs/a1-pure-dyadic-ends.md#negative)
 gives an upper bound on the degree of the first reduced numerator
