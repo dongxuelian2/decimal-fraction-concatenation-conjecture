@@ -31,6 +31,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/word-gap-count.md](proofs/word-gap-count.md) | Lattice planes through the integral difference between the radius and a coordinate |
 | [proofs/word-sextic-count.md](proofs/word-sextic-count.md) | Denominator directions for given numerators by complementary minors and a local determinant estimate |
 | [proofs/word-line-search.md](proofs/word-line-search.md) | DD and A1 line test with an explicit threshold and a [fixed-length search](checks/word/line_search.py) |
+| [proofs/dd-moving-descent.md](proofs/dd-moving-descent.md) | DD root overlap by descent, [outer crossing](proofs/dd-moving-outer-touch.md), [intermediate weight](proofs/dd-moving-middle.md) and [checks](checks/dd/moving_descent.py) |
 | [proofs/word-last-gap-ratios.md](proofs/word-last-gap-ratios.md) | Prime support of two last gap ratios in either prefix order for DD and A1 under (V) |
 | [proofs/word-square-values.md](proofs/word-square-values.md) | Monomial inequality for square values under (V) and the necessary singularity of a branch divisor |
 | [proofs/word-quartic-vertices.md](proofs/word-quartic-vertices.md) | The first vertex of a quartic double cover and the two missing points over a ratio |

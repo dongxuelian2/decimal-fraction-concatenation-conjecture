@@ -227,8 +227,21 @@ of $K(B,b)$ over $K$.
   apply also at higher positive heights in this order.
   In the [opposite order](../proofs/dd-moving-last-disc.md#result)
   the last passage through one excludes $\nu_\alpha(G)<0$
-  for every positive slope. At height one it remains to
-  treat $q_A\ge q_I$, $\nu_\alpha(G)\ge0$.
+  for every positive slope. For $q_A\ge q_I$,
+  $\nu_\alpha(G)\ge0$ the [outer root descent](../proofs/dd-moving-descent.md#result)
+  forces common initial roots of $D$ and $g$ when
+  $q<\alpha$, $\nu_q(G)\le-1$ and $\nu_q(L)<-1$.
+  At a [crossing](../proofs/dd-moving-outer-touch.md#strict)
+  $\nu_\sigma(G)=-1$, $\nu_\sigma(L)<-1$, the polynomial $g$
+  must have multiple least terms. For $h=1$ let $\beta$
+  be the zero of $\nu_q(TLA)$. In the
+  [open interval case](../proofs/dd-moving-middle.md#result)
+  $\alpha<\beta<1$ the sum of the extreme least indices
+  of $D$ at $\alpha$ is at most $m$ and $\nu_\alpha(G)=0$.
+  The [finite checks](../checks/dd/moving_descent.py) include
+  the simultaneous equalities on a translated disc. It remains
+  to exclude these reduced forms and the cases $\beta=\alpha$
+  or $\beta\ge1$.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining

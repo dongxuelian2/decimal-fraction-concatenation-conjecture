@@ -68,6 +68,12 @@ two candidates for $\ell$ for each possible number of roots
 of depth one.
 In the [opposite order](dd-moving-last-disc.md#result),
 $\deg D>0$ forces $\nu_\alpha(G)\ge0$.
+At an outer root of $D$ the [descent](dd-moving-descent.md#result)
+then gives an overlap with $g$ when $\nu_q(G)\le-1$ and
+$\nu_q(L)<-1$. At [the weight of $G$ equal to minus one](dd-moving-outer-touch.md#result)
+this forces multiple least terms of $g$ in the strict range.
+For $h=1$ the [intermediate weight](dd-moving-middle.md#result)
+also restricts the initial indices at $\alpha$.
 
 <a id="data"></a>
 
