@@ -40,6 +40,8 @@ def check_sphere() -> None:
     assert sp.expand((N - G)**2 + 2*G*(N - G) - 1 - F**2) == sphere
     E, W = (N - G)/(2*G), F/(2*G)
     assert sp.cancel(4*G**2*(E**2 + E - W**2 - 1/(4*G**2)) - sphere) == 0
+    K = (G/(sp.I*F) - 1)/2
+    assert sp.cancel(4*F**2*(K**2 + K) + N**2 - 1 - sphere) == 0
 
 
 def check_first() -> None:
@@ -274,14 +276,15 @@ def check_negative_first() -> None:
     print("Negative first valuation (h = 1, 2):", counts)
 
 
-def check_last_disc() -> None:
-    def multiply(a: int, b: int) -> int:
-        product = 0
-        while a:
-            product ^= b << ((a & -a).bit_length() - 1)
-            a &= a - 1
-        return product
+def multiply_f2(a: int, b: int) -> int:
+    product = 0
+    while a:
+        product ^= b << ((a & -a).bit_length() - 1)
+        a &= a - 1
+    return product
 
+
+def check_last_disc() -> None:
     def coprime(a: int, b: int) -> bool:
         while b:
             a, b = b, divide_f2(a, b)[1]
@@ -294,8 +297,8 @@ def check_last_disc() -> None:
         for b in range(2, 1 << 7):
             if not coprime(a, b):
                 continue
-            num, den = multiply(a, a ^ b), square_f2(b)
-            assert num == square_f2(a) ^ multiply(a, b)
+            num, den = multiply_f2(a, a ^ b), square_f2(b)
+            assert num == square_f2(a) ^ multiply_f2(a, b)
             assert coprime(num, den) and num.bit_length() > 1
             count += 1
     assert count
@@ -303,8 +306,40 @@ def check_last_disc() -> None:
     # dividing X. The comparison at every residue root matters.
     X, Y = 0b1100, 0b101
     assert not divide_f2(square_f2(X), Y)[1] and divide_f2(X, Y)[1]
-    assert multiply(Y, 0b100) == multiply(X, 0b11)
+    assert multiply_f2(Y, 0b100) == multiply_f2(X, 0b11)
     print("Last disc, reduced fractions over F_2:", count)
+
+
+def check_cubic() -> None:
+    # Test membership in K^2+K by stripping the highest monomial.
+    # A polynomial right side allows only polynomial K.
+    def in_image(poly: int) -> bool:
+        while poly:
+            degree = poly.bit_length() - 1
+            if degree == 0 or degree % 2:
+                return False
+            poly ^= (1 << degree) ^ (1 << (degree//2))
+        return True
+
+    cubics = comparisons = 0
+    for u in range(2, 1 << 14):
+        square = square_f2(u)
+        assert in_image(square ^ u)
+        for e in (0, 1):
+            assert not in_image(multiply_f2(square, u ^ e))
+            cubics += 1
+    for h in range(1, 25):
+        for ell in range((h + 1)//2, 3*h + 1):
+            b = Fraction(2*ell + 2*h + 1, 3)
+            r = ell + h - b
+            assert b > h and b - 1 == 2*r > 0
+            assert (2*h < b) == (ell >= 2*h)
+            for z in (1, 2, 5):
+                for y in (-2*b, -z - 1, -z, -z + Fraction(1, 6), 0, r - Fraction(1, 12)):
+                    x = min(b, b + z + y)
+                    assert y < r and min(2*x, 1 + x) > 2*y
+                    comparisons += 1
+    print(f"Inner discs: {cubics} cubics, {comparisons} strict comparisons.")
 
 
 if __name__ == "__main__":
@@ -318,4 +353,5 @@ if __name__ == "__main__":
     check_paired_degrees()
     check_negative_first()
     check_last_disc()
+    check_cubic()
     print("DD moving divisor checks passed.")

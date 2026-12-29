@@ -34,6 +34,9 @@ be one of these two weights.
 No assertion of existence is made. The two cases at
 $\kappa=1/3$ each account for two of the
 [four endpoint ratios](dd-moving-roots.md#result).
+Both cases must satisfy the
+[inner root bounds](dd-moving-cubic.md#result), including
+$\ell\ge2h$ and odd $h$.
 
 <a id="data"></a>
 

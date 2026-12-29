@@ -182,6 +182,9 @@ of $K(B,b)$ over $K$.
   second crossing, [the list](../proofs/dd-moving-list.md#result)
   reduces to $(s_3,\kappa)=(2,1/3),(3,1/20),(3,1/44)$.
   Otherwise use the [remaining binomial](../proofs/dd-moving-list.md#unpaired).
+  For both kinds of second crossing the
+  [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
+  gives $w\ge2$ and $\ell=v_2(f(0))\ge2$.
   In the [opposite order](../proofs/dd-moving-last-disc.md#result)
   the last passage through one excludes $\nu_\alpha(G)<0$
   for every positive slope. The cases $\nu_\alpha(G)\ge0$
