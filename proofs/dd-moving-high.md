@@ -27,6 +27,8 @@ least term at an irrational weight.
   hold. In particular $m/d>1/2$, $\nu_\alpha(G)=0$ and there
   is a root of $Y$ strictly between $\sigma$ and $\alpha$.
   For $\beta\ge1$ we also have $\alpha>2/3$.
+  The [two ranges at weight one](dd-moving-unit-parity.md#result)
+  force $m_2+v_2(B)-v_2(b)$ even in this alternative.
 * **II.** Necessarily $\beta>1$, $1/2\le\alpha<1$ and $m<d$.
   Throughout $\alpha<q<1$ we have
   $$

@@ -1,4 +1,6 @@
-"""Finite polynomial checks for dd-moving-high.md, over F_2."""
+"""Crossings at one and the parity of the middle length, over F_2."""
+
+from math import gcd
 
 from moving_crossings import square_f2
 from moving_descent import degree, derivative, times
@@ -55,6 +57,31 @@ def highest():
     print(f"{total} highest denominator forms, {kept} squares in the scaled variable.")
 
 
+def parity_at_one():
+    tested = matched = 0
+    for d in range(1, 14):
+        for a in range(1-d, d+2):
+            b = d//gcd(d, 1-a)
+            for D in range(1, 1 << d):
+                i = order(D)
+                mask = sum(1 << k for k in range(i, d, b))
+                if D & ~mask:
+                    continue
+                tested += 1
+                word = D ^ (D << d)
+                assert word.bit_count() == 2*D.bit_count()
+                allowed = sum(1 << k for k in range(i, 2*d, 2*b))
+                passes = i % 2 == 0 and not word & ~allowed
+                assert passes == (not d % 2 and a % 2 == 1 and
+                                  not derivative(D) and not D & ~allowed)
+                if passes:
+                    matched += 1
+                    assert all((d*j+a-1) % 2 == 0 for j in range(-2, 3))
+    assert matched
+    print(f"{tested} pairs of supports and weights, {matched} square supports.")
+
+
 if __name__ == "__main__":
     weight_one()
     highest()
+    parity_at_one()

@@ -280,6 +280,9 @@ of $K(B,b)$ over $K$.
   For every $\alpha<1$ the [higher crossing](../proofs/dd-moving-high.md#result)
   forces $-1<\nu_1(D)<0$. The same interior root condition
   holds if $\nu_\alpha(G)=0$, even if $\beta\ge1$.
+  In this alternative the [two ranges at one](../proofs/dd-moving-unit-parity.md#result)
+  force $m_2+v_2(B)-v_2(b)$ even, hence $m_2$ even for odd
+  one-digit tails.
   Otherwise $\beta>1$, $1/2\le\alpha<1$, $m<d$ and
   $\nu_q(G)=1+\nu_q(D)$ throughout $\alpha<q<1$.
   Both alternatives require [a square at the highest root](../proofs/dd-moving-high.md#root)

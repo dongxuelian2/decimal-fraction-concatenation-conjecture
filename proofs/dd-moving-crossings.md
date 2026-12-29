@@ -88,6 +88,9 @@ The [two alternatives](dd-moving-high.md#result) show
 $0<\alpha\le1$ and $-1\le\nu_1(D)<0$ at height one,
 including $\beta\ge1$. Thus there must be a
 [root of $D$ above weight one](dd-moving-high.md#root).
+When $\alpha<1$ and $\nu_\alpha(G)=0$, the
+[support at one](dd-moving-unit-parity.md#result) also requires
+$m_2+v_2(B)-v_2(b)$ even.
 
 <a id="data"></a>
 
