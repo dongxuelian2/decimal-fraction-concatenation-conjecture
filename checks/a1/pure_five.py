@@ -1,6 +1,7 @@
-"""Algebra and finite checks for a1-pure-five.md and a1-pure-overlap.md."""
+"""Checks for the A1 pure-prefix comparisons at 5, overlap and copied terms."""
 
 from fractions import Fraction
+from itertools import product
 from math import gcd
 
 import sympy as sp
@@ -156,9 +157,65 @@ def real_margins():
     assert (2+2*c)**5 > 10**3
 
 
+def copied_terms():
+    # In odd characteristic the constant term fixes the two choices of
+    # square root. Build each possible E coefficient by coefficient.
+    def degree(F):
+        return max(i for i, x in enumerate(F) if x)
+
+    checked = found = 0
+    for d in range(2, 5):
+        for r in range(1, d):
+            for B in range(d-r, d):
+                m = B+r-d
+                for A in range(1, B+1):
+                    for tail in product(range(5), repeat=B+r):
+                        P = (1,)+tail
+                        U = P[:A+r]+(0,)*(B-A+1)
+                        # Test E^2=-2c U(P-S^d E) with a_1^2=-2c.
+                        for a in (1, 2, 3, 4):
+                            checked += 1
+                            E = [a]
+                            for i in range(1, m+1):
+                                rhs = a*a*sum(U[j]*P[i-j] for j in range(i+1))
+                                cross = sum(E[j]*E[i-j] for j in range(1, i))
+                                E.append((rhs-cross)*pow(2*a, -1, 5) % 5)
+                            if any(U[m+1:]):
+                                # U Q = E^2, Q=P-S^d E. Check the
+                                # degree obstruction without truncating U.
+                                Q = P[:d]+tuple((p-e) % 5 for p, e in zip(P[d:], E))
+                                assert degree(U)+degree(Q) > 2*degree(E)
+                                continue
+                            assert all((e-a*u) % 5 == 0 for e, u in zip(E, U))
+                            want = U[:d]+tuple(E)
+                            if P == want:
+                                assert A+r <= d
+                                found += 1
+    assert found > 0
+    return checked, found
+
+
+def precision():
+    j, h, dj, dh = sp.symbols("j h dj dh")
+    assert sp.expand((dj*h+j*dh)**2-h*(dj**2*h+2*j*dj*dh)-j**2*dh**2) == 0
+    for j0, a, R in product((1, 2, 3, 4), range(-6, 7), range(1, 11)):
+        if R % 2:
+            assert (Fraction(-R, 2)-a).denominator == 2
+            continue
+        c = pow(2, R+2*a, 5)*pow(j0, -1, 5)
+        assert ((-2*c) % 5 in (1, 4)) == (j0 in (2, 3))
+    for e in range(2, 17, 2):
+        for j in sp.divisors(10**(e+1)+1):
+            if j % 4 == 3 and j % 5 in (2, 3):
+                assert j % 8 == 7
+
+
 if __name__ == "__main__":
     identities()
     real_margins()
+    precision()
+    checked, found = copied_terms()
+    print(f"Two copies at 5: {checked} coefficient cases, {found} matches.")
     factors, shared = factors_at_five()
     print(f"Overlap at 5: {overlap_degrees()} degree cases, {factors} "
           f"rational factors and {shared} pairs with common residue roots.")

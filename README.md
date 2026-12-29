@@ -110,6 +110,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-strict-crossing.md](proofs/a1-pure-strict-crossing.md) | The strict crossing at odd degree forces $e$ even and negative displacements of both $g$ and $k$ |
 | [proofs/a1-pure-five.md](proofs/a1-pure-five.md) | Two weights at 5 exclude odd parameter degree and give a strict upper slope for even $e$ under (V) |
 | [proofs/a1-pure-overlap.md](proofs/a1-pure-overlap.md) | Odd reduced denominator of $\ell$ for all $e$ and a factor of 5 required by the strict displacement inequality |
+| [proofs/a1-pure-copies.md](proofs/a1-pure-copies.md) | Two copies of the initial polynomial at 5 and an upper bound on the displacement when the balanced weight is positive |
 | [proofs/window-even-valuation.md](proofs/window-even-valuation.md) | A unit gap and a sign test for Gaussian norms with even base valuations |
 | [proofs/a1-pure-large.md](proofs/a1-pure-large.md) | Finiteness for every $\delta>g$ under (V) and unconditionally in the stated polynomial ray range |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |

@@ -292,7 +292,10 @@ $2Z_0<\kappa R$, we need $5\mid\gcd(d,e+1)$, $l>d$ and
 $f+p+h\le d$. If $\lambda_b>0$, the
 [common root calculation](../proofs/a1-pure-overlap.md#overlap)
 requires the reductions of $j^2$ and $Q/j$ to share a factor
-of degree at least $2(2f-l+h)$. For $\lambda_b\le0$ the
+of degree at least $2(2f-l+h)$. In this positive-weight case
+[two copies of the low part](../proofs/a1-pure-copies.md#result)
+force even $e,R$, $j\equiv7\bmod8$, $Z_0<1-R/2$ and
+$(f+h)R\le4d\,v_5(\gcd(d,e+1))$. For $\lambda_b\le0$ the
 [real comparison](../proofs/a1-pure-overlap.md#real)
 leaves $R=1$ and $0.3<\kappa<0.5$. The equality
 $2Z_0=\kappa R$ remains open, including $R=Z_0=0$.

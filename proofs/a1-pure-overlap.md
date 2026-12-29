@@ -32,6 +32,11 @@ At $R=0$ we obtain $Z_0\le0$ and
 $Z_0<0\Rightarrow 4f+2h\le 3l$. The equality case
 $2Z_0=\kappa R$ is separate.
 
+For the first line of the display with $\lambda_b>0$,
+[two copies of the low part](a1-pure-copies.md#result)
+also force even $e,R$, $j\equiv7\bmod8$ and
+$R<8v_5(\gcd(d,e+1))/\ell$.
+
 As before, the one-variable reduction on arbitrary unbounded
 families uses [(V)](window-torus.md#scope) and convergent length
 ratios. We work on the resulting coefficient specializations.
