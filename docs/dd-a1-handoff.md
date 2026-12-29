@@ -251,9 +251,15 @@ of $K(B,b)$ over $K$.
   $\sigma$ and $\alpha$. The first change of slope has a
   square condition on the reduction of $F$.
   The [finite checks](../checks/dd/moving_descent.py) include
-  the simultaneous equalities on a translated disc. It remains
-  to exclude the roots above weight one in this case and handle
-  $\beta=\alpha$ or $\beta\ge1$.
+  the simultaneous equalities on a translated disc.
+  The [coincidence calculation](../proofs/dd-moving-coincidence.md#result)
+  excludes $\alpha=\beta<1$. It forces $m=d$ before the
+  [coefficient of degree $3d/2$](../proofs/dd-moving-coincidence-gap.md#half)
+  gives a contradiction. The [checks](../checks/dd/coincidence.py)
+  recover the second numerator from the word and verify the
+  coefficient comparison for both signs.
+  It remains to exclude the interior roots in the middle
+  interval and handle $\beta\ge1$.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining

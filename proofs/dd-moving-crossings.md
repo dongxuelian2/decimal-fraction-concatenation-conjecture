@@ -82,6 +82,8 @@ requires $\kappa>1/2$ and $-1<\nu_1(D)<0$.
 At $\sigma$ the [cancellation](dd-moving-cancellation.md#result)
 fixes both leading fractions. There must be a root of $Y$
 strictly between these two weights $\sigma$ and $\alpha$.
+The [coincidence calculation](dd-moving-coincidence.md#result)
+excludes $\alpha=\beta<1$.
 
 <a id="data"></a>
 

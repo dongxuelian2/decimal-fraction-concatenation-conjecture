@@ -19,6 +19,8 @@ $$
 $$
 Let $\beta$ be the zero of $p-\lambda=\nu_q(TLA)$.
 It is unique by strict increase, and $\beta\ge\alpha$.
+In fact [coincidence below one](dd-moving-coincidence.md#result)
+is impossible.
 We prove that if
 $$
                          \alpha<\beta<1,                      \tag{1}
