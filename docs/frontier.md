@@ -23,6 +23,8 @@ For the intersection problem, the [joint bound](../proofs/a2-ray24-intersection.
 
 For the DD and A1 reductions under (V), the [continuation notes](dd-a1-handoff.md) link each remaining case to its last proved estimates and open steps.
 
+Unconditionally, at total denominator length $M$, the [joint upper bounds](../proofs/word-gap-count.md#result) for DD and A1 are $10^{(7/8)M+o(M)}$ for all lifts and $10^{(3/5)M+o(M)}$ after identifying proportional numerators at each denominator triple.
+
 | Branch | Remaining Bounded / Local Channels | Reference |
 |---|---|---|
 | A2 odd tails | Within $m_2 < 10^{294400}$: $m_3=3$ with $\gcd(b_2,b_3)>1, 5 \nmid b_2 b_3$, and non-5-deep $m_3 \in \lbrace 4, 5, 6 \rbrace$ | [a2-reduction.md](../proofs/a2-reduction.md#a2-g17) |

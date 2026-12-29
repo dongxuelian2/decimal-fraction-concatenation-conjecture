@@ -24,6 +24,8 @@ For a search that obtains the possible line from a short lattice
 vector, see [the line test](word-line-search.md#result). Its
 [decimal filter](word-line-search.md#filter) extends the estimate
 below to prescribed inputs without requiring a known lift.
+For counts summed over all denominators at a given $M$ see
+[the integral gap count](word-gap-count.md#result).
 
 There is a separation statement behind the count. In the
 notation of [the inverse form](word-spacing.md#spacing) put

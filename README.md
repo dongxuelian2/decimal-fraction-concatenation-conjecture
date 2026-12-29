@@ -24,6 +24,8 @@ The global conjecture states that this equation has no solutions in positive red
 | Path | Responsibility and Contents |
 |---|---|
 | [docs/dd-a1-handoff.md](docs/dd-a1-handoff.md) | DD and A1 proof dependencies, open cases and starting points for further work |
+| [proofs/word-gap-count.md](proofs/word-gap-count.md) | Unconditional joint DD and A1 bounds at total denominator length $M$ with exponents $7M/8+o(M)$ for all lifts and $3M/5+o(M)$ with numerator directions counted once per denominator triple |
+| [proofs/word-sextic-count.md](proofs/word-sextic-count.md) | Denominator directions for given numerators by complementary minors and a local determinant estimate |
 | [proofs/word-line-search.md](proofs/word-line-search.md) | DD and A1 line test with an explicit threshold and a [fixed-length search](checks/word/line_search.py) |
 | [proofs/word-last-gap-ratios.md](proofs/word-last-gap-ratios.md) | Prime support of two last gap ratios in either prefix order for DD and A1 under (V) |
 | [proofs/word-square-values.md](proofs/word-square-values.md) | Monomial inequality for square values under (V) and the necessary singularity of a branch divisor |

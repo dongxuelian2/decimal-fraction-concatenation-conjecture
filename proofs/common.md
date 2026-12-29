@@ -703,6 +703,10 @@ For a moving conic, the same two-row minors control the
   gives a smooth genus-four curve on the sphere. Its cubic
   equation is $\sum_i B_i a_i/w_i=\alpha$ in the chart
   $w_i=r_i/\mathcal R$.
+  At $\log_{10}\gcd(b_1,b_2,b_3)\in[c,c+1)$ the
+  [sextic count](word-sextic-count.md#result) bounds the number
+  of denominator directions by
+  $10^{\max(0,M+m_1-k-6c)/18+o(M)}$ where $k=s_2+s_3$.
 * [Uniform separation](word-separation.md#result) gives at most
   $10^{o(M)}$ projective numerator points at **each** denominator
   triple, with $M=m_1+m_2+m_3$. For large $M$ distinct points
@@ -713,10 +717,10 @@ For a moving conic, the same two-row minors control the
   local conditions when $A\le10^{2(M+\max(s_2,s_3)-6)}$.
   This covers all sufficiently large inputs passing a test
   on just the denominators and lengths.
-* For $M=m_1+m_2+m_3$ the [count over both branches](word-spacing.md#result)
-  is at most $10^{(33/35)M+o(M)}$, counting all numerator multiples.
+* For $M=m_1+m_2+m_3$ the [count over both branches](word-gap-count.md#result)
+  is at most $10^{(7/8)M+o(M)}$, counting all numerator multiples.
   At fixed denominators, identifying proportional numerator triples
-  before summing gives the bound $10^{(5/8)M+o(M)}$.
+  before summing gives the bound $10^{(3/5)M+o(M)}$.
 * Fixing any two denominators gives finiteness in A1. Use
   [C11](#c11), [the prefix bound](a1-two-denominators.md#theorem)
   and [the middle gap](outer-denominators.md#result). In DD the

@@ -15,6 +15,11 @@ $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)
 of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
 in either branch. Proportional triples count once.
+With $M=m_1+m_2+m_3$, the [unconditional joint bounds](../proofs/word-gap-count.md#result)
+after summing over denominators are $10^{(3/5)M+o(M)}$ with this
+convention and $10^{(7/8)M+o(M)}$ counting every numerator multiple.
+The second estimate also uses [a determinant bound at a fixed
+numerator direction](../proofs/word-sextic-count.md#result).
 For fixed lengths, [one reduced basis per local choice and sign](../proofs/word-line-search.md#result)
 suffices whenever $A\le10^{2(M+\max(s_2,s_3)-6)}$ in that notation.
 The [input filter](../proofs/word-line-search.md#filter) makes

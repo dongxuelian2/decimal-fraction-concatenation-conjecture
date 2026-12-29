@@ -30,6 +30,8 @@ also after summing over all length profiles with the same $M$, since
 These are counting bounds. They leave open whether any lift exists.
 For a uniform bound **before summing over the denominators** see
 [separation at a fixed denominator triple](word-separation.md#result).
+For the sharper exponents $7/8$ and $3/5$ over all denominators
+see [the integral gap count](word-gap-count.md#result).
 
 The starting point is a comparison of **two** possible lifts. Their
 distance on the unit sphere is measured by a rational bilinear form.
