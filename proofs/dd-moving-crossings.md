@@ -74,6 +74,11 @@ $\nu_q(L)<-1$. At [the weight of $G$ equal to minus one](dd-moving-outer-touch.m
 this forces multiple least terms of $g$ in the strict range.
 For $h=1$ the [intermediate weight](dd-moving-middle.md#result)
 also restricts the initial indices at $\alpha$.
+When $\alpha<\beta<1$ with $\nu_\beta(TLA)=0$, the
+[orders below $\alpha$](dd-moving-outer-orders.md#result)
+force a unique $\sigma$ with $\nu_\sigma(G)=\nu_\sigma(L)=-1$.
+The [strict bound](dd-moving-strict-slope.md#result) then
+requires $\kappa>1/2$ and $-1<\nu_1(D)<0$.
 
 <a id="data"></a>
 

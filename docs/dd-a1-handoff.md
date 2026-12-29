@@ -238,10 +238,16 @@ of $K(B,b)$ over $K$.
   [open interval case](../proofs/dd-moving-middle.md#result)
   $\alpha<\beta<1$ the sum of the extreme least indices
   of $D$ at $\alpha$ is at most $m$ and $\nu_\alpha(G)=0$.
+  The [orders at every outer root](../proofs/dd-moving-outer-orders.md#orders)
+  are nondecreasing from $Y$ to $D$ to $g$. This forces
+  $\nu_\sigma(L)=-1$ at the unique $\sigma$ with $\nu_\sigma(G)=-1$.
+  The [two slope bounds](../proofs/dd-moving-strict-slope.md#bounds)
+  and [half slope exclusion](../proofs/dd-moving-strict-slope.md#half)
+  require $\kappa>1/2$ and $-1<\nu_1(D)<0$.
   The [finite checks](../checks/dd/moving_descent.py) include
   the simultaneous equalities on a translated disc. It remains
-  to exclude these reduced forms and the cases $\beta=\alpha$
-  or $\beta\ge1$.
+  to exclude the roots above weight one in this case and handle
+  $\beta=\alpha$ or $\beta\ge1$.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining

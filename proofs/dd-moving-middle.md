@@ -43,6 +43,10 @@ index throughout $q<\alpha$. If $\nu_\sigma(G)=-1$
 with $\sigma<\alpha$ and $\lambda(\sigma)>1$,
 the [outer reduction](dd-moving-outer-touch.md#strict)
 must therefore be inseparable.
+In fact the [outer orders](dd-moving-outer-orders.md#result)
+force $\lambda(\sigma)=1$ at a unique such weight, and the
+[strict slope](dd-moving-strict-slope.md#result) gives
+$m/d>1/2$ and $\nu_1(D)<0$.
 
 <a id="positive"></a>
 

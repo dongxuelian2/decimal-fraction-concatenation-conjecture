@@ -1,4 +1,4 @@
-"""Finite checks for dd-moving-descent, dd-moving-outer-touch and dd-moving-middle.
+"""Check the DD outer descent, middle interval, outer orders and strict slope.
 
 Bits encode polynomials over F_2. These checks include the simultaneous
 equalities and examples showing why the equation from the word matters.
@@ -106,9 +106,62 @@ def last_weight():
     print(f"{total} leading denominator forms at weight one.")
 
 
+def initial_parity():
+    # Work in V. Only the term at M can evade the parity of U below M.
+    cases = multiple = 0
+    for mask in range(1, 1 << 10):
+        u = square_f2(mask) << 1
+        assert gcd_poly(1 ^ u, derivative(u)) == 1
+        d = (u & -u).bit_length()-1
+        for M in range(degree(u)+1, 2*d+1):
+            f = 1 ^ u ^ (1 << M)
+            # A square Y dividing f must divide f' as well.
+            g = gcd_poly(f, derivative(f))
+            assert degree(g) < M-d and not divide_f2(u, g)[1]
+            cases += 1
+            multiple += g != 1
+    assert multiple
+    print(f"{cases} top terms, {multiple} with a repeated root.")
+
+
+def slope_bounds():
+    cases = equal = 0
+    for d in range(1, 45):
+        for j in range(d):
+            for e in range(d-j+1):
+                for l in range(j+1):
+                    for m in range((d+3*j+e+1)//2, d+2*l):
+                        # Test the bounds on B by cross multiplication.
+                        cases += 1
+                        den = 2*m+d-j-e
+                        assert 2*m*(2*d+2*j) >= (d+3*j)*den
+                        assert 2*(d-m+2*l) <= d+j
+                        if 2*m*d <= (d-m+2*l)*den:
+                            assert e == l == j == 0 and 2*m == d
+                            equal += 1
+    assert equal == 22
+    print(f"{cases} slope bounds, {equal} equalities.")
+
+
+def half_slope():
+    count = 0
+    for m in range(1, 18):
+        # The right side has degree 2m in 1/S. Enumerate all possible
+        # nonconstant parts of K, and then recover the reversed D'.
+        for k in range(1 << m, 2 << m, 2):
+            rhs = square_f2(k) ^ k
+            if rhs & ((1 << m)-1) == 0:
+                assert rhs ^ (1 << m) == 1 << (2*m)
+            count += 1
+    print(f"{count} Artin-Schreier polynomials in the half slope check.")
+
+
 if __name__ == "__main__":
     check_sphere()
     descent()
     outer()
     switches()
     last_weight()
+    initial_parity()
+    slope_bounds()
+    half_slope()
