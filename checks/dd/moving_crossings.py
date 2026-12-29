@@ -38,6 +38,8 @@ def check_sphere() -> None:
     E = N - 1 - G
     assert sp.expand(E**2 - F**2 + 2*G + 2*(1 + G)*E) == sphere
     assert sp.expand((N - G)**2 + 2*G*(N - G) - 1 - F**2) == sphere
+    E, W = (N - G)/(2*G), F/(2*G)
+    assert sp.cancel(4*G**2*(E**2 + E - W**2 - 1/(4*G**2)) - sphere) == 0
 
 
 def check_first() -> None:
@@ -265,9 +267,44 @@ def check_negative_first() -> None:
                             w = h - (d - r)*Q/d
                             assert 1 < 1 + eta + m*Q/d <= min(2, p - 2*w)
                             assert eta + (r + m)*Q/d <= 1
+                            assert 1 + eta + m*Q/d < 2
+                            assert w - p > 1
                         counts[h - 1] += 1
     assert min(counts) > 0
     print("Negative first valuation (h = 1, 2):", counts)
+
+
+def check_last_disc() -> None:
+    def multiply(a: int, b: int) -> int:
+        product = 0
+        while a:
+            product ^= b << ((a & -a).bit_length() - 1)
+            a &= a - 1
+        return product
+
+    def coprime(a: int, b: int) -> bool:
+        while b:
+            a, b = b, divide_f2(a, b)[1]
+        return a == 1
+
+    # K = a/b. In lowest terms K^2 + K cannot be a nonzero
+    # constant divided by a nonconstant polynomial.
+    count = 0
+    for a in range(1, 1 << 7):
+        for b in range(2, 1 << 7):
+            if not coprime(a, b):
+                continue
+            num, den = multiply(a, a ^ b), square_f2(b)
+            assert num == square_f2(a) ^ multiply(a, b)
+            assert coprime(num, den) and num.bit_length() > 1
+            count += 1
+    assert count
+    # K = 1/S gives Y/X = (S+1)/S^2 with Y | X^2 but Y not
+    # dividing X. The comparison at every residue root matters.
+    X, Y = 0b1100, 0b101
+    assert not divide_f2(square_f2(X), Y)[1] and divide_f2(X, Y)[1]
+    assert multiply(Y, 0b100) == multiply(X, 0b11)
+    print("Last disc, reduced fractions over F_2:", count)
 
 
 if __name__ == "__main__":
@@ -280,4 +317,5 @@ if __name__ == "__main__":
     check_discs()
     check_paired_degrees()
     check_negative_first()
+    check_last_disc()
     print("DD moving divisor checks passed.")

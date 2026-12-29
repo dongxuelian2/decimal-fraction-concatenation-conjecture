@@ -30,6 +30,10 @@ In particular for odd one-digit DD tails we get
 $\kappa<1/9$ and $-2<k-\kappa(m_2+1)<-1$ in (1).
 The case $\nu_\alpha(G)\ge0$ in this order is not covered.
 
+The [last passage through one](dd-moving-last-disc.md#result)
+uses Sections 2–4 below to rule out (1) altogether. In
+particular (2) describes an intermediate step in that proof.
+
 The argument below includes a local inequality that applies
 even when the hypothesis $\lambda>2$ in the
 [disc proof](dd-moving-discs.md#setup) fails.

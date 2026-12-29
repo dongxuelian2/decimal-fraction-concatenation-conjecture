@@ -51,8 +51,8 @@ The [root discs](dd-moving-discs.md#result) give equality
 in the degree bound throughout (2), with
 [three possible slopes](dd-moving-list.md#result) when
 both quotients have roots at the second crossing.
-In the [opposite order](dd-moving-negative.md#result),
-$\nu_\alpha(G)<0$ implies $\kappa<1/(4h+5)$.
+In the [opposite order](dd-moving-last-disc.md#result),
+$\deg D>0$ forces $\nu_\alpha(G)\ge0$.
 
 <a id="data"></a>
 
