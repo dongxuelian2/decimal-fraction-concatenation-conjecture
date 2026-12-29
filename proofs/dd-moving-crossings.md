@@ -84,6 +84,10 @@ fixes both leading fractions. There must be a root of $Y$
 strictly between these two weights $\sigma$ and $\alpha$.
 The [coincidence calculation](dd-moving-coincidence.md#result)
 excludes $\alpha=\beta<1$.
+The [two alternatives](dd-moving-high.md#result) show
+$0<\alpha\le1$ and $-1\le\nu_1(D)<0$ at height one,
+including $\beta\ge1$. Thus there must be a
+[root of $D$ above weight one](dd-moving-high.md#root).
 
 <a id="data"></a>
 

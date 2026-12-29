@@ -49,6 +49,9 @@ In fact the [outer orders](dd-moving-outer-orders.md#result)
 force $\lambda(\sigma)=1$ at a unique such weight, and the
 [strict slope](dd-moving-strict-slope.md#result) gives
 $m/d>1/2$ and $\nu_1(D)<0$.
+For $\alpha<1\le\beta$ the [higher crossing](dd-moving-high.md#result)
+extends this conclusion in case I and gives a different pair
+of slopes throughout case II.
 
 <a id="positive"></a>
 

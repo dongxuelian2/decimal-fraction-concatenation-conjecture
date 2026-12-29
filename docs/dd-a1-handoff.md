@@ -258,8 +258,16 @@ of $K(B,b)$ over $K$.
   gives a contradiction. The [checks](../checks/dd/coincidence.py)
   recover the second numerator from the word and verify the
   coefficient comparison for both signs.
-  It remains to exclude the interior roots in the middle
-  interval and handle $\beta\ge1$.
+  For every $\alpha<1$ the [higher crossing](../proofs/dd-moving-high.md#result)
+  forces $-1<\nu_1(D)<0$. The same interior root condition
+  holds if $\nu_\alpha(G)=0$, even if $\beta\ge1$.
+  Otherwise $\beta>1$, $1/2\le\alpha<1$, $m<d$ and
+  $\nu_q(G)=1+\nu_q(D)$ throughout $\alpha<q<1$.
+  Both alternatives require [a square at the highest root](../proofs/dd-moving-high.md#root)
+  in the variable of the residue field. The
+  [degree checks](../checks/dd/high_crossing.py) cover both
+  reductions at one. It remains to control these roots above
+  one and the separate case $\alpha=1$.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining
