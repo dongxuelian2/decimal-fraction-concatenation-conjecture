@@ -55,6 +55,9 @@ For both kinds of second crossing a
 [cubic at the inner roots](dd-moving-cubic.md#result) gives
 $\ell\ge2h$ and odd $h$. Thus in (7) below one also has
 $u\le-2h-(1+\kappa)\alpha$.
+The [root depth interval](dd-moving-depths.md#result) gives
+two candidates for $\ell$ for each possible number of roots
+of depth one.
 In the [opposite order](dd-moving-last-disc.md#result),
 $\deg D>0$ forces $\nu_\alpha(G)\ge0$.
 

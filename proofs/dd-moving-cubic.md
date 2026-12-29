@@ -21,6 +21,8 @@ This covers both the paired and the unpaired cases in the
 For $h=1$ it also requires $v_2(g(0))\ge2$ and $v_2(2+\delta)\ge3$.
 In the [odd one-digit case](dd-odd-windows.md#depth) this removes
 the entire depth $w=1$ in this order of the crossings.
+The [lower bound on the root depths](dd-moving-depths.md#result)
+also gives a finite list for $\ell$ at fixed $J,h$.
 
 The calculation uses polynomial identities. The application to
 general lifts retains [(V) and the algebraicity assumptions](dd-moving-crossings.md#result).

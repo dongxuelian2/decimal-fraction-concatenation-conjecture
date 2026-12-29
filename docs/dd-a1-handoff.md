@@ -198,6 +198,10 @@ of $K(B,b)$ over $K$.
   For both kinds of second crossing the
   [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
   gives $w\ge2$ and $\ell=v_2(f(0))\ge2$.
+  The [depth interval](../proofs/dd-moving-depths.md#result)
+  leaves two consecutive values of $\ell$ for each possible
+  count of roots of depth one. In particular $\ell=2$ or 3
+  when the odd part of $J=(d+m)/2$ is at most 3.
   In the [opposite order](../proofs/dd-moving-last-disc.md#result)
   the last passage through one excludes $\nu_\alpha(G)<0$
   for every positive slope. The cases $\nu_\alpha(G)\ge0$

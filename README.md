@@ -65,6 +65,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-pairs.md](proofs/dd-moving-pairs.md) | The last digit excess and an extra binomial from the paired roots |
 | [proofs/dd-moving-list.md](proofs/dd-moving-list.md) | Three possible slopes at the paired second crossing and a binomial condition in the other case |
 | [proofs/dd-moving-cubic.md](proofs/dd-moving-cubic.md) | Root depth bounds for both second crossings, forcing odd $h$ and $\ell\ge2h$ |
+| [proofs/dd-moving-depths.md](proofs/dd-moving-depths.md) | A lower bound on each root depth and two values of $\ell$ per count of roots of depth one |
 | [proofs/dd-moving-negative.md](proofs/dd-moving-negative.md) | The opposite crossing order with negative initial valuation of the second fraction |
 | [proofs/dd-moving-last-disc.md](proofs/dd-moving-last-disc.md) | Exclusion of this negative case at all slopes by comparing multiplicities on a translated disc |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |

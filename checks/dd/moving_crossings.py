@@ -37,6 +37,7 @@ def check_sphere() -> None:
     assert sp.expand((N + 1 + F + G)**2 - 2*(N**2 + N*(1 + F + G) + pairs)) == -sphere
     E = N - 1 - G
     assert sp.expand(E**2 - F**2 + 2*G + 2*(1 + G)*E) == sphere
+    assert sp.expand(2*(N - 1)*(1 + E) - F**2 - E**2) == sphere
     assert sp.expand((N - G)**2 + 2*G*(N - G) - 1 - F**2) == sphere
     E, W = (N - G)/(2*G), F/(2*G)
     assert sp.cancel(4*G**2*(E**2 + E - W**2 - 1/(4*G**2)) - sphere) == 0
@@ -342,6 +343,39 @@ def check_cubic() -> None:
     print(f"Inner discs: {cubics} cubics, {comparisons} strict comparisons.")
 
 
+def check_depths() -> None:
+    comparisons = lists = 0
+    for H in range(3, 25):
+        for i in range(1, 4*(2*H - 3)):
+            depth = Fraction(i, 12)
+            w = depth + Fraction(1, 48)
+            assert H - w > 1 + min(depth, (1 + depth)/2)
+            for y in (-2*w - 3, -1, 0):
+                x = min(depth, w + 1 + y)
+                assert min(2*x, 1 + x) > 2*y
+                comparisons += 1
+    for J in range(2, 101, 2):
+        for t in range(1 - J, J, 2):
+            r = gcd(2*t + 1, J)
+            theta = Fraction(2*t + 1, 2*J)
+            assert (J//2*theta - Fraction(3, 4)).denominator == 1
+            for c in range(J):
+                assert ((c*theta/2).denominator == 1) == (c % (4*J//r) == 0)
+            for j in range((r + 3)//4):
+                c = 4*j*J//r
+                assert 0 <= c < J
+                for h in (1, 3, 5):
+                    mu = 1 + Fraction((2*h - 1)*r, r - 4*j)
+                    assert (J - c)*mu + c == 2*h*J
+                    top = (3*mu + 3)//2 - h
+                    for ell in range(top - 2, top + 2):
+                        H = h + ell
+                        assert (2*H - 3 <= 3*mu < 2*H + 1) == (ell in (top - 1, top))
+                    assert top >= 2*h + 1 and (c or top == 2*h + 1)
+                    lists += 1
+    print(f"Depths: {comparisons} comparisons, {lists} two-integer lists.")
+
+
 if __name__ == "__main__":
     check_sphere()
     check_first()
@@ -354,4 +388,5 @@ if __name__ == "__main__":
     check_negative_first()
     check_last_disc()
     check_cubic()
+    check_depths()
     print("DD moving divisor checks passed.")
