@@ -37,6 +37,8 @@ $\kappa=1/3$ each account for two of the
 Both cases must satisfy the
 [inner root bounds](dd-moving-cubic.md#result), including
 $\ell\ge2h$ and odd $h$.
+At $h=1$ the [endpoint coefficient](dd-moving-endpoint.md#result)
+removes $\kappa=1/3$ from both cases.
 
 <a id="data"></a>
 

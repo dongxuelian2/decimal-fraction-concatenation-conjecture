@@ -66,6 +66,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-list.md](proofs/dd-moving-list.md) | Three possible slopes at the paired second crossing and a binomial condition in the other case |
 | [proofs/dd-moving-cubic.md](proofs/dd-moving-cubic.md) | Root depth bounds for both second crossings, forcing odd $h$ and $\ell\ge2h$ |
 | [proofs/dd-moving-depths.md](proofs/dd-moving-depths.md) | A lower bound on each root depth and two values of $\ell$ per count of roots of depth one |
+| [proofs/dd-moving-endpoint.md](proofs/dd-moving-endpoint.md) | Exclusion of all four one-third ratios when $q_I>q_A$ and $h=1$ |
 | [proofs/dd-moving-negative.md](proofs/dd-moving-negative.md) | The opposite crossing order with negative initial valuation of the second fraction |
 | [proofs/dd-moving-last-disc.md](proofs/dd-moving-last-disc.md) | Exclusion of this negative case at all slopes by comparing multiplicities on a translated disc |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |
@@ -181,6 +182,7 @@ python3 checks/a2/decimal_rays.py
 python3 checks/a2/quartic_transport.py
 python3 checks/dd/canonical_asymptotics.py
 python3 checks/dd/moving_crossings.py
+python3 checks/dd/endpoint_signs.py
 python3 checks/a1/joint_surplus.py
 python3 checks/a1/pure_displacements.py
 python3 checks/a1/curvature_crossing.py

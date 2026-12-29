@@ -19,7 +19,9 @@ The polynomial statements below also distinguish all four
 cases by their two crossings. The hypotheses on general
 sequences, including [(V)](window-torus.md#scope) for the
 polynomial reduction, are as in the preceding result.
-We do not infer existence in any of the four cases.
+The [endpoint coefficient](dd-moving-endpoint.md#result)
+excludes all four cases when $h=1$. We do not infer existence
+at greater heights.
 
 Use the [normalization](dd-moving-crossings.md#data)
 $A=DX=B/B(0)$, $I=DY=b/b(0)$ with $D(0)=X(0)=Y(0)=1$.

@@ -51,6 +51,8 @@ The [root discs](dd-moving-discs.md#result) give equality
 in the degree bound throughout (2), with
 [three possible slopes](dd-moving-list.md#result) when
 both quotients have roots at the second crossing.
+For $h=1$ the [endpoint coefficient](dd-moving-endpoint.md#result)
+excludes $\kappa=1/3$ in either case, leaving $\kappa\le7/29$.
 For both kinds of second crossing a
 [cubic at the inner roots](dd-moving-cubic.md#result) gives
 $\ell\ge2h$ and odd $h$. Thus in (7) below one also has
@@ -341,8 +343,8 @@ $$
 $$
 The [root calculation](dd-moving-roots.md#result) now
 requires $\deg D=2m$ and leaves four possible limiting
-length ratios. These equalities do not assert that the
-endpoint is attained.
+length ratios. For $h=1$ they are all
+[excluded](dd-moving-endpoint.md#result).
 
 The [finite checks](../checks/dd/moving_crossings.py)
 verify the weight identities and the characteristic-two

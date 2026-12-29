@@ -11,7 +11,8 @@ $$
                        \quad\text{or}\quad \kappa=1/3 .\quad}   \tag{1}
 $$
 The [four length ratios](dd-moving-roots.md#result) at the
-endpoint still apply. The assumptions on sequences include
+endpoint are [all excluded for $h=1$](dd-moving-endpoint.md#result).
+The assumptions on sequences include
 [(V)](window-torus.md#scope) and the algebraicity hypotheses
 of the two-crossing result. Once the polynomial identities
 are given, the argument below is elementary.

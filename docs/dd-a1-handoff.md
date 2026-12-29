@@ -186,14 +186,14 @@ of $K(B,b)$ over $K$.
   If $\nu_1(D)<-1$ for the normalized polynomial gcd,
   the [exact indices](../proofs/dd-moving-indices.md#result)
   and [binomial divisor test](../proofs/dd-moving-gap.md#result)
-  give $\kappa\le7/29$ or $\kappa=1/3$. At $1/3$ the
-  [roots at the second crossing](../proofs/dd-moving-roots.md#result)
-  require $\lim m_1/m_2\in\{2/3,1,4/3,5/3\}$ and
-  $\lim(\log_{10}D)/m_2=2/3$. In fact the [disc argument](../proofs/dd-moving-discs.md#result)
-  fixes this last limit at $(1+\kappa)/2$ for all slopes
+  give $\kappa\le7/29$ or $\kappa=1/3$. The
+  [two signs of the sphere](../proofs/dd-moving-endpoint.md#result)
+  exclude all four endpoint ratios since $h=1$ here. Thus
+  $\kappa\le7/29$. The [disc argument](../proofs/dd-moving-discs.md#result)
+  fixes $\lim(\log_{10}D)/m_2=(1+\kappa)/2$ for all slopes
   in this order. If both quotients have roots at the
   second crossing, [the list](../proofs/dd-moving-list.md#result)
-  reduces to $(s_3,\kappa)=(2,1/3),(3,1/20),(3,1/44)$.
+  reduces to $(s_3,\kappa)=(3,1/20),(3,1/44)$.
   Otherwise use the [remaining binomial](../proofs/dd-moving-list.md#unpaired).
   For both kinds of second crossing the
   [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
