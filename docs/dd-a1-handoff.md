@@ -358,7 +358,13 @@ $R=Z_0=0$ with $l>d$, or $R=2$, $k=e+2$, $\kappa=1$.
 The [half-weight reflection and evaluation at two fifths](../proofs/a1-pure-exact.md#result)
 exclude the second possibility. Thus $L=\ell(e+1)$ and
 $k=\kappa(e+1)$ exactly, and $\log j\gg e$ outside a finite set.
-The case of two zero displacements remains open.
+At these two zero displacements let $J$ be the reduction of
+$j/j(0)$ in the variable $S$ with $M=S^d$ at 5. Put
+$r=d/\gcd(d,l,p,\operatorname{supp}J)$, where $p=\deg Z$.
+The [determinant at both ends](../proofs/a1-pure-residue.md#ends)
+reduces the problem to a necessary conic test in degree $r$ or $2r$.
+The [coefficient calculation](../proofs/a1-pure-residue-test.md#result)
+gives $r>32$ and $r\mid\gcd(d,e+1)$. This leaves $r$ unbounded.
 At arbitrary degree the [positive zero
 of the second weight](../proofs/a1-pure-zero-weight.md#right)
 requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.

@@ -125,6 +125,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-overlap.md](proofs/a1-pure-overlap.md) | Odd reduced denominator of $\ell$ for all $e$ and a factor of 5 required by the strict displacement inequality |
 | [proofs/a1-pure-copies.md](proofs/a1-pure-copies.md) | Two copies of the initial polynomial at 5 and an upper bound on the displacement when the balanced weight is positive |
 | [proofs/a1-pure-exact.md](proofs/a1-pure-exact.md) | Both displacements vanish by the [small-index calculation](proofs/a1-pure-second-equality.md), [reflection](proofs/a1-pure-second-reflection.md), [two conjugates](proofs/a1-pure-displacement-equality.md), [constant coefficient](proofs/a1-pure-zero-pair.md) and [checks](checks/a1/pure_equality.py) |
+| [proofs/a1-pure-residue.md](proofs/a1-pure-residue.md) | A conic at 5 with [reduced degree greater than 32](proofs/a1-pure-residue-test.md) by [linear equations over the residue field](checks/a1/pure_residue.cpp) |
 | [proofs/window-even-valuation.md](proofs/window-even-valuation.md) | A unit gap and a sign test for Gaussian norms with even base valuations |
 | [proofs/a1-pure-large.md](proofs/a1-pure-large.md) | Finiteness for every $\delta>g$ under (V) and unconditionally in the stated polynomial ray range |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |
