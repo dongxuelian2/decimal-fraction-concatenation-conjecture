@@ -20,6 +20,11 @@ can also sum over numerator lengths by [C11](common.md#c11).
 Identifying proportional numerators in (1) is essential to
 the argument.
 
+For a search that obtains the possible line from a short lattice
+vector, see [the line test](word-line-search.md#result). Its
+[decimal filter](word-line-search.md#filter) extends the estimate
+below to prescribed inputs without requiring a known lift.
+
 There is a separation statement behind the count. In the
 notation of [the inverse form](word-spacing.md#spacing) put
 $$

@@ -708,6 +708,11 @@ For a moving conic, the same two-row minors control the
   triple, with $M=m_1+m_2+m_3$. For large $M$ distinct points
   must differ on local congruence choices of total logarithmic
   weight $\gg M$.
+  The [line test](word-line-search.md#result) finds all directions
+  using a single rank-three reduction per sign and tuple of
+  local conditions when $A\le10^{2(M+\max(s_2,s_3)-6)}$.
+  This covers all sufficiently large inputs passing a test
+  on just the denominators and lengths.
 * For $M=m_1+m_2+m_3$ the [count over both branches](word-spacing.md#result)
   is at most $10^{(33/35)M+o(M)}$, counting all numerator multiples.
   At fixed denominators, identifying proportional numerator triples

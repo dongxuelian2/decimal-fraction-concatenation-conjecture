@@ -24,6 +24,7 @@ The global conjecture states that this equation has no solutions in positive red
 | Path | Responsibility and Contents |
 |---|---|
 | [docs/dd-a1-handoff.md](docs/dd-a1-handoff.md) | DD and A1 proof dependencies, open cases and starting points for further work |
+| [proofs/word-line-search.md](proofs/word-line-search.md) | DD and A1 line test with an explicit threshold and a [fixed-length search](checks/word/line_search.py) |
 | [proofs/word-last-gap-ratios.md](proofs/word-last-gap-ratios.md) | Prime support of two last gap ratios in either prefix order for DD and A1 under (V) |
 | [proofs/word-square-values.md](proofs/word-square-values.md) | Monomial inequality for square values under (V) and the necessary singularity of a branch divisor |
 | [proofs/word-quartic-vertices.md](proofs/word-quartic-vertices.md) | The first vertex of a quartic double cover and the two missing points over a ratio |

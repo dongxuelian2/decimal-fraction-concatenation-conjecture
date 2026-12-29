@@ -15,6 +15,10 @@ $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)
 of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
 in either branch. Proportional triples count once.
+For fixed lengths, [one reduced basis per local choice and sign](../proofs/word-line-search.md#result)
+suffices whenever $A\le10^{2(M+\max(s_2,s_3)-6)}$ in that notation.
+The [input filter](../proofs/word-line-search.md#filter) makes
+this work for all sufficiently large surviving inputs.
 At the [DD endpoint](../proofs/dd-last-share.md#endpoint)
 $n_3/S\to 6$ requires $m_2+n_1=o(S)$, $n_2/S\to1$ and
 $11/4\le\liminf m_3/S\le\limsup m_3/S\le3$.
