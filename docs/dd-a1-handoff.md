@@ -422,14 +422,14 @@ unknown, and the divisibility conditions exclude all three.
 Allow arbitrary $b_3$ with $b_1=b_2=10^e$. Under (V) put
 $\delta_p=v_p(b_3)-e$ for $p=2,5$, $r=\delta_2-\delta_5$
 and $L=m_3-\delta_2$. The [gap field and local comparisons](../proofs/a1-unbalanced-tail.md#result)
-give $0<\delta_5<\delta_2$, $r=o(e)$ and $\delta_2\ne g$
-outside a finite set. With $\delta_2<g$ we have $L=g+\delta_2$.
+and the [upper-depth exclusion](../proofs/a1-unbalanced-high.md#result)
+give $0<\delta_5<\delta_2<g$, $r=o(e)$ and $L=g+\delta_2$
+outside a finite set.
 On taking limiting slopes the [two different weights](../proofs/a1-unbalanced-five.md#result)
 give $g/e\le3\ell/4+o(1)$ and $R_5=L+r-\ell(e+1)$ is an
 even nonnegative integer bounded in a fixed reduction.
 For $R_5>0$ one needs $5\mid e+1$. The [checks](../checks/a1/unbalanced_tail.py)
 include both presentations of the word and the local alternatives.
-With $\delta_2>g$ we have $L=2\delta_2$ and $\delta_2-g=o(e)$.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

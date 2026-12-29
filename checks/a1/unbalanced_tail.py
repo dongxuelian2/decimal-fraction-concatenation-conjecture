@@ -112,8 +112,41 @@ def degrees():
     return zero, positive
 
 
+def higher():
+    signs = intervals = 0
+    for v in range(1, 10):
+        for x in range(1, 16, 2):
+            for y in range(1, 16, 2):
+                for z in range(1, 16, 2):
+                    units = [j for j in range(1, 8, 2)
+                             if (j**3*((x*x+y*y)//2)-z*(j*10**v*y-z)) % 4 == 0]
+                    assert units == ([1, 5] if v == 1 else [3, 7])
+                    signs += 1
+    for d in range(2, 90):
+        for f in range((d+1)//2, d):
+            l = 2*f
+            for p in {1, d-f, d-f+1, d}:
+                for h in {0, 1, f}:
+                    B = f-h
+                    n = d+l+p
+                    assert l < 2*d and n-f-2*B == d-f+p+2*h > 0
+                    assert f-d-h < 0 and 2*f+p-h < d+f+p
+                    if f+p+h > d:
+                        assert 2*d+B < n
+                    elif l == d:
+                        assert 0 < p <= B <= f
+                        assert d-B >= f and 2*B-p < d
+                    else:
+                        assert 2*p < d
+                        assert 2*(2*d-l) < 2*d+l+2*p
+                        assert 2*(d+p) > l
+                    intervals += 1
+    return signs, intervals
+
+
 if __name__ == "__main__":
     word()
     print("depths", depths())
     print("weights", weights())
     print("degrees", degrees())
+    print("higher", higher())

@@ -23,9 +23,9 @@ Allow all the numerators and the divisor $j$ to vary.
 
 The finiteness assertions are ineffective. They allow isolated
 lifts and concern only the displayed denominator family.
-For an [arbitrary third denominator](a1-unbalanced-tail.md#result)
-the two decimal orders must eventually differ in a prescribed
-direction under (V).
+For an [arbitrary third denominator](a1-unbalanced-high.md#result)
+the two decimal orders must satisfy $e<v_5(b_3)<v_2(b_3)<e+g$
+outside a finite set under (V).
 
 The [elementary bounds](a1-balanced-windows.md#pure) give a finite
 search for each $e$ and bounded length ratios as $e$ grows.

@@ -33,8 +33,9 @@ $$
 In the second line the
 [separate weights at 5](a1-unbalanced-five.md#result) also
 give $g/e\le 3\ell/4+o(1)$ on taking a limit $\ell=\lim L/e$.
-These are necessary conditions and do not exclude all
-unbounded families.
+The [upper-depth proof](a1-unbalanced-high.md#result)
+then excludes the first line entirely. These are necessary
+conditions and do not exclude all unbounded families.
 
 <a id="parameter"></a>
 
