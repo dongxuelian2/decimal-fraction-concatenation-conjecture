@@ -34,8 +34,10 @@ In the second line the
 [separate weights at 5](a1-unbalanced-five.md#result) also
 give $g/e\le 3\ell/4+o(1)$ on taking a limit $\ell=\lim L/e$.
 The [upper-depth proof](a1-unbalanced-high.md#result)
-then excludes the first line entirely. These are necessary
-conditions and do not exclude all unbounded families.
+then excludes the first line entirely. In the second,
+[both divisor lengths grow](a1-unbalanced-lower.md#result)
+and $L-\ell(e+1)\ne0$. These are necessary conditions
+and do not exclude all unbounded families.
 
 <a id="parameter"></a>
 

@@ -431,7 +431,11 @@ outside a finite set.
 On taking limiting slopes the [two different weights](../proofs/a1-unbalanced-five.md#result)
 give $g/e\le3\ell/4+o(1)$ and $R_5=L+r-\ell(e+1)$ is an
 even nonnegative integer bounded in a fixed reduction.
-For $R_5>0$ one needs $5\mid e+1$. The [checks](../checks/a1/unbalanced_tail.py)
+For $R_5>0$ one needs $5\mid e+1$. The [endpoint test](../proofs/a1-unbalanced-lower.md#result)
+gives $1<\ell<2$ and $R_2=L-\ell(e+1)\ne0$. At $R_5=0$
+the difference $r$ is odd. For [even positive $R_2$](../proofs/a1-unbalanced-positive.md#result)
+one needs $Z_0=-R_2/2$ and $r>R_5/2$.
+The [checks](../checks/a1/unbalanced_tail.py)
 include both presentations of the word and the local alternatives.
 
 **Norm correction.** For arguments relying on the former

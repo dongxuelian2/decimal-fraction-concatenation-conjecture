@@ -144,9 +144,50 @@ def higher():
     return signs, intervals
 
 
+def lower():
+    from math import gcd
+    parity = divisors = 0
+    for r in range(1, 21):
+        for j in range(3, 400, 4):
+            if j % 5 == 0:
+                continue
+            # The Jacobi symbol comparison for even e.
+            if (j % 5 in (1, 4)) != (j % 8 == 3):
+                continue
+            if (-pow(2, 1-r, 5)*pow(j, -1, 5)) % 5 not in (1, 4):
+                continue
+            assert (j*pow(5, -r, 8)) % 8 == 7
+            assert (j % 8 == 3) == (r % 2 == 1)
+            parity += 1
+    for q in range(3, 60, 2):
+        for D in range(1, 15):
+            d = q*D
+            for l in range(d+D, 2*d, D):
+                t = l-d
+                for R in range(2, 12):
+                    if (R+l//D) % 2 == 0:
+                        continue
+                    for a in range(1, D+1):
+                        if gcd(a, D) != 1:
+                            continue
+                        # A monomial of E/V of value (1-R)/2.
+                        for m in range(D):
+                            if (2*a*m+(1-R)*D) % (2*D) == 0:
+                                assert (l+2*m) % (2*D) == 0
+                    assert l > max(t, 2*d-l)
+                    assert ((t//D) % 2) != (((2*d-l)//D) % 2)
+                    divisors += 1
+    # Integer comparisons for the constants of the real test.
+    assert 10**7 * 44**20 < 100**20
+    assert 999**50 * 144**50 > 10**7 * 100000**50
+    assert 3998**5 > 1000**5 * 1000
+    return parity, divisors
+
+
 if __name__ == "__main__":
     word()
     print("depths", depths())
     print("weights", weights())
     print("degrees", degrees())
     print("higher", higher())
+    print("lower", lower())

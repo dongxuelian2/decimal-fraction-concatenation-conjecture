@@ -129,6 +129,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-finite.md](proofs/a1-pure-finite.md) | Finiteness of the entire balanced pure equal-prefix family under (V) by [two dyadic endpoints](proofs/a1-pure-dyadic-ends.md) and [conjugate factors](proofs/a1-pure-dyadic-divisors.md) |
 | [proofs/a1-pure-scan.md](proofs/a1-pure-scan.md) | [Common plane](proofs/a1-pure-plane.md) and [finite exclusion](checks/a1/pure_plane.py) through $e=21$, also through $e=43$ for odd $e$ or $\delta\le g+1$ |
 | [proofs/a1-unbalanced-tail.md](proofs/a1-unbalanced-tail.md) | Equal powers of ten with arbitrary third denominator under (V), including [the upper-depth exclusion](proofs/a1-unbalanced-high.md) and [the separate displacement at 5](proofs/a1-unbalanced-five.md) |
+| [proofs/a1-unbalanced-lower.md](proofs/a1-unbalanced-lower.md) | Exponential size of both factors, nonzero displacement at 2 and [the positive interval](proofs/a1-unbalanced-positive.md) |
 | [proofs/window-even-valuation.md](proofs/window-even-valuation.md) | A unit gap and a sign test for Gaussian norms with even base valuations |
 | [proofs/a1-pure-large.md](proofs/a1-pure-large.md) | Finiteness for every $\delta>g$ under (V) and unconditionally in the stated polynomial ray range |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |
