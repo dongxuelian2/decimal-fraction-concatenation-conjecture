@@ -30,10 +30,12 @@ $$
 $$
 
 The second assertion gives $k\ge c e$ for some $c>0$ outside a finite set.
-The proof does not give a cutoff or exclude every remaining
-rational slope. It reduces the exceptional sequences to
+The proof here does not give a cutoff. It reduces the
+exceptional sequences to
 **one-variable rational identities**, even when all numerators
-and the coprime part of the third denominator move.
+and the coprime part of the third denominator move. The subsequent
+[dyadic argument](a1-pure-finite.md#result) completes the proof
+of finiteness under (V) for the entire family.
 
 The [real and dyadic norm comparison](a1-pure-norm.md#result)
 sharpens (1) for $\delta\le g$ and gives a parity restriction

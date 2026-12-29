@@ -142,6 +142,7 @@ in Section 2. This proves (1).
 The [algebra checks](../checks/a1/pure_equality.py) include the
 real margin, opposite-argument identity and the two-term counts.
 
-In the case (1), [reduction to a conic at 5](a1-pure-residue.md#result)
-and a [finite calculation](a1-pure-residue-test.md#result) require
-reduced degree greater than 32.
+For (1), [reduction to a conic at 5](a1-pure-residue.md#result)
+gives an independent [finite calculation](a1-pure-residue-test.md#result).
+The [dyadic word proof](a1-pure-finite.md#result) excludes (1)
+in every degree.

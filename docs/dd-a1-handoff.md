@@ -194,7 +194,7 @@ The finite pure-prefix check still ends at $e=18$.
 | Family | Last proved result | Proof entry point |
 |---|---|---|
 | First JS contact wall | Finite under (V), including failure of `(2S)` | [Above $2g$](../proofs/a1-js-deep.md#result) and [at or below $2g$](../proofs/a1-js-exclusion.md#equal) for $n_3$ |
-| Pure equal prefixes with $\delta=g+1$ | Finite under (V) for all $e$. Unconditional on each fixed arithmetic ray with prescribed divisor polynomial | [Reduction](../proofs/a1-pure-next.md#result), [ordinary factors](../proofs/a1-pure-ordinary.md#result), [split factors](../proofs/a1-pure-split.md#finish) |
+| Balanced pure equal prefixes | Finite under (V) for all three depth cases. Unconditional on the prescribed rays in the strict range | [Positive differences](../proofs/a1-pure-large.md#result), [zero displacements](../proofs/a1-pure-finite.md#result) |
 | First JS shells with $b_2=10^\nu$ | Finite under (V) on both shells for $n_3\le2g$ and on radius for $k\ge5.947g$ | [Curvature](../proofs/a1-curvature-crossing.md#result), [Wronskian](../proofs/a1-js-wronskian.md#finish), [depths](../proofs/a1-js-high.md#result), [area](../proofs/a1-js-surface.md#result) |
 | Odd one-digit DD | Finite under (V) if the common divisor has prime factors in a fixed finite set | [Radical bound](../proofs/dd-radical.md#result) and [complementary estimate](../proofs/dd-common-growth.md#result) |
 
@@ -341,7 +341,11 @@ before using the following two reductions.
 ## A1 with two pure equal prefixes
 
 Return to $b_1=b_2=10^e$, $b_3=10^{e+\delta}j$ and
-$L=e+\mathrm{digits}(j)$. At fixed $e,j,g,k$ a
+$L=e+\mathrm{digits}(j)$ with $e\ge1$ and $(j,10)=1$.
+The [finiteness theorem](../proofs/a1-pure-finite.md#result)
+covers this whole family under (V). The remaining problem
+even under that hypothesis is to exclude isolated lifts.
+At fixed $e,j,g,k$ a
 [common plane](../proofs/a1-pure-plane.md#result) gives at most two
 directions in total for $\delta\le g$. For odd $e$ the entire
 balanced pure family takes $\tau(10^{e+1}+1)\operatorname{poly}(e)$
@@ -403,10 +407,15 @@ $r=d/\gcd(d,l,p,\operatorname{supp}J)$, where $p=\deg Z$.
 The [determinant at both ends](../proofs/a1-pure-residue.md#ends)
 reduces the problem to a necessary conic test in degree $r$ or $2r$.
 The [coefficient calculation](../proofs/a1-pure-residue-test.md#result)
-gives $r>32$ and $r\mid\gcd(d,e+1)$. This leaves $r$ unbounded.
-At arbitrary degree the [positive zero
-of the second weight](../proofs/a1-pure-zero-weight.md#right)
-requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.
+gives $r>32$ and $r\mid\gcd(d,e+1)$ independently of the last step.
+
+The [negative dyadic weight](../proofs/a1-pure-dyadic-ends.md#negative)
+gives an upper bound on the degree of the first reduced numerator
+for **every** $r$. The [conjugate factors](../proofs/a1-pure-dyadic-divisors.md#pair)
+explain which part of the divisor must divide that numerator.
+The [reversed word](../proofs/a1-pure-finite.md#reverse) has
+only three possible positions for the leading term of the other
+unknown, and the divisibility conditions exclude all three.
 
 **Norm correction.** For arguments relying on the former
 leading-coefficient rule, use the [counterexample and gap condition](../proofs/window-dyadic-norm.md#gap).

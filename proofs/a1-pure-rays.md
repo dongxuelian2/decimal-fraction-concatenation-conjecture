@@ -42,8 +42,8 @@ of these conditions fails throughout.
 * For $\delta\le g$, (1) is automatic since $2g>L$ and
   $\iota\le 2\mu$. Here one needs $2\gamma>\ell$ by the
   [comparison including the constant term](a1-pure-norm.md#comparison).
-  In particular **bounded positive $2g-L$ gives finiteness**
-  on each such ray.
+  The [dyadic endpoint argument](a1-pure-finite.md#result)
+  now gives **finiteness on every such ray** for $\delta\le g$.
 * For $\delta>g$ one has $L=2\delta$, so (1) reads
   $2\gamma+\kappa>\mu$. This gives finiteness if $\gamma<\mu$.
   For the fixed difference $\delta=g+1$, the
