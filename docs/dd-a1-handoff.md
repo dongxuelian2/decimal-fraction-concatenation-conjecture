@@ -133,6 +133,13 @@ only small polygons to test lie in
 [parallelograms](../proofs/word-branch-parallelograms.md#first).
 The [checks](../checks/word/branch_area.py) cover the support
 identity, the area gains and the coefficient comparisons.
+For the remaining cases use the
+[local refinement](../proofs/word-branch-jets.md#result).
+Check the torus singularities, the three side contacts and
+the strict transforms over the vertices. A triple point on
+the torus only matters if it persists after the first blowup.
+For an edge at one of the three distinguished places the
+ratio in that direction has to satisfy (1) there.
 The extension degree can also be even and greater than two,
 where no square root description of the whole field is available.
 

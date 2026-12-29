@@ -827,6 +827,9 @@ on the plane torus or in an edge polynomial at a nonzero root.
 The [mixed area argument](word-newton-area.md#result) bounds
 the Newton polygon independently of the branch degree
 when the square-value test can use power two.
+The [local refinement](word-branch-jets.md#result) allows
+ordinary triple points on the plane torus and tests the
+actual edge directions at infinity, 2 and 5.
 
 For the same generic denominator point the
 [closed image of the denominator and sphere](word-incidence.md#result)

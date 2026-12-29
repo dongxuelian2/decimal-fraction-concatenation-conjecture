@@ -29,6 +29,9 @@ closure.**
 In particular a singularity of arbitrarily high multiplicity
 at a coordinate vertex alone does not suffice. The test includes
 edges oblique to all three coordinate sides.
+The [local refinement](word-branch-jets.md#result) distinguishes
+ordinary triple points from those persisting after a blowup
+and restricts the edges that must be checked at the three places.
 
 Suppose neither event occurs. Write $P$ for the polygon in
 the $(X,Z)$ exponents, $P^2$ for its double area, and put

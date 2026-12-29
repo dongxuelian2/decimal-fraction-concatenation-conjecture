@@ -86,6 +86,21 @@ def split():
     return count
 
 
+def local_orders():
+    # Local estimates of word-branch-jets, in the chart v = u w.
+    for a, g, extra in product(range(1, 33), range(1, 33), range(16)):
+        k = 2*a+g+extra
+        du, dw = k-a-g, k-2*a
+        assert 3*a+2*dw < 2*k
+        assert 3*a+du < 2*k
+        assert 3*a+du+dw < 2*k
+        if 2*g > a:
+            assert 3*a+2*du < 2*k
+        else:
+            assert 3*g < min(4*g, a+2*g, 2*a)
+            assert 3*a+3*g < 2*k
+
+
 def triangle_tests():
     total = 0
     for n in range(6, 34, 2):
@@ -161,6 +176,7 @@ def parallelograms():
 
 if __name__ == "__main__":
     support()
+    local_orders()
     n = split()
     m = triangle_tests()
     norm_identities()
