@@ -36,6 +36,10 @@ For the first line of the display with $\lambda_b>0$,
 [two copies of the low part](a1-pure-copies.md#result)
 also force even $e,R$, $j\equiv7\bmod8$ and
 $R<8v_5(\gcd(d,e+1))/\ell$.
+The [displacement equality](a1-pure-displacement-equality.md#result)
+uses these intermediate restrictions to rule out all strict cases.
+The [constant coefficient](a1-pure-zero-pair.md#result)
+then leaves only two pairs $(R,Z_0)$.
 
 As before, the one-variable reduction on arbitrary unbounded
 families uses [(V)](window-torus.md#scope) and convergent length

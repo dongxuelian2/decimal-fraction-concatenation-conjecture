@@ -35,6 +35,9 @@ last numerator is copied at a shift of exactly $d$. At the next
 weight we use the square of the divisor **before reduction**.
 This controls the loss even though the reduced divisor and its
 cofactor have a common root.
+The [dyadic comparison](a1-pure-second-equality.md#result)
+and [reflection](a1-pure-second-reflection.md#result) use
+these restrictions to exclude (1).
 
 <a id="copies"></a>
 
