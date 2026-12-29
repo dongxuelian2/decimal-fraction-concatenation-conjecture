@@ -128,6 +128,25 @@ def constant():
     return count
 
 
+def exact_lengths():
+    x = Fraction(2, 5)
+    bound = x*x*((1+x)**2+2*(1+x)*Fraction(999, 1000)/x-100*x**4)
+    assert bound == Fraction(102288, 100000) > 1
+    assert 10*x**2 > 1
+    count = 0
+    for d in range(2, 161, 2):
+        for a in range(-2*d, 2*d+1):
+            D = d//gcd(a, d)
+            if D % 4 == 0:
+                assert (d//2)//gcd(a, d//2) == D//2
+                assert all(i % 2 == 0 for i in range(0, d+1, D//2))
+            v = Fraction(-1-2*a, d)
+            assert v.numerator % 2 == (d//v.denominator) % 2 == 1
+            assert 2*a+d*v == -1
+            count += 1
+    return count
+
+
 if __name__ == "__main__":
     identities()
     print("Word, square and reflected cross products passed.")
@@ -135,3 +154,4 @@ if __name__ == "__main__":
     print("Reciprocal, repeated and square factors:", reciprocal())
     print("Two-term root counts:", descent())
     print("Constant coefficients:", constant())
+    print("Half-weight edges and real margin:", exact_lengths())

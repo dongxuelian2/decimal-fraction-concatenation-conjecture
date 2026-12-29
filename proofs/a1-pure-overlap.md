@@ -39,7 +39,8 @@ $R<8v_5(\gcd(d,e+1))/\ell$.
 The [displacement equality](a1-pure-displacement-equality.md#result)
 uses these intermediate restrictions to rule out all strict cases.
 The [constant coefficient](a1-pure-zero-pair.md#result)
-then leaves only two pairs $(R,Z_0)$.
+then leaves only two pairs $(R,Z_0)$, of which the
+[positive pair is impossible](a1-pure-exact.md#result).
 
 As before, the one-variable reduction on arbitrary unbounded
 families uses [(V)](window-torus.md#scope) and convergent length

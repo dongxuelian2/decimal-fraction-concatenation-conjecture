@@ -355,7 +355,10 @@ has an impossible index. Finally the
 [constant coefficient](../proofs/a1-pure-zero-pair.md#constant)
 and [real comparison](../proofs/a1-pure-zero-pair.md#real) leave only
 $R=Z_0=0$ with $l>d$, or $R=2$, $k=e+2$, $\kappa=1$.
-Both cases remain open.
+The [half-weight reflection and evaluation at two fifths](../proofs/a1-pure-exact.md#result)
+exclude the second possibility. Thus $L=\ell(e+1)$ and
+$k=\kappa(e+1)$ exactly, and $\log j\gg e$ outside a finite set.
+The case of two zero displacements remains open.
 At arbitrary degree the [positive zero
 of the second weight](../proofs/a1-pure-zero-weight.md#right)
 requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.

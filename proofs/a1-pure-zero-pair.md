@@ -16,6 +16,8 @@ Thus a positive displacement requires $k=e+2$ exactly.
 In the first case $L=\ell(e+1)$ and $k=\kappa(e+1)$ exactly.
 When $R=0$ one has $l>d$, since $l=d$ would leave a
 [single-digit divisor](a1-pure-second-equality.md#notation).
+The [last positive pair](a1-pure-exact.md#result) is excluded
+by reflection at a different weight.
 
 The proof uses the [displacement equality](a1-pure-displacement-equality.md#result).
 As there, general sequences use [(V)](window-torus.md#scope)
