@@ -724,10 +724,10 @@ For a moving conic, the same two-row minors control the
   local conditions when $A\le10^{2(M+\max(s_2,s_3)-6)}$.
   This covers all sufficiently large inputs passing a test
   on just the denominators and lengths.
-* For $M=m_1+m_2+m_3$ the [count over both branches](word-gap-count.md#result)
-  is at most $10^{(7/8)M+o(M)}$, counting all numerator multiples.
+* For $M=m_1+m_2+m_3$ the [count over both branches](word-integral-count.md#result)
+  is at most $10^{(17/20)M+o(M)}$, counting all numerator multiples.
   At fixed denominators, identifying proportional numerator triples
-  before summing gives the bound $10^{(3/5)M+o(M)}$.
+  before summing gives [the bound $10^{(4/7)M+o(M)}$](word-quotient-count.md#result).
 * Fixing any two denominators gives finiteness in A1. Use
   [C11](#c11), [the effective prefix bound](a1-effective-signs.md#result)
   and [the middle gap](outer-denominators.md#result). For DD and

@@ -21,6 +21,8 @@ denominators. These estimates improve the
 [spacing bounds](word-spacing.md#result) $33/35$ and $5/8$.
 Neither gives nonexistence. The shorter proof for the second
 row ends in [Section 2](#basic).
+For stronger bounds see [the quotient calculation](word-quotient-count.md#result)
+and [the combined count](word-integral-count.md#result).
 
 For the first row the difficulty is a primitive direction admitting
 many multiples. Two of its entries are then small. Fix those entries

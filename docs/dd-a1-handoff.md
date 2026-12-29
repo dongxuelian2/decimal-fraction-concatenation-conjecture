@@ -23,11 +23,12 @@ $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)
 of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
 in either branch. Proportional triples count once.
-With $M=m_1+m_2+m_3$, the [unconditional joint bounds](../proofs/word-gap-count.md#result)
-after summing over denominators are $10^{(3/5)M+o(M)}$ with this
-convention and $10^{(7/8)M+o(M)}$ counting every numerator multiple.
-The second estimate also uses [a determinant bound at a fixed
-numerator direction](../proofs/word-sextic-count.md#result).
+With $M=m_1+m_2+m_3$, [eliminating two shared factors](../proofs/word-quotient-count.md#result)
+gives $10^{(4/7)M+o(M)}$ after summing over denominators with
+this convention. The [count with all multiples](../proofs/word-integral-count.md#result)
+is at most $10^{(17/20)M+o(M)}$. It uses [a determinant bound
+with a congruence](../proofs/word-integral-count.md#shear)
+and [integer weights](../checks/word/integral_count.py) for 192 cases.
 For fixed lengths, [one reduced basis per local choice and sign](../proofs/word-line-search.md#result)
 suffices whenever $A\le10^{2(M+\max(s_2,s_3)-6)}$ in that notation.
 The [input filter](../proofs/word-line-search.md#filter) makes

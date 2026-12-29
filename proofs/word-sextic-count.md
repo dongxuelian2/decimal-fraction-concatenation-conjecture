@@ -23,6 +23,8 @@ One can restore the common factor $C$ at a cost of at most
 $10^{c+1}$. We use this estimate in the
 [joint count including all numerator multiples](word-gap-count.md#result).
 The proof does not use a height conjecture.
+With further data fixed one can also
+[impose a congruence before the determinant](word-integral-count.md#shear).
 
 The key point is that the equation itself has a large coefficient
 after rescaling the variables by the side lengths of the box.
