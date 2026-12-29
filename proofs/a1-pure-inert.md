@@ -48,6 +48,10 @@ the norm as a function of the parameter, even at places very
 different from the original decimal argument. We obtain no
 explicit cutoff.
 
+The [local degree calculation at 5](a1-pure-overlap.md#factor)
+extends the odd reduced denominator of $\ell$ to even $q$.
+The displacement tests in (2) still use odd $q$.
+
 <a id="factor"></a>
 
 ## 2. Normalizing the binomial

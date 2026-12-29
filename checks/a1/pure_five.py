@@ -1,4 +1,7 @@
-"""Algebra and finite degree checks for proofs/a1-pure-five.md."""
+"""Algebra and finite checks for a1-pure-five.md and a1-pure-overlap.md."""
+
+from fractions import Fraction
+from math import gcd
 
 import sympy as sp
 
@@ -72,7 +75,92 @@ def conjugates():
     return count
 
 
+def overlap_degrees():
+    count = possible = 0
+    for d in range(2, 85, 2):
+        for l in range(d, 2*d, 2):
+            t = l-d
+            for f in range(l//2+1, d):
+                for u in (f, l-f):
+                    assert max(-u, u-l) == f-l
+                    for h in {0, d-f-1, d-f, l-f}:
+                        B = l-f-h
+                        assert B <= u < d
+                        # At R=0 the two order bounds must intersect.
+                        assert (l-(l-f) <= 2*B+(l-f)) == (4*f+2*h <= 3*l)
+                        for p in {1, d-f-h}:
+                            if p <= 0 or f+p+h > d:
+                                continue
+                            A = t+p
+                            n = l+d+p
+                            assert A <= B and l+B < n and l+f+p-h < n
+                            assert 2*B-A < d < 2*d-u
+                            # Early equality gives a Laurent multiple of
+                            # degree-t j with width strictly below t.
+                            gap = 2*f-l+h
+                            assert B-d-(f-l) == t-gap < t
+                            # Equality at the crossing instead costs
+                            # at least twice gap in the gcd.
+                            r = d-B
+                            width = l-f-r
+                            assert r > 0 and width == t-gap
+                            assert 2*t-2*width == 2*gap
+                            if width >= 0 and 2*gap <= 2*d-l:
+                                assert 0 < gap <= min(t, Fraction(2*d-l, 2))
+                                possible += 1
+                            count += 1
+    assert 0 < possible < count
+    return count
+
+
+def factors_at_five():
+    # Check the rational degrees and the reduction after substituting
+    # s=5^(-a/d)*S. The surviving coefficients are rational 5-units.
+    s = sp.Symbol("s")
+    count = shared = 0
+    for d in range(1, 33):
+        for a in (0, 1, 2, 5, 10):
+            q = gcd(d, a)
+            minimum = (q & -q)*(d//q)
+            factors = sp.factor_list(1 + 10**a*s**d, s)[1]
+            reductions = []
+            for factor, multiplicity in factors:
+                poly = sp.Poly(factor, s)
+                assert multiplicity == 1 and poly.degree() % minimum == 0
+                residue = 0
+                for (i,), value in poly.terms():
+                    val, unit = 0, int(value)
+                    while unit % 5 == 0:
+                        val, unit = val+1, unit//5
+                    assert val*d >= a*i
+                    if val*d == a*i:
+                        residue += unit*s**i
+                reduced = sp.Poly(residue, s, modulus=5)
+                assert reduced.degree() == poly.degree() and reduced.TC() != 0
+                for other in reductions:
+                    if sp.gcd(reduced, other).degree() > 0:
+                        assert q % 5 == 0
+                        shared += 1
+                reductions.append(reduced)
+                count += 1
+    assert shared
+    return count, shared
+
+
+def real_margins():
+    # Use rational lower bounds raised to integer powers.
+    assert 10**3 < 2**10  # 10^0.15 < sqrt(2)
+    a, b, c = Fraction(446, 1000), Fraction(724, 1000), Fraction(999, 1000)
+    assert a**20*10**7 < 1 and b**50*10**7 < 1
+    assert (1+a)**2 > 2 and c*(1+a)*b > 1
+    assert (2+2*c)**5 > 10**3
+
+
 if __name__ == "__main__":
     identities()
+    real_margins()
+    factors, shared = factors_at_five()
+    print(f"Overlap at 5: {overlap_degrees()} degree cases, {factors} "
+          f"rational factors and {shared} pairs with common residue roots.")
     print(f"Pure A1 at 5 passed on {degree_bounds()} degree cases "
           f"and {conjugates()} conjugate pairs.")

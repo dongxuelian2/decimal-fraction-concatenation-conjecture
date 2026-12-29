@@ -277,10 +277,19 @@ to choose the order of the two weights at odd degree. The
 [last step](../proofs/a1-pure-five.md#pair) separates the
 roots of two conjugate polynomials over the 5-adic field.
 
-For even $d$ the open cases include $R=0$. When $R>0$ and
-$Z_0<\kappa R/2$, one needs $f+p+h\le d$. The first comparison
-to revisit is (7) at the negative zero of $w$ if this degree
-inequality holds. At arbitrary degree the [positive zero
+The [local degree test](../proofs/a1-pure-overlap.md#factor)
+gives odd reduced denominator of $\ell$ for both parities of $e$.
+For $R\ge0$ one needs $2Z_0\le\kappa R$. At $R=0$,
+$Z_0<0$ forces even $e$ and $4f+2h\le3l$. At $R>0$ with
+$2Z_0<\kappa R$, we need $5\mid\gcd(d,e+1)$, $l>d$ and
+$f+p+h\le d$. If $\lambda_b>0$, the
+[common root calculation](../proofs/a1-pure-overlap.md#overlap)
+requires the reductions of $j^2$ and $Q/j$ to share a factor
+of degree at least $2(2f-l+h)$. For $\lambda_b\le0$ the
+[real comparison](../proofs/a1-pure-overlap.md#real)
+leaves $R=1$ and $0.3<\kappa<0.5$. The equality
+$2Z_0=\kappa R$ remains open, including $R=Z_0=0$.
+At arbitrary degree the [positive zero
 of the second weight](../proofs/a1-pure-zero-weight.md#right)
 requires $v_2(2g-L)<v_2(2f-l)$ in the polynomial parameter.
 

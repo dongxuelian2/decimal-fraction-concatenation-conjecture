@@ -45,6 +45,11 @@ in the range of that reduction is unconditional. These are
 ineffective assertions about sequences. They do not rule out
 individual lifts.
 
+The [common root test](a1-pure-overlap.md#result) strengthens
+the last line of (1) to require $5\mid\gcd(d,e+1)$ and $l>d$.
+It also gives odd reduced denominator of $\ell$ without
+a parity assumption on $e$.
+
 The argument uses two different weights at $5$. At the second one,
 either the leading part of the last numerator has a term of very
 low degree, or a pair of conjugate polynomials has two different
