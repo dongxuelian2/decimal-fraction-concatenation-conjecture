@@ -33,7 +33,8 @@ There $Y_*=1+x^{3k_0}$ and $L_*=15k_0$.
 In addition the denominator of $\theta_\sigma$ is a divisor
 greater than one of $\gcd(n,k_0)$.
 
-This does not exclude cases with a common factor in (1).
+To exclude cases with a common factor in (1), use
+[the first crossing and power sums](dd-moving-half-degree.md#result).
 The result concerns identities. For arbitrary lifts the
 [height and algebraicity hypotheses](dd-moving-crossings.md#result)
 remain in force.

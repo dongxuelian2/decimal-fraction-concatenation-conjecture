@@ -12,6 +12,8 @@ $$
 $$
 The [four length ratios](dd-moving-roots.md#result) at the
 endpoint are [all excluded for $h=1$](dd-moving-endpoint.md#result).
+At that height the [power sum argument](dd-moving-half-degree.md#result)
+leaves just two slopes, $1/20$ and $1/44$.
 The assumptions on sequences include
 [(V)](window-torus.md#scope) and the algebraicity hypotheses
 of the two-crossing result. Once the polynomial identities

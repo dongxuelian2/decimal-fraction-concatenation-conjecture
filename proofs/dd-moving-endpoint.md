@@ -17,6 +17,8 @@ $(s_3,\kappa)=(3,1/20),(3,1/44)$.
 In the [unpaired case](dd-moving-unpaired.md#result) the
 coefficient argument extends to every binomial for which
 the specified divisor is coprime to its quotient.
+The [half-degree term and power sums](dd-moving-half-degree.md#result)
+also rule out every unpaired case with overlap.
 
 The calculation is unconditional for identities. For arbitrary DD
 sequences it retains the [reduction hypotheses](dd-moving-crossings.md#result).

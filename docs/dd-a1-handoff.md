@@ -189,18 +189,17 @@ of $K(B,b)$ over $K$.
   and [binomial divisor test](../proofs/dd-moving-gap.md#result)
   give $\kappa\le7/29$ or $\kappa=1/3$. The
   [two signs of the sphere](../proofs/dd-moving-endpoint.md#result)
-  exclude all four endpoint ratios since $h=1$ here. Thus
-  $\kappa\le7/29$. The [disc argument](../proofs/dd-moving-discs.md#result)
+  exclude all four endpoint ratios since $h=1$ here.
+  The [disc argument](../proofs/dd-moving-discs.md#result)
   fixes $\lim(\log_{10}D)/m_2=(1+\kappa)/2$ for all slopes
-  in this order. If both quotients have roots at the
-  second crossing, [the list](../proofs/dd-moving-list.md#result)
-  reduces to $(s_3,\kappa)=(3,1/20),(3,1/44)$.
-  Otherwise the [remaining binomial](../proofs/dd-moving-list.md#unpaired)
-  must have [a common factor](../proofs/dd-moving-unpaired.md#result)
-  between its specified divisor and the quotient. This requires
-  even $m$ and a nonintegral $\theta_\sigma$.
-  For both kinds of second crossing the
-  [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
+  in this order. In the unpaired case the
+  [overlap condition](../proofs/dd-moving-unpaired.md#result)
+  and [half-degree term](../proofs/dd-moving-half-degree.md#degree)
+  force a gap in the residue polynomial, contradicting
+  [the power sums of its roots](../proofs/dd-moving-half-degree.md#power).
+  Thus only the paired rows $(s_3,\kappa)=(3,1/20),(3,1/44)$
+  of [the list](../proofs/dd-moving-list.md#result) remain.
+  The [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
   gives $w\ge2$ and $\ell=v_2(f(0))\ge2$.
   The [depth interval](../proofs/dd-moving-depths.md#result)
   leaves two consecutive values of $\ell$ for each possible
@@ -209,7 +208,7 @@ of $K(B,b)$ over $K$.
   In the [opposite order](../proofs/dd-moving-last-disc.md#result)
   the last passage through one excludes $\nu_\alpha(G)<0$
   for every positive slope. The cases $\nu_\alpha(G)\ge0$
-  in this order and the surviving paired and unpaired cases
+  in this order and the two surviving paired cases
   in the other order remain open.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.

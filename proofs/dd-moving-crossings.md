@@ -52,7 +52,10 @@ in the degree bound throughout (2), with
 [three possible slopes](dd-moving-list.md#result) when
 both quotients have roots at the second crossing.
 For $h=1$ the [endpoint coefficient](dd-moving-endpoint.md#result)
-excludes $\kappa=1/3$ in either case, leaving $\kappa\le7/29$.
+excludes $\kappa=1/3$ in either case. The
+[power sum contradiction](dd-moving-half-degree.md#result)
+excludes the entire unpaired case at this height. Thus
+$s_3=3$ and $\kappa=1/20$ or $1/44$ when $h=1$ in (2).
 For both kinds of second crossing a
 [cubic at the inner roots](dd-moving-cubic.md#result) gives
 $\ell\ge2h$ and odd $h$. Thus in (7) below one also has

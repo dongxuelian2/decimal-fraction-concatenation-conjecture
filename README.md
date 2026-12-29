@@ -70,6 +70,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/dd-moving-depths.md](proofs/dd-moving-depths.md) | A lower bound on each root depth and two values of $\ell$ per count of roots of depth one |
 | [proofs/dd-moving-endpoint.md](proofs/dd-moving-endpoint.md) | Exclusion of all four one-third ratios when $q_I>q_A$ and $h=1$ |
 | [proofs/dd-moving-unpaired.md](proofs/dd-moving-unpaired.md) | A common factor in the unpaired binomial and nonintegral weight when $h=1$ |
+| [proofs/dd-moving-half-degree.md](proofs/dd-moving-half-degree.md) | Power sums exclude the entire unpaired case at $h=1$ under the polynomial reduction, leaving only $s_3=3$ and slopes $1/20,1/44$ when the second denominator crosses first |
 | [proofs/dd-moving-negative.md](proofs/dd-moving-negative.md) | The opposite crossing order with negative initial valuation of the second fraction |
 | [proofs/dd-moving-last-disc.md](proofs/dd-moving-last-disc.md) | Exclusion of this negative case at all slopes by comparing multiplicities on a translated disc |
 | [proofs/dd-common-moving.md](proofs/dd-common-moving.md) | Leading coefficients on relative curves and a strict depth bound for moving DD denominators |

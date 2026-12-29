@@ -42,6 +42,8 @@ removes $\kappa=1/3$ from both cases.
 At the same height the [unpaired comparison](dd-moving-unpaired.md#result)
 requires the two factors in (4) below (the specified divisor
 and its quotient) to have a nonconstant gcd.
+The [first crossing and power sums](dd-moving-half-degree.md#result)
+then exclude that case, leaving just the last two entries of (1).
 
 <a id="data"></a>
 
