@@ -4,6 +4,7 @@
 
 #include <gmpxx.h>
 #include <algorithm>
+#include <cmath>
 #include <array>
 #include <cstdint>
 #include <cstdlib>
@@ -151,7 +152,7 @@ Z dot(const Form& x, const Form& y) {
 }
 
 // Exact rank-three reduction. Only unimodular operations are used.
-void reduce(Basis& V, std::array<Form,3>& A) {
+void reduce_exact(Basis& V, std::array<Form,3>& A) {
     auto swap_rows = [&](int i, int j) {
         std::swap(V[i], V[j]);
         std::swap(A[i], A[j]);
@@ -173,6 +174,57 @@ void reduce(Basis& V, std::array<Form,3>& A) {
         if (4*(a*dot(A[2], A[2]) - square(dot(A[2], A[0]))) >= 3*g) break;
         swap_rows(1,2);
     }
+}
+
+// Only the choice of integer row operations uses floating point.
+// Exact rows determine both the lattice and the final coefficient box.
+void reduce(Basis& V, std::array<Form,3>& A) {
+    using RealRow = std::array<double,3>;
+    std::array<RealRow,3> T;
+    auto read_row = [&](int i) {
+        for (int j=0; j<3; ++j) T[i][j] = A[i][j].get_d();
+    };
+    for (int j=0; j<3; ++j) read_row(j);
+    auto inner = [](const RealRow& x, const RealRow& y) {
+        return x[0]*y[0]+x[1]*y[1]+x[2]*y[2];
+    };
+    auto exchange = [&](int i, int j) {
+        std::swap(T[i], T[j]);
+        std::swap(V[i], V[j]);
+        std::swap(A[i], A[j]);
+    };
+    auto subtract = [&](int i, int j, double f) {
+        if (!(std::abs(f) < 1.e9)) return false;
+        long t = std::lround(f);
+        if (!t) return true;
+        auto operation = t > 0 ? mpz_submul_ui : mpz_addmul_ui;
+        for (int l=0; l<3; ++l)
+            operation(A[i][l].get_mpz_t(), A[j][l].get_mpz_t(), std::abs(t));
+        for (int l=0; l<4; ++l)
+            operation(V[i][l].get_mpz_t(), V[j][l].get_mpz_t(), std::abs(t));
+        read_row(i);
+        return true;
+    };
+    for (int step=0; step<80; ++step) {
+        double a = inner(T[0],T[0]);
+        if (!subtract(1,0,inner(T[1],T[0])/a)) break;
+        double b = inner(T[1],T[1]);
+        if (b < a) { exchange(0,1); continue; }
+        auto project = [&](int i) {
+            RealRow r = T[i];
+            double f = inner(r,T[0])/a;
+            for (int l=0; l<3; ++l) r[l] -= f*T[0][l];
+            return r;
+        };
+        RealRow u = project(1);
+        double g = inner(u,u);
+        if (!subtract(2,1,inner(u,T[2])/g)) break;
+        if (!subtract(2,0,inner(T[2],T[0])/a)) break;
+        RealRow r = project(2);
+        if (inner(r,r) >= 0.75*g) return;
+        exchange(1,2);
+    }
+    reduce_exact(V,A);
 }
 
 // Take the tighter of the digit box and the box for a2, a3, H-y_i.
@@ -275,9 +327,11 @@ void solve(const Den& d, const Form& upper, const Basis& V,
     test(0,1,d2);
     if (B[0] == 0) return;
     Z count = B[0]*(2*B[1]+1);
-    if (!count.fits_ulong_p()) throw std::overflow_error("pair count");
-    stats.max_pairs = std::max(stats.max_pairs, U(count.get_ui()));
-    stats.pairs += count.get_ui();
+    if (count > big(UINT64_MAX)) throw std::overflow_error("pair count");
+    U size = static_cast<U>(count.get_ui() & 0xffffffff)
+           + (static_cast<U>(Z(count>>32).get_ui())<<32);
+    stats.max_pairs = std::max(stats.max_pairs, size);
+    stats.pairs += size;
     Z d0 = b0*b0 - 4*a*c0, d1 = 2*b0*b1 - 4*a*c1;
     Z twice = 2*d2;
     for (Z u=1; u<=B[0]; ++u) {
@@ -379,23 +433,28 @@ void lengths(const Den& d, const std::vector<Z>& ten, Stats& stats) {
     }
 }
 
-bool prepare(Den& d, U beta, U q, const std::vector<Prime>& primes) {
+bool prepare(Den& d, const Z& beta, U q, const std::vector<Prime>& primes) {
     d.q = big(q);
-    d.beta = big(beta);
-    U g = std::gcd(q,beta);
-    d.h = big(q/g);
-    d.D = big(beta/g);
+    d.beta = beta;
+    Z g = gcd_z(d.q,beta);
+    d.h = d.q/g;
+    d.D = beta/g;
     for (int j=0; j<3; ++j) d.d[j] = big(q/d.b[j]);
     d.v3 = depth(d.b[2],2);
     d.vq = depth(q,2);
-    d.vQ = depth(beta-d.b[2],2) - d.m[2];
+    d.vQ = int(mpz_scan1(Z(beta-big(d.b[2])).get_mpz_t(),0)) - d.m[2];
     for (auto [p,e2,e3,limit] : primes) {
         int e[3] = {depth(d.b[0],p),e2,e3};
         int top = std::max({e[0],e[1],e[2]});
         int low = std::min({e[0],e[1],e[2]});
         int mid = e[0]+e[1]+e[2]-top-low;
         if (!top) continue;
-        int v = depth(beta,p);
+        int v = 0;
+        if (mpz_divisible_ui_p(beta.get_mpz_t(),p)) {
+            Z z = beta;
+            do { z /= static_cast<unsigned long>(p); ++v; }
+            while (mpz_divisible_ui_p(z.get_mpz_t(),p));
+        }
         if (top>mid && v<top) return false;
         if ((p==2 || p==5) && e3>0 && v>top) return false;
         if (p==2 && (top==mid || (top>=2 && mid==top-1 && low!=mid))) return false;
@@ -426,7 +485,7 @@ bool prepare(Den& d, U beta, U q, const std::vector<Prime>& primes) {
 }
 
 // The suffix, both trailing denominators and each prime power in
-// their lcm have at most six digits. Its divisors fit in 12 digits.
+// their lcm have at most seven digits. Its divisors fit in 14 digits.
 void process(U b2, U b3, int m2, int m3, const std::vector<int>& sieve,
              const std::vector<Z>& ten, Stats& stats) {
     U Y = pow_ui(10,m3), X = Y*pow_ui(10,m2), suffix = b2*Y+b3;
@@ -456,7 +515,7 @@ void process(U b2, U b3, int m2, int m3, const std::vector<int>& sieve,
     }
     stats.divisors += total;
     for (U b1 : divisors) {
-        U beta = b1*X+suffix;
+        Z beta = big(b1)*big(X)+big(suffix);
         U q = std::lcm(std::lcm(b2,b3),b1);
         U common3 = pow_ui(3,depth(std::gcd(std::gcd(b2,b3),b1),3));
         U a = b1/common3%9, b = b2/common3%9, c = b3/common3%9;
@@ -474,7 +533,7 @@ void process(U b2, U b3, int m2, int m3, const std::vector<int>& sieve,
 }
 
 void scan(int m2, int m3) {
-    if (m2<1 || m3<1 || m2>5 || m3>5 || m2+m3>6) throw std::invalid_argument("need 2 <= m2+m3 <= 6");
+    if (m2<1 || m3<1 || m2>6 || m3>6 || m2+m3>7) throw std::invalid_argument("need 2 <= m2+m3 <= 7");
     int end = int(pow_ui(10,m2+m3));
     std::vector<int> sieve(end);
     for (int p=2; p<end; ++p)
@@ -545,7 +604,7 @@ int main(int argc, char** argv) {
     std::cout << "m2 m3 divisors kept DD A1 lattices pairs max_pairs\n";
     if (argc == 3) scan(std::stoi(argv[1]),std::stoi(argv[2]));
     else if (argc == 1) {
-        for (int s=2; s<=6; ++s)
+        for (int s=2; s<=7; ++s)
             for (int m=1; m<s; ++m) scan(m,s-m);
     } else throw std::invalid_argument("usage: trailing_blocks [m2 m3 | --self-test]");
 }

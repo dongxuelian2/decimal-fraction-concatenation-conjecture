@@ -12,6 +12,7 @@ The arguments here give no effective cutoff for checking it.
 The proof index is [C12](../proofs/common.md#c12). Set $S=m_1+m_2$.
 The [joint finite exclusion](../proofs/word-trailing-blocks.md#result)
 gives $m_2+m_3\ge7$ for every possible DD or A1 lift.
+At equality only $(m_2,m_3)=(1,6),(5,2),(6,1)$ remain unchecked.
 For fixed $m_1,m_2$ both branches have effective length bounds.
 In DD use [C03 and C11](../proofs/common.md#c03). In A1 the
 [opposite-sign calculation](../proofs/a1-effective-signs.md#result)
@@ -189,7 +190,9 @@ These steps remain open in general.
 ## Earlier results for particular families
 
 Use the [frontier table](frontier.md) for the unconditional windows.
-The finite pure-prefix check still ends at $e=18$.
+The [joint scan](../proofs/a1-pure-scan.md#result) supersedes the
+[earlier check through $e=18$](../proofs/a1-balanced-windows.md#pure)
+for balanced pure equal prefixes.
 
 | Family | Last proved result | Proof entry point |
 |---|---|---|

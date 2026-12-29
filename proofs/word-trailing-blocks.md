@@ -6,9 +6,12 @@
 
 There is no [DD or A1 lift](common.md#c01) with
 $$
-                          m_2+m_3\le 6 .
+         m_2+m_3\le 6\quad\text{or}\quad
+         (m_2,m_3)\in\{(2,5),(3,4),(4,3)\}.
 $$
 In particular this covers **all** $1\le b_2,b_3\le999$.
+At total length seven the pairs $(1,6),(5,2),(6,1)$ remain
+outside the calculation.
 There is no input bound on $b_1$ or on any numerator.
 The first denominator and all three numerator lengths are bounded
 inside the proof. This is an unconditional computer-assisted
@@ -16,15 +19,20 @@ exclusion. Neither the height hypothesis (V) nor the ineffective
 threshold in the [line test](word-line-search.md#result) is used.
 
 The [scanner](../checks/word/trailing_blocks.cpp) takes two
-positive lengths, or runs all the rows below when given no
-arguments. From the repository root, with a C++17 compiler
-and GMP including its C++ interface, use
+positive lengths. With no arguments it visits all pairs through
+total length seven, including the three outside the table.
+To reproduce the reported rows, run the following in Bash from
+the repository root with a C++17 compiler and GMP including its
+C++ interface.
 
-~~~sh
+~~~bash
+set -e
 g++ -std=c++17 -O3 checks/word/trailing_blocks.cpp -lgmpxx -lgmp -o trailing_blocks
 ./trailing_blocks --self-test
-./trailing_blocks 1 1
-./trailing_blocks
+for s in 2 3 4 5 6; do
+    for ((m=1; m<s; ++m)); do ./trailing_blocks "$m" "$((s-m))"; done
+done
+for m in 2 3 4; do ./trailing_blocks "$m" "$((7-m))"; done
 ~~~
 
 For parallelism one may add `-fopenmp`. Each trailing pair is
@@ -213,12 +221,16 @@ An accepted point is checked against the original squared equation.
 
 ### Arithmetic ranges
 
-Here $S\le6$. Each prime power used to build $L$ is below $10^S$,
+Here $S\le7$. Each prime power used to build $L$ is below $10^S$,
 and $b_1,q\le L<10^{2S}$, $\beta<10^{3S}$. The divisor loops,
-prime powers for the sign choices and denominator operations
-fit unsigned 64-bit integers. In the modulo 9 check reduce each
+prime powers for the sign choices and $q$ fit unsigned 64-bit
+integers. The word $\beta$ can have 21 digits and uses GMP.
+In the modulo 9 check reduce each
 argument before multiplying. All arithmetic on the numerator
-words, quadratic forms, lattices, roots and bounds uses GMP integers.
+words, quadratic forms, lattice rows, roots and bounds uses GMP integers.
+Floating point only suggests row swaps and integer multiples
+of rows to subtract. These preserve the lattice for every choice.
+The determinant and cross products use the exact resulting rows.
 The power table through $2(12S+4)$ includes all indices by C11
 and the length loop above.
 
@@ -250,7 +262,11 @@ A completed row has no lift.
 | 3 | 3 | 120982264 | 388691 | 41636504 | 8864520 |
 | 4 | 2 | 115931299 | 343918 | 63358685 | 3270520 |
 | 5 | 1 | 91955991 | 294793 | 51804963 | 1306390 |
-| All | | 546377795 | 2443279 | 300165098 | 72255270 |
+| Through six | | 546377795 | 2443279 | 300165098 | 72255270 |
+| 2 | 5 | 1521774895 | 5397178 | 525500162 | 293079188 |
+| 3 | 4 | 1744916094 | 4425402 | 495361350 | 167253293 |
+| 4 | 3 | 1775899674 | 3879573 | 652958031 | 103804779 |
+| All 18 rows | | 5588968458 | 16145432 | 1973984641 | 636392530 |
 
 The scanner also prints three work counters. They count calls
 to the projective solver, pairs with positive first coordinate
