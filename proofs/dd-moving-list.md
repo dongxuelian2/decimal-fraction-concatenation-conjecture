@@ -39,6 +39,9 @@ Both cases must satisfy the
 $\ell\ge2h$ and odd $h$.
 At $h=1$ the [endpoint coefficient](dd-moving-endpoint.md#result)
 removes $\kappa=1/3$ from both cases.
+At the same height the [unpaired comparison](dd-moving-unpaired.md#result)
+requires the two factors in (4) below (the specified divisor
+and its quotient) to have a nonconstant gcd.
 
 <a id="data"></a>
 

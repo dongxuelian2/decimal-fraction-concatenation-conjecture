@@ -194,7 +194,10 @@ of $K(B,b)$ over $K$.
   in this order. If both quotients have roots at the
   second crossing, [the list](../proofs/dd-moving-list.md#result)
   reduces to $(s_3,\kappa)=(3,1/20),(3,1/44)$.
-  Otherwise use the [remaining binomial](../proofs/dd-moving-list.md#unpaired).
+  Otherwise the [remaining binomial](../proofs/dd-moving-list.md#unpaired)
+  must have [a common factor](../proofs/dd-moving-unpaired.md#result)
+  between its specified divisor and the quotient. This requires
+  even $m$ and a nonintegral $\theta_\sigma$.
   For both kinds of second crossing the
   [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
   gives $w\ge2$ and $\ell=v_2(f(0))\ge2$.
