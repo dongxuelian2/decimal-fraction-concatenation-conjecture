@@ -44,6 +44,9 @@ A multiple root on an edge unused at these places contributes
 nothing to item 3. The test leaves open the alternatives as
 stated. In particular it does not exclude a direction where
 a triple point persists after blowing up.
+Under the [extra hypotheses on the prime counts](word-branch-multiplicity.md#result)
+there is also a bound on the torus multiplicities in terms
+of those on the edges.
 
 <a id="local"></a>
 

@@ -32,6 +32,11 @@ edges oblique to all three coordinate sides.
 The [local refinement](word-branch-jets.md#result) distinguishes
 ordinary triple points from those persisting after a blowup
 and restricts the edges that must be checked at the three places.
+The [auxiliary curves through a multiple point](word-branch-multiplicity.md#result)
+give a stronger conclusion under additional conditions on the
+prime counts and side contacts. There must then be a nonzero
+edge root of multiplicity at least three and at least as large
+as every multiplicity on the torus.
 
 Suppose neither event occurs. Write $P$ for the polygon in
 the $(X,Z)$ exponents, $P^2$ for its double area, and put

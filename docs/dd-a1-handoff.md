@@ -140,6 +140,18 @@ the strict transforms over the vertices. A triple point on
 the torus only matters if it persists after the first blowup.
 For an edge at one of the three distinguished places the
 ratio in that direction has to satisfy (1) there.
+For $J_1,J_3>0$ and $E_1=E_2$ there is a stronger
+[edge condition](../proofs/word-branch-multiplicity.md#result)
+if the branch curve has multiplicity at most one at each
+$P_i$ with $U_i>0$. A nonzero root on an edge must have
+multiplicity at least three and at least as large as every
+multiplicity on the torus. The proof uses
+[auxiliary curves](../proofs/word-branch-auxiliary.md#auxiliary)
+of consecutive degrees. When $J_2/(J_1+J_3)$ is an integer
+the [equality polygons](../proofs/word-branch-multiplicity-equality.md#genus)
+give a genus contradiction. The
+[checks](../checks/word/branch_multiplicity.py) include both
+mixed area formulas and the two supporting lines.
 The extension degree can also be even and greater than two,
 where no square root description of the whole field is available.
 
