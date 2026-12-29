@@ -15,6 +15,9 @@ $
 For sequences this retains the
 [height and algebraicity hypotheses](dd-moving-crossings.md#result).
 We work directly with polynomial identities.
+The [intermediate weight](dd-moving-intermediate.md#result) and
+[final comparison](dd-moving-final-pair.md#result) exclude
+the two paired possibilities as well.
 
 Suppose to the contrary that we are in the
 [unpaired case](dd-moving-unpaired.md#result). Keep the notation

@@ -44,6 +44,7 @@ requires the two factors in (4) below (the specified divisor
 and its quotient) to have a nonconstant gcd.
 The [first crossing and power sums](dd-moving-half-degree.md#result)
 then exclude that case, leaving just the last two entries of (1).
+Both of those are [excluded at $h=1$](dd-moving-final-pair.md#result).
 
 <a id="data"></a>
 

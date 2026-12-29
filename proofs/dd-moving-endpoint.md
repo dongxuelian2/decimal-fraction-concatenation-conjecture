@@ -19,6 +19,8 @@ coefficient argument extends to every binomial for which
 the specified divisor is coprime to its quotient.
 The [half-degree term and power sums](dd-moving-half-degree.md#result)
 also rule out every unpaired case with overlap.
+The [final paired calculation](dd-moving-final-pair.md#result)
+then excludes both remaining rows at this height.
 
 The calculation is unconditional for identities. For arbitrary DD
 sequences it retains the [reduction hypotheses](dd-moving-crossings.md#result).

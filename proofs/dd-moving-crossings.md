@@ -54,8 +54,11 @@ both quotients have roots at the second crossing.
 For $h=1$ the [endpoint coefficient](dd-moving-endpoint.md#result)
 excludes $\kappa=1/3$ in either case. The
 [power sum contradiction](dd-moving-half-degree.md#result)
-excludes the entire unpaired case at this height. Thus
-$s_3=3$ and $\kappa=1/20$ or $1/44$ when $h=1$ in (2).
+excludes the entire unpaired case at this height.
+The [intermediate binomial](dd-moving-intermediate.md#result)
+and [outer coefficient calculation](dd-moving-final-pair.md#result)
+then exclude the remaining paired cases. Thus for $h=1$
+we always have $q_A\ge q_I$ and $\nu_1(D)\ge-1$.
 For both kinds of second crossing a
 [cubic at the inner roots](dd-moving-cubic.md#result) gives
 $\ell\ge2h$ and odd $h$. Thus in (7) below one also has

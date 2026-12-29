@@ -197,19 +197,20 @@ of $K(B,b)$ over $K$.
   and [half-degree term](../proofs/dd-moving-half-degree.md#degree)
   force a gap in the residue polynomial, contradicting
   [the power sums of its roots](../proofs/dd-moving-half-degree.md#power).
-  Thus only the paired rows $(s_3,\kappa)=(3,1/20),(3,1/44)$
-  of [the list](../proofs/dd-moving-list.md#result) remain.
+  In the paired rows $(s_3,\kappa)=(3,1/20),(3,1/44)$
+  of [the list](../proofs/dd-moving-list.md#result) the
+  [intermediate binomial](../proofs/dd-moving-intermediate.md#result)
+  determines the reductions of the two sign factors.
+  The [outer coefficient comparison](../proofs/dd-moving-final-pair.md#eighth)
+  would make $18/5$ or $32/11$ an integer. Thus the entire
+  order $\nu_1(D)<-1$ is excluded.
   The [cubic at a root of the gcd](../proofs/dd-moving-cubic.md#result)
-  gives $w\ge2$ and $\ell=v_2(f(0))\ge2$.
-  The [depth interval](../proofs/dd-moving-depths.md#result)
-  leaves two consecutive values of $\ell$ for each possible
-  count of roots of depth one. In particular $\ell=2$ or 3
-  when the odd part of $J=(d+m)/2$ is at most 3.
+  and [depth interval](../proofs/dd-moving-depths.md#result)
+  apply also at higher positive heights in this order.
   In the [opposite order](../proofs/dd-moving-last-disc.md#result)
   the last passage through one excludes $\nu_\alpha(G)<0$
-  for every positive slope. The cases $\nu_\alpha(G)\ge0$
-  in this order and the two surviving paired cases
-  in the other order remain open.
+  for every positive slope. At height one it remains to
+  treat $q_A\ge q_I$, $\nu_\alpha(G)\ge0$.
 * **One.** The [two conjugate ends](../proofs/dd-moving-ratio.md#result)
   give $\lim w/t<1$, hence $\lim n/t<1/2$ at the two high depths.
   The degree count concerns the original denominators. Adjoining
