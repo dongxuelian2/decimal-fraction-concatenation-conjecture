@@ -12,6 +12,12 @@ The arguments here give no effective cutoff for checking it.
 The proof index is [C12](../proofs/common.md#c12). Set $S=m_1+m_2$.
 The [joint finite exclusion](../proofs/word-trailing-blocks.md#result)
 gives $m_2+m_3\ge7$ for every possible DD or A1 lift.
+For fixed $m_1,m_2$ both branches have effective length bounds.
+In DD use [C03 and C11](../proofs/common.md#c03). In A1 the
+[opposite-sign calculation](../proofs/a1-effective-signs.md#result)
+gives $g<10^8S$, $k<2g+10S$, $m_3\le g+6S+3$.
+The middle range uses a [rational certificate](../checks/a1/effective_signs.py)
+on 53 closed intervals. This leaves $S$ unbounded.
 Two unconditional results are the [DD bound](../proofs/dd-last-share.md#result)
 $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)

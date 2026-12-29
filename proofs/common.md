@@ -729,9 +729,11 @@ For a moving conic, the same two-row minors control the
   At fixed denominators, identifying proportional numerator triples
   before summing gives the bound $10^{(3/5)M+o(M)}$.
 * Fixing any two denominators gives finiteness in A1. Use
-  [C11](#c11), [the prefix bound](a1-two-denominators.md#theorem)
-  and [the middle gap](outer-denominators.md#result). In DD the
-  last argument treats fixed outer denominators with $s_3$ bounded.
+  [C11](#c11), [the effective prefix bound](a1-effective-signs.md#result)
+  and [the middle gap](outer-denominators.md#result). For DD and
+  A1 the first two lengths alone give explicit bounds on all six
+  lengths. In DD the middle gap treats fixed outer denominators
+  with $s_3$ bounded.
 
 ### Consequences under the truncated inequality (V)
 

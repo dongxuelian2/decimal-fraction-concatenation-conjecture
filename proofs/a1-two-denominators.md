@@ -15,7 +15,10 @@ In particular **fixing $b_1,b_2$ alone gives finiteness** for the
 three numerators and $b_3$ together. The [four layers](a1.md)
 bound $n_1$ once $g$ is bounded, and $n_2=m_2+g+k$,
 $n_3=m_3-g$. This is a relative bound. It allows arbitrarily
-large $S$ and gives no numerical value of $C$.
+large $S$. This proof gives no numerical value of $C$.
+The separate [effective argument](a1-effective-signs.md#result)
+now gives $g<10^8S$, $k<2g+10S$, $m_3\le g+6S+3$
+without restrictions on the denominators.
 
 For [balanced denominators with a positive second depth](a1-balanced-windows.md#balanced)
 and [one local sign choice](a1-balanced-windows.md#local) there

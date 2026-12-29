@@ -1,8 +1,8 @@
 # A1. Balanced tails with moving prefix numerators
 
-The [general two-denominator theorem](a1-two-denominators.md#theorem)
-is ineffective. Here we give explicit bounds with moving numerators
-in two families. For pure equal prefixes we obtain
+The [effective two-denominator theorem](a1-effective-signs.md#result)
+applies throughout A1. Here we give smaller explicit bounds with
+moving numerators in two families. For pure equal prefixes we obtain
 [two slopes at $g=0$](#moving-band) and a
 [shorter interval for equal word depths](#equal-strip).
 The [bounds for moving exponents](a1-pure-depth.md#result) also
@@ -203,7 +203,8 @@ Thus $l t$ is integral and so is $l r=l(y-Gt)$.
 In particular $L_0$ clears $U-t/b_2$, and $R=d L_0 Q<10^{9S+3}$
 clears the five coefficients in (5). Now $k<6S+4$ by (4),
 and (6) gives $g<40S+21\le51S$. This proves (6a).
-It leaves open cases with unmatched local signs.
+The [general certificate](a1-effective-signs.md#certificate)
+also treats unmatched local signs with a larger constant.
 
 <a id="pure"></a>
 
