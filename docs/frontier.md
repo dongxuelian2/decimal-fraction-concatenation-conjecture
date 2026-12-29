@@ -23,6 +23,8 @@ For the intersection problem, the [joint bound](../proofs/a2-ray24-intersection.
 
 For the DD and A1 reductions under (V), the [continuation notes](dd-a1-handoff.md) link each remaining case to its last proved estimates and open steps.
 
+The [joint finite check](../proofs/word-trailing-blocks.md#counts) excludes all DD and A1 lifts for $m_2+m_3\le6$, with no further restriction on the six blocks.
+
 Unconditionally, at total denominator length $M$, the [joint upper bounds](../proofs/word-gap-count.md#result) for DD and A1 are $10^{(7/8)M+o(M)}$ for all lifts and $10^{(3/5)M+o(M)}$ after identifying proportional numerators at each denominator triple.
 
 | Branch | Remaining Bounded / Local Channels | Reference |

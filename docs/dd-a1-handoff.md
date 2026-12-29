@@ -10,6 +10,8 @@ The arguments here give no effective cutoff for checking it.
 ## Start here for both branches
 
 The proof index is [C12](../proofs/common.md#c12). Set $S=m_1+m_2$.
+The [joint finite exclusion](../proofs/word-trailing-blocks.md#result)
+gives $m_2+m_3\ge7$ for every possible DD or A1 lift.
 Two unconditional results are the [DD bound](../proofs/dd-last-share.md#result)
 $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)

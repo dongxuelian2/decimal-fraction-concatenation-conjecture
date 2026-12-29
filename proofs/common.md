@@ -628,6 +628,11 @@ Combining [C04](#c04), [C05](#c05), [C08](#c08), and the uniform height bound [C
 
 ---
 
+For DD and A1 the [joint finite exclusion](word-trailing-blocks.md#result)
+extends this to every $m_2+m_3\le6$, allowing all possible first
+denominators and numerators. The scanner uses a different set
+of preliminary filters and [projective enumeration](word-trailing-blocks.md#lattice).
+
 <a id="c11"></a>
 ## C11. Uniform Effective Height Bound for Fixed Last Two Denominators
 
@@ -688,6 +693,8 @@ For a moving conic, the same two-row minors control the
 
 ### Unconditional results
 
+* The [trailing length check](word-trailing-blocks.md#result)
+  gives no lifts in either branch for $m_2+m_3\le6$.
 * With $S=m_1+m_2$, the [last denominator share](word-last-difference.md#lowest)
   gives $\min(m_3,n_3)\log_{10}5<3S+3/2$ for both branches.
   For **all DD** the [last share bound](dd-last-share.md#result)
