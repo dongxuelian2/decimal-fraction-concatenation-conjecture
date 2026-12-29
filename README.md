@@ -84,6 +84,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-js-high.md](proofs/a1-js-high.md) | An affine conic and the exceptional depths on both first JS shells above twice the depth |
 | [proofs/a1-js-shells.md](proofs/a1-js-shells.md) | A 5-adic cancellation and comparison of both finite places on the first two JS shells |
 | [proofs/a1-js-exclusion.md](proofs/a1-js-exclusion.md) | Excluding every first-wall polynomial family and bounding the slopes on curvature |
+| [proofs/a1-curvature-crossing.md](proofs/a1-curvature-crossing.md) | Excluding all shallow curvature families and conditional finiteness on both first JS shells with a pure second block and $n_3\le2g$ |
 | [proofs/a1-js-rays.md](proofs/a1-js-rays.md) | Fixed polynomial families for all six blocks on the ordinary JS boundaries under (V), with a square obstruction and uniqueness for fixed signs |
 | [proofs/a1-js-polynomial.md](proofs/a1-js-polynomial.md) | Fixed polynomial parametrizations and exclusion of nonreal ends on the ordinary JS boundaries under (V) |
 | [proofs/a1-curvature.md](proofs/a1-curvature.md) | Conditional finiteness on both sides of the shallow first curvature shell for $k\ge g$ |
@@ -125,6 +126,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [checks/a2/](checks/a2/rational_recovery.py) | Audits for special second denominators, Bugeaud exponent cycles, and quartic transport $\mathcal{H}_4$ |
 | [checks/dd/canonical_asymptotics.py](checks/dd/canonical_asymptotics.py) | Shared-budget, two-sheet projection, and $Z \equiv 3 \pmod{4}$ audits for DD |
 | [checks/a1/joint_surplus.py](checks/a1/joint_surplus.py) | Algebraic identities, parameter-grid regressions, and contact-wall audits for A1 |
+| [checks/a1/curvature_crossing.py](checks/a1/curvature_crossing.py) | The two square expansions, degree comparisons and the cubic obstruction at 5 |
 
 ---
 
@@ -168,7 +170,9 @@ python3 checks/a2/decimal_divisor.py
 python3 checks/a2/decimal_rays.py
 python3 checks/a2/quartic_transport.py
 python3 checks/dd/canonical_asymptotics.py
+python3 checks/dd/moving_crossings.py
 python3 checks/a1/joint_surplus.py
 python3 checks/a1/pure_displacements.py
+python3 checks/a1/curvature_crossing.py
 python3 checks/word_quartic.py
 ```

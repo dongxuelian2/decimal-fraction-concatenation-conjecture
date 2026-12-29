@@ -17,8 +17,10 @@ affine functions with integer coefficients of an integer $q$
 on an arithmetic progression, and all six blocks are ordinary
 polynomials in $10^q$ with fixed rational coefficients.
 
-The list and exceptional set are ineffective. A nonempty infinite
-family would still have to be ruled out. The result excludes
+The list and exceptional set are ineffective. The subsequent
+[wall](a1-js-exclusion.md#equal) and
+[curvature](a1-curvature-crossing.md#result) arguments
+exclude the families in these two ranges. The reduction here excludes
 unbounded deviations from rays, even of sublinear size. In
 particular in the [ordinary table](a1-contact-windows.md#regular)
 the difference $d_2-d_5$ is bounded and so is $v_2(b_1)-v_5(b_1)$.

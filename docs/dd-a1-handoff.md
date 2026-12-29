@@ -140,7 +140,7 @@ The finite pure-prefix check still ends at $e=18$.
 |---|---|---|
 | First JS contact wall | Finite under (V), including failure of `(2S)` | [Above $2g$](../proofs/a1-js-deep.md#result) and [at or below $2g$](../proofs/a1-js-exclusion.md#equal) for $n_3$ |
 | Pure equal prefixes with $\delta=g+1$ | Finite under (V) for all $e$. Unconditional on each fixed arithmetic ray with prescribed divisor polynomial | [Reduction](../proofs/a1-pure-next.md#result), [ordinary factors](../proofs/a1-pure-ordinary.md#result), [split factors](../proofs/a1-pure-split.md#finish) |
-| First JS shells with $b_2=10^\nu$ | Finite on radius for $k\ge5.947g$ under (V). Both shells have additional restrictions below | [Wronskian](../proofs/a1-js-wronskian.md#finish), [depths](../proofs/a1-js-high.md#result), [area](../proofs/a1-js-surface.md#result) |
+| First JS shells with $b_2=10^\nu$ | Finite under (V) on both shells for $n_3\le2g$ and on radius for $k\ge5.947g$ | [Curvature](../proofs/a1-curvature-crossing.md#result), [Wronskian](../proofs/a1-js-wronskian.md#finish), [depths](../proofs/a1-js-high.md#result), [area](../proofs/a1-js-surface.md#result) |
 | Odd one-digit DD | Finite under (V) if the common divisor has prime factors in a fixed finite set | [Radical bound](../proofs/dd-radical.md#result) and [complementary estimate](../proofs/dd-common-growth.md#result) |
 
 The proposed next steps below are open. The notation is local to
@@ -209,15 +209,13 @@ before using the following two reductions.
 
 * **Pure second denominator and $n_3\le2g$.**
   [The low-tail reduction](../proofs/a1-js-shells.md#result)
-  leaves curvature with $k<g$ and both first depths below $\nu$.
-  Use the [fixed polynomial families](../proofs/a1-js-rays.md#setup),
-  the [two derivative comparisons](../proofs/a1-js-exclusion.md#twosides)
-  and the [numerator restriction on $u(0)$](../proofs/a1-js-exclusion.md#numerator).
-  The slope bound is $k\le(13/16-\epsilon)g$, with $8/11$
-  replacing $13/16$ when $s=2k+1$. Try adapting the square
-  identity (19) of [the wall proof](../proofs/a1-js-exclusion.md#square)
-  at 5. First rederive its order of vanishing with $h'=2k'+r'$.
-  The wall substitution $h'=p+k'$ is unavailable in general.
+  and [exclusion of the fixed families](../proofs/a1-curvature-crossing.md#result)
+  give finiteness under (V) on both first shells. The new square
+  has order at least $2(2p+k')$. A [rational square with a gap](../proofs/a1-curvature-crossing.md#lemma)
+  handles the strict crossing. At $v(Z)=0$ the last reduction
+  cancels through degree $2a$ in the low-degree quotient.
+  The [cubic coefficient](../proofs/a1-curvature-crossing.md#lift)
+  excludes it. This leaves the ineffective exceptional set.
 * **Pure second denominator and $n_3>2g$.** Put
   $d_p=v_p(b_3)-\nu$. Outside a finite set one needs
   $g<d_2\le m_3-2$ and $g<d_5<m_3$.

@@ -30,6 +30,9 @@ by the fixed-family theorem. The cutoff is ineffective.
 On the **curvature shell** [Section 7](#twosides) gives
 $k\le(13/16-\epsilon_2)g$ outside a finite set under the
 same hypothesis, for an absolute $\epsilon_2>0$.
+The [curvature crossing argument](a1-curvature-crossing.md#result)
+uses these bounds and the low-degree quotient below to
+exclude all the curvature families in this range.
 
 The tests of polynomial identities are unconditional.
 For the wall we first show

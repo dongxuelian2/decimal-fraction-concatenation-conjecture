@@ -13,7 +13,9 @@ this removes its hypothesis $v_5(b_3)\ge\nu$. In particular, for
 $n_3\le2g$ and $b_2=10^\nu$ the first radius shell and curvature
 with $k\ge g$ are finite. On the rest of curvature the
 [polynomial families](a1-js-rays.md#result) suffice outside a
-finite set. These assertions give no numerical cutoff.
+finite set. Their [exclusion at 5](a1-curvature-crossing.md#result)
+gives finiteness on both shells for $n_3\le2g$ and $b_2=10^\nu$.
+These assertions give no numerical cutoff.
 
 We use $k$ as scale on an infinite sequence and write $x,y,z$
 for the numerators. Use the [shell notation and prefix bounds](a1-shell-depth.md#result),
