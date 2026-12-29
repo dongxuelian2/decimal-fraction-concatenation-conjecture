@@ -127,6 +127,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-exact.md](proofs/a1-pure-exact.md) | Both displacements vanish by the [small-index calculation](proofs/a1-pure-second-equality.md), [reflection](proofs/a1-pure-second-reflection.md), [two conjugates](proofs/a1-pure-displacement-equality.md), [constant coefficient](proofs/a1-pure-zero-pair.md) and [checks](checks/a1/pure_equality.py) |
 | [proofs/a1-pure-residue.md](proofs/a1-pure-residue.md) | A conic at 5 with [reduced degree greater than 32](proofs/a1-pure-residue-test.md) by [linear equations over the residue field](checks/a1/pure_residue.cpp) |
 | [proofs/a1-pure-finite.md](proofs/a1-pure-finite.md) | Finiteness of the entire balanced pure equal-prefix family under (V) by [two dyadic endpoints](proofs/a1-pure-dyadic-ends.md) and [conjugate factors](proofs/a1-pure-dyadic-divisors.md) |
+| [proofs/a1-unbalanced-tail.md](proofs/a1-unbalanced-tail.md) | Equal powers of ten with arbitrary third denominator under (V), including [the separate displacement at 5](proofs/a1-unbalanced-five.md) |
 | [proofs/window-even-valuation.md](proofs/window-even-valuation.md) | A unit gap and a sign test for Gaussian norms with even base valuations |
 | [proofs/a1-pure-large.md](proofs/a1-pure-large.md) | Finiteness for every $\delta>g$ under (V) and unconditionally in the stated polynomial ray range |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |
