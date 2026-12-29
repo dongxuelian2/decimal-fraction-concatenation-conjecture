@@ -30,6 +30,8 @@ The following tests are unconditional.
 
 The tests list rational lines through the origin. Each is checked
 in the original digit intervals. No upper bound for $e$ follows.
+See the [finite calculation](a1-pure-scan.md#result) for an
+implementation with integer coefficient bounds.
 
 <a id="common"></a>
 

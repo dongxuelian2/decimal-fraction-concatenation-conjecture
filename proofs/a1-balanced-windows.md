@@ -8,6 +8,7 @@ moving numerators in two families. For pure equal prefixes we obtain
 The [bounds for moving exponents](a1-pure-depth.md#result) also
 treat positive $g$ and [short divisors](a1-pure-depth.md#other-end).
 A separate finite calculation covers $1\le e\le18$ for every $g$.
+The [joint scan](a1-pure-scan.md#result) extends this range.
 
 <a id="balanced"></a>
 

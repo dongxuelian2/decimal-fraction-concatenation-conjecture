@@ -345,6 +345,9 @@ $L=e+\mathrm{digits}(j)$ with $e\ge1$ and $(j,10)=1$.
 The [finiteness theorem](../proofs/a1-pure-finite.md#result)
 covers this whole family under (V). The remaining problem
 even under that hypothesis is to exclude isolated lifts.
+The [unconditional scan](../proofs/a1-pure-scan.md#result) covers
+all depths through $e=21$ and every $e\le43$ with odd $e$
+or $\delta\le g+1$.
 At fixed $e,j,g,k$ a
 [common plane](../proofs/a1-pure-plane.md#result) gives at most two
 directions in total for $\delta\le g$. For odd $e$ the entire
