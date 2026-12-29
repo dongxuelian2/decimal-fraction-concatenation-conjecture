@@ -79,6 +79,9 @@ When $\alpha<\beta<1$ with $\nu_\beta(TLA)=0$, the
 force a unique $\sigma$ with $\nu_\sigma(G)=\nu_\sigma(L)=-1$.
 The [strict bound](dd-moving-strict-slope.md#result) then
 requires $\kappa>1/2$ and $-1<\nu_1(D)<0$.
+At $\sigma$ the [cancellation](dd-moving-cancellation.md#result)
+fixes both leading fractions. There must be a root of $Y$
+strictly between these two weights $\sigma$ and $\alpha$.
 
 <a id="data"></a>
 

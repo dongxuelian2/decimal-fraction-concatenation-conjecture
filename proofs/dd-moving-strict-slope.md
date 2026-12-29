@@ -18,6 +18,8 @@ In particular $0<\alpha<1$ and $0<l\le j<d$.
 As in the crossing theorem the
 [sequence reduction](dd-moving-crossings.md#result) has extra
 hypotheses. The proof here concerns the polynomial identities.
+The [next calculation](dd-moving-cancellation.md#result) determines
+the two fractions at the outer equality.
 
 At $\alpha$ the normalized initial forms in variable $S$ satisfy
 $$

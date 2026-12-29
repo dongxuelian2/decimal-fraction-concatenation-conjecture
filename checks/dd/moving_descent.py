@@ -1,4 +1,4 @@
-"""Check the DD outer descent, middle interval, outer orders and strict slope.
+"""Check the DD outer descent, middle interval, slope and cancellation.
 
 Bits encode polynomials over F_2. These checks include the simultaneous
 equalities and examples showing why the equation from the word matters.
@@ -156,6 +156,56 @@ def half_slope():
     print(f"{count} Artin-Schreier polynomials in the half slope check.")
 
 
+def cancellation():
+    pairs = ruled = 0
+    # Run backwards from K=U/V at z=0. For the nonzero part of K
+    # check the strict inequalities in (4) of dd-moving-cancellation.
+    for m in range(1, 14):
+        for v in range(1, 1 << ((m+3)//4), 2):
+            den = square_f2(v)
+            b = degree(den)
+            assert 2*b < m
+            for u in range(0, 1 << m, 1 << (m//2+1)):
+                if gcd_poly(u, v) != 1:
+                    continue
+                pairs += 1
+                num = times(u, u ^ v) ^ (den << m)
+                assert num and gcd_poly(num, den) == 1
+                r = (num & -num).bit_length()-1
+                a = degree(num)-r
+                if r-b > a and r+a < 2*m:
+                    assert u == 0 and den == 1 and r == m
+                else:
+                    ruled += 1
+    assert pairs-ruled == 13
+    print(f"{pairs} rational functions, only the {pairs-ruled} cancellations remain.")
+
+
+def first_change():
+    counts = [0, 0]
+    for n in range(1, 9):
+        for a in range(1 << n, 2 << n):
+            for b in range(1 << n, 2 << n):
+                if a == b or gcd_poly(a, b) != 1:
+                    continue
+                # Phi=a/b. A rational function is a square iff its
+                # derivative vanishes in F_2(S).
+                jump = (a & -a).bit_length() - (b & -b).bit_length()
+                if not jump:
+                    continue
+                for parity in (0, 1):
+                    u, v = a ^ b, a << parity
+                    if times(derivative(u), v) != times(u, derivative(v)):
+                        continue
+                    counts[parity] += 1
+                    if parity:
+                        assert jump > 0 and jump % 2 and gcd_poly(b, derivative(b)) == 1
+                    else:
+                        assert derivative(a) == derivative(b) == 0
+    assert min(counts) > 0
+    print(f"First change with {counts[0]} even and {counts[1]} odd cases.")
+
+
 if __name__ == "__main__":
     check_sphere()
     descent()
@@ -165,3 +215,5 @@ if __name__ == "__main__":
     initial_parity()
     slope_bounds()
     half_slope()
+    cancellation()
+    first_change()

@@ -244,6 +244,12 @@ of $K(B,b)$ over $K$.
   The [two slope bounds](../proofs/dd-moving-strict-slope.md#bounds)
   and [half slope exclusion](../proofs/dd-moving-strict-slope.md#half)
   require $\kappa>1/2$ and $-1<\nu_1(D)<0$.
+  The [cancellation at the outer equality](../proofs/dd-moving-cancellation.md#result)
+  gives $g'=S^m I'$ and $f'=A'$ at $\sigma$ in the scaled variable.
+  The [slope sum](../proofs/dd-moving-cancellation.md#leaving)
+  requires a root with $d_0\le g_0<d_0+y_0$ strictly between
+  $\sigma$ and $\alpha$. The first change of slope has a
+  square condition on the reduction of $F$.
   The [finite checks](../checks/dd/moving_descent.py) include
   the simultaneous equalities on a translated disc. It remains
   to exclude the roots above weight one in this case and handle
