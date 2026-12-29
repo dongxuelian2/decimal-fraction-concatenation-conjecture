@@ -29,6 +29,10 @@ Then some edge polynomial of the Newton polygon of $f$ has a
 In particular arbitrary singularities on the torus alone
 cannot account for the [triple point alternative](word-branch-triangles.md#result).
 The result includes $b=0$.
+The [actual direction](word-branch-direction.md#result)
+sharpens this conclusion for $E_1=E_2$. The ratio
+$XZ/Y^2$ must be exponentially close to a nonzero element
+of $F$ at one of the three distinguished places.
 
 Here is a version allowing unequal decimal depths. Write
 $b/T=j-1+\epsilon$ with $j\ge1$ integral and $0\le\epsilon<1$.

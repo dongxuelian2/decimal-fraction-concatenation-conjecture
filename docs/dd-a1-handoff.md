@@ -152,6 +152,13 @@ the [equality polygons](../proofs/word-branch-multiplicity-equality.md#genus)
 give a genus contradiction. The
 [checks](../checks/word/branch_multiplicity.py) include both
 mixed area formulas and the two supporting lines.
+In the same range the [actual contact](../proofs/word-branch-direction.md#result)
+must be in the single direction $(1,1)$. At infinity, 2 or 5
+the ratio $A_1 A_3/A_2^2$ is exponentially close to a nonzero
+element of $F$. This forces $2U_2\le J_2$ and
+$J_2+U_1+U_3\le J_1+J_3$. The
+[width checks](../checks/word/branch_direction.py) also cover
+the column bound at both axis directions.
 The extension degree can also be even and greater than two,
 where no square root description of the whole field is available.
 

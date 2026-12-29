@@ -47,6 +47,9 @@ a triple point persists after blowing up.
 Under the [extra hypotheses on the prime counts](word-branch-multiplicity.md#result)
 there is also a bound on the torus multiplicities in terms
 of those on the edges.
+For equal decimal depths in the first two positions
+the [direction test](word-branch-direction.md#result)
+there requires the specific primitive direction $(1,1)$.
 
 <a id="local"></a>
 
