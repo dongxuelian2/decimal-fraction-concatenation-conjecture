@@ -103,6 +103,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/a1-pure-negative.md](proofs/a1-pure-negative.md) | The sharper bound $\gamma\le\ell$ and the displacement inequality $2Y<R$ |
 | [proofs/a1-pure-zero-weight.md](proofs/a1-pure-zero-weight.md) | Odd displacement for odd parameter degree, including even $e$ with $\gamma\ge1$ |
 | [proofs/a1-pure-strict-crossing.md](proofs/a1-pure-strict-crossing.md) | The strict crossing at odd degree forces $e$ even and negative displacements of both $g$ and $k$ |
+| [proofs/a1-pure-five.md](proofs/a1-pure-five.md) | Two weights at 5 exclude odd parameter degree and give a strict upper slope for even $e$ under (V) |
 | [proofs/window-even-valuation.md](proofs/window-even-valuation.md) | A unit gap and a sign test for Gaussian norms with even base valuations |
 | [proofs/a1-pure-large.md](proofs/a1-pure-large.md) | Finiteness for every $\delta>g$ under (V) and unconditionally in the stated polynomial ray range |
 | [proofs/a1-pure-first-crossing.md](proofs/a1-pure-first-crossing.md) | Even displacement and the first odd index at all larger depths |

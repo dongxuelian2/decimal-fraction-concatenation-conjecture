@@ -27,6 +27,8 @@ Thus for example $k<\kappa(e-2)-3$ on these identities.
 The same conventions on [assumption (V)](window-torus.md#scope),
 rational coefficient specializations and prescribed polynomial
 rays apply as in the zero weight test.
+The subsequent [5-adic argument](a1-pure-five.md#result)
+excludes these odd-degree identities altogether.
 
 The [general odd coefficient bound](a1-pure-reflection.md#odd)
 alone gives a half in place of the strict unit gap in (1).

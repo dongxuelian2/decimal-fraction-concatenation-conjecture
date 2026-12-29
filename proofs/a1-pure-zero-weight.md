@@ -27,6 +27,8 @@ $$
 In either sign of $R$ at odd $d$, the
 [strict crossing](a1-pure-strict-crossing.md#result)
 will also require $e$ even and $k<\kappa(e-2)-3$.
+The [two weights at 5](a1-pure-five.md#result) use (1)
+to exclude both signs at odd $d$.
 
 We assume [(V)](window-torus.md#scope) for the reduction on
 arbitrary unbounded sequences with convergent length ratios.
