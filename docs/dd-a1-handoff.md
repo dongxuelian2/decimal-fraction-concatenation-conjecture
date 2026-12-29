@@ -251,7 +251,13 @@ before using the following two reductions.
 ## A1 with two pure equal prefixes
 
 Return to $b_1=b_2=10^e$, $b_3=10^{e+\delta}j$ and
-$L=e+\mathrm{digits}(j)$. The [one-variable reduction](../proofs/a1-pure-torus.md#statement)
+$L=e+\mathrm{digits}(j)$. At fixed $e,j,g,k$ a
+[common plane](../proofs/a1-pure-plane.md#result) gives at most two
+directions in total for $\delta\le g$. For odd $e$ the entire
+balanced pure family takes $\tau(10^{e+1}+1)\operatorname{poly}(e)$
+bit operations after factoring $10^{e+1}+1$, with multiples
+represented by intervals and a coprimality condition.
+The [one-variable reduction](../proofs/a1-pure-torus.md#statement)
 and [slope bounds](../proofs/a1-pure-norm.md#result) leave
 $\delta\le g$ and $2g\ge L+\epsilon e$ for unbounded families
 under (V). [Reflection](../proofs/a1-pure-reflection.md#result)

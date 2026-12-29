@@ -834,3 +834,7 @@ $A/10\le a_3<A$, $(xy,10)=1$ and $(a_3,q)=1$.
 The middle three columns count the $`436\,646`$ tuples
 $(e,g,\delta,j,k)$ before the optional splits. This proves (7).
 For $e\ge19$ the bounds and the quadratic test still apply.
+At every $e$ one can [combine the two depths](a1-pure-plane.md#result)
+when $\delta\le g$. Together they give at most two directions per
+$j,g,k$. For $\delta>g$ the [local refinements](a1-pure-plane.md#local)
+give one direction per lattice.
