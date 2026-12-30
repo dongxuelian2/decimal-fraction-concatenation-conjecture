@@ -6,6 +6,11 @@ The $\mathrm{DD}$ branch satisfies $s_3 > 0$ and $s_2 + s_3 > 0$. Throughout thi
 
 ## 1. Surplus Simplex, Original Gap System, and Determinants
 
+For every $S$ the [effective tail bounds](dd-effective-tail.md#result)
+give $d_3<4S+2$ and $n_3<183S/25+7$. The
+[integer quotient](dd-effective-tail.md#quotient) covers $n_3<2m_3$
+in the upper range as well.
+
 The [global bound from the last denominator share](dd-last-share.md#result) gives
 $\limsup_{S\to\infty} n_3/S\le 6$ unconditionally. It excludes sequences
 approaching the canonical slope in Section 6. It gives no effective cutoff

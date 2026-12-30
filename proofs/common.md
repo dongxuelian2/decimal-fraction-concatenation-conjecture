@@ -699,6 +699,8 @@ For a moving conic, the same two-row minors control the
   $(m_2,m_3)\in\{(2,5),(3,4),(4,3)\}$.
 * With $S=m_1+m_2$, the [last denominator share](word-last-difference.md#lowest)
   gives $\min(m_3,n_3)\log_{10}5<3S+3/2$ for both branches.
+  For DD the [effective tail bounds](dd-effective-tail.md#result)
+  give $n_3-m_3<4S+2$ and $n_3<183S/25+7$ for every $S$.
   For **all DD** the [last share bound](dd-last-share.md#result)
   gives $\limsup n_3/S\le 6$ as $S\to\infty$.
   The [prefix ratio](dd-last-share.md#prefix) at both decimal

@@ -15,6 +15,8 @@ $n_3\ge(6+\epsilon)S$. We give
 $m_1/S\to1$ and $\liminf m_3/S\ge 11/4$.
 The proof uses the ordinary Subspace Theorem. It is
 unconditional and gives no effective cutoff.
+The separate [finite inequalities](dd-effective-tail.md#result)
+give $n_3<183S/25+7$ and $n_3-m_3<4S+2$ at every size.
 
 Write $(B,b,c)=(b_1,b_2,b_3)$, $(x,y,z)=(a_1,a_2,a_3)$ and
 $$
