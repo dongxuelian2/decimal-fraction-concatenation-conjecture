@@ -43,6 +43,33 @@ routines. These replace $\beta$ by $462$ for $(3,1,2)$ and $563$
 for $(3,3,3)$, giving numerator triples $(1,19,35)$ and $(8,44,5)$.
 Neither is a solution for the concatenated denominator.
 
+### Running a row in parts
+
+For a long row the optional
+[Python wrapper](../checks/word/trailing_parts.py) checks the partition
+and resumes a cancelled run. For instance, with the same binary,
+
+~~~bash
+python3 checks/word/trailing_parts.py ./trailing_blocks --self-test
+python3 checks/word/trailing_parts.py ./trailing_blocks /tmp/trailing 5 2 128
+~~~
+
+Put $N=81\cdot 10^{m_2+m_3-2}$. In lexicographic order on
+$(b_2,b_3)$, starting at zero, part $i$ of $P$ covers exactly
+$$
+        \lfloor Ni/P\rfloor\le j<\lfloor N(i+1)/P\rfloor .
+$$
+These half-open intervals partition $[0,N)$ without overlap.
+The scanner accepts $i,P$ as optional third and fourth arguments.
+The wrapper groups saved rows by the SHA-256 of the executable,
+the lengths and $P$. It saves a row only after a successful exit
+and checks both indices, both endpoints and the counter ranges
+on every read. Use a fresh directory for independent reproduction.
+The output ends with the sum of the counts and the maximum of
+the last column. The wrapper test compares all seven counters
+with the ordinary scan for $(1,1)$, recomputes one missing part
+and rejects malformed records.
+
 <a id="denominators"></a>
 
 ## 2. Denominators

@@ -532,8 +532,9 @@ void process(U b2, U b3, int m2, int m3, const std::vector<int>& sieve,
     }
 }
 
-void scan(int m2, int m3) {
+void scan(int m2, int m3, int part=0, int parts=1) {
     if (m2<1 || m3<1 || m2>6 || m3>6 || m2+m3>7) throw std::invalid_argument("need 2 <= m2+m3 <= 7");
+    if (part<0 || part>=parts) throw std::invalid_argument("need 0 <= part < parts");
     int end = int(pow_ui(10,m2+m3));
     std::vector<int> sieve(end);
     for (int p=2; p<end; ++p)
@@ -543,6 +544,8 @@ void scan(int m2, int m3) {
     Stats s;
     U end2 = pow_ui(10,m2), end3 = pow_ui(10,m3);
     int size = int((end2-end2/10)*(end3-end3/10));
+    int begin = int(U(size)*part/parts);
+    int finish = int(U(size)*(part+1)/parts);
 #ifdef _OPENMP
 #pragma omp parallel
 #endif
@@ -551,7 +554,7 @@ void scan(int m2, int m3) {
 #ifdef _OPENMP
 #pragma omp for schedule(dynamic, 20)
 #endif
-        for (int index=0; index<size; ++index) {
+        for (int index=begin; index<finish; ++index) {
             U b2 = end2/10 + index/(end3-end3/10);
             U b3 = end3/10 + index%(end3-end3/10);
             process(b2,b3,m2,m3,sieve,ten,local);
@@ -571,7 +574,9 @@ void scan(int m2, int m3) {
     }
     std::cout << m2 << ' ' << m3 << ' ' << s.divisors << ' ' << s.kept
               << ' ' << s.rows[0] << ' ' << s.rows[1] << ' ' << s.lattices
-              << ' ' << s.pairs << ' ' << s.max_pairs << std::endl;
+              << ' ' << s.pairs << ' ' << s.max_pairs;
+    if (parts>1) std::cout << ' ' << part << ' ' << parts << ' ' << begin << ' ' << finish;
+    std::cout << std::endl;
 }
 
 // Positive controls obtained by changing beta while preserving
@@ -601,10 +606,17 @@ void self_test() {
 
 int main(int argc, char** argv) {
     if (argc==2 && std::string(argv[1])=="--self-test") { self_test(); return 0; }
-    std::cout << "m2 m3 divisors kept DD A1 lattices pairs max_pairs\n";
-    if (argc == 3) scan(std::stoi(argv[1]),std::stoi(argv[2]));
+    std::cout << "m2 m3 divisors kept DD A1 lattices pairs max_pairs";
+    if (argc == 5) std::cout << " part parts begin end";
+    std::cout << std::endl;
+    if (argc == 5) {
+        int parts = std::stoi(argv[4]);
+        if (parts<2) throw std::invalid_argument("use at least two parts");
+        scan(std::stoi(argv[1]),std::stoi(argv[2]),std::stoi(argv[3]),parts);
+    }
+    else if (argc == 3) scan(std::stoi(argv[1]),std::stoi(argv[2]));
     else if (argc == 1) {
         for (int s=2; s<=7; ++s)
             for (int m=1; m<s; ++m) scan(m,s-m);
-    } else throw std::invalid_argument("usage: trailing_blocks [m2 m3 | --self-test]");
+    } else throw std::invalid_argument("usage: trailing_blocks [m2 m3 [part parts] | --self-test]");
 }
