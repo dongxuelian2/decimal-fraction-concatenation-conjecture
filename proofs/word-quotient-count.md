@@ -17,8 +17,9 @@ word divisibility after
 [factoring the denominators](word-spacing.md#denominators).
 In one of the counts below, **two of the three shared
 factors can be omitted simultaneously**.
+For the stronger exponent $1/2$ see [the plane count](word-denominator-planes.md#result).
 For a bound including all numerator multiples see
-[the combined count](word-integral-count.md#result).
+[the gap divisors](word-gap-divisors.md#result).
 
 We use the [grouping and notation](word-gap-count.md#basic)
 of the gap bound, including the convention of suppressing

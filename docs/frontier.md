@@ -25,7 +25,7 @@ For the DD and A1 reductions under (V), the [continuation notes](dd-a1-handoff.m
 
 The [joint finite check](../proofs/word-trailing-blocks.md#counts) excludes all DD and A1 lifts for $m_2+m_3\le6$ and for $(m_2,m_3)=(2,5),(3,4),(4,3)$, with no further restriction on the six blocks.
 
-Unconditionally, at total denominator length $M$, the [joint upper bound](../proofs/word-integral-count.md#result) for DD and A1 is $10^{(17/20)M+o(M)}$ for all lifts. After identifying proportional numerators at each denominator triple [the quotient count](../proofs/word-quotient-count.md#result) gives $10^{(4/7)M+o(M)}$.
+Unconditionally, at total denominator length $M$, the [joint upper bound](../proofs/word-gap-divisors.md#result) for DD and A1 is $10^{(318/389)M+o(M)}$ for all lifts. After identifying proportional numerators at each denominator triple [the plane count](../proofs/word-denominator-planes.md#result) gives $10^{M/2+o(M)}$.
 
 | Branch | Remaining Bounded / Local Channels | Reference |
 |---|---|---|

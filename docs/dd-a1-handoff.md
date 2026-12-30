@@ -24,12 +24,12 @@ $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)
 of at most $10^{o(m_1+m_2+m_3)}$ projective numerator points
 in either branch. Proportional triples count once.
-With $M=m_1+m_2+m_3$, [eliminating two shared factors](../proofs/word-quotient-count.md#result)
-gives $10^{(4/7)M+o(M)}$ after summing over denominators with
-this convention. The [count with all multiples](../proofs/word-integral-count.md#result)
-is at most $10^{(17/20)M+o(M)}$. It uses [a determinant bound
-with a congruence](../proofs/word-integral-count.md#shear)
-and [integer weights](../checks/word/integral_count.py) for 192 cases.
+With $M=m_1+m_2+m_3$, [planes through the origin](../proofs/word-denominator-planes.md#result)
+give $10^{M/2+o(M)}$ after summing over denominators with this
+convention. The [count with all multiples](../proofs/word-gap-divisors.md#result)
+is at most $10^{(318/389)M+o(M)}$. A nontrivial shared factor
+permits [recovery from one numerator and a gap](../proofs/word-gap-divisors.md#divisors).
+The [integer certificate](../checks/word/gap_divisors.py) covers 96 cases.
 For fixed lengths, [one reduced basis per local choice and sign](../proofs/word-line-search.md#result)
 suffices whenever $A\le10^{2(M+\max(s_2,s_3)-6)}$ in that notation.
 The [input filter](../proofs/word-line-search.md#filter) makes

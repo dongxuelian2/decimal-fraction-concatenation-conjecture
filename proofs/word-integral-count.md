@@ -18,6 +18,9 @@ For the second row see [the quotient count](word-quotient-count.md#result).
 Here we prove the first. These estimates leave open whether there
 is even one lift.
 
+For stronger estimates see [the plane count](word-denominator-planes.md#result)
+and [the two gap divisors](word-gap-divisors.md#result).
+
 We refine [the gap argument](word-gap-count.md#basic) and use
 its notation (2)–(4), (8)–(10), with base-ten logs. In particular
 $\ell\in\{2,3\}$ maximizes $s_\ell=R$, $i$ is the other index,

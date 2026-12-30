@@ -26,8 +26,10 @@ The global conjecture states that this equation has no solutions in positive red
 |---|---|
 | [docs/dd-a1-handoff.md](docs/dd-a1-handoff.md) | DD and A1 proof dependencies, open cases and starting points for further work |
 | [proofs/word-trailing-blocks.md](proofs/word-trailing-blocks.md) | Joint finite exclusion with [C++17 and GMP](checks/word/trailing_blocks.cpp) and a table of reproduction counts |
-| [proofs/word-integral-count.md](proofs/word-integral-count.md) | Unconditional joint DD and A1 count with exponent $17M/20+o(M)$ including all multiples, with [integer certificates](checks/word/integral_count.py) |
-| [proofs/word-quotient-count.md](proofs/word-quotient-count.md) | Eliminating two shared factors gives $4M/7+o(M)$ in the exponent for denominator triples and primitive numerator directions |
+| [proofs/word-gap-divisors.md](proofs/word-gap-divisors.md) | Unconditional DD and A1 count with exponent $318M/389+o(M)$ including all multiples, with an [integer certificate](checks/word/gap_divisors.py) |
+| [proofs/word-denominator-planes.md](proofs/word-denominator-planes.md) | Planes through the origin give $M/2+o(M)$ in the exponent for denominator triples and primitive numerator directions, with [small checks](checks/word/denominator_planes.py) |
+| [proofs/word-integral-count.md](proofs/word-integral-count.md) | Determinant and gap estimates for counting multiples, with [integer certificates](checks/word/integral_count.py) |
+| [proofs/word-quotient-count.md](proofs/word-quotient-count.md) | Eliminating two shared factors from a count with one private factor fixed |
 | [proofs/word-gap-count.md](proofs/word-gap-count.md) | Lattice planes through the integral difference between the radius and a coordinate |
 | [proofs/word-sextic-count.md](proofs/word-sextic-count.md) | Denominator directions for given numerators by complementary minors and a local determinant estimate |
 | [proofs/word-line-search.md](proofs/word-line-search.md) | DD and A1 line test with an explicit threshold and a [fixed-length search](checks/word/line_search.py) |
