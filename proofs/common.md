@@ -834,6 +834,11 @@ when the square-value test can use power two.
 The [local refinement](word-branch-jets.md#result) allows
 ordinary triple points on the plane torus and tests the
 actual edge directions at infinity, 2 and 5.
+In this range the [pencil through the edge root](word-branch-pencil.md#result)
+excludes degree two altogether when $J_1,J_3>0$, $E_1=E_2$
+and $\operatorname{mult}_{P_i} f\le1$ for each $U_i>0$.
+Here the [weights](word-square-values.md#test) distinguish
+shared, private and decimal depths.
 
 For the same generic denominator point the
 [closed image of the denominator and sphere](word-incidence.md#result)

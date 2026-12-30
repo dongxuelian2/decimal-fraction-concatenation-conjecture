@@ -45,6 +45,9 @@ $$
                         2v\le b,\qquad b+u+w\le T .           \tag{3}
 $$
 
+The [pencil through this root](word-branch-pencil.md#result)
+uses (1)–(3) to rule out the quadratic cover under these hypotheses.
+
 <a id="local"></a>
 
 ## 2. The necessary tensor power

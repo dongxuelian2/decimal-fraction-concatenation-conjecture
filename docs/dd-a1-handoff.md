@@ -162,6 +162,16 @@ element of $F$. This forces $2U_2\le J_2$ and
 $J_2+U_1+U_3\le J_1+J_3$. The
 [width checks](../checks/word/branch_direction.py) also cover
 the column bound at both axis directions.
+In fact this range is [excluded](../proofs/word-branch-pencil.md#result).
+Substituting $x=\xi+T_0/z$ through the actual root $T_0$
+gives a second bound on the degree available for local
+differentiation. The [area comparison](../proofs/word-branch-axes.md#result)
+uses this bound also at a second contact on a horizontal edge.
+The [checks](../checks/word/branch_pencil.py) include both
+orientations and the small degrees.
+Thus for a remaining quadratic cover at least one of $J_1,J_3$
+vanishes, $E_1\ne E_2$, or the branch curve has multiplicity
+at least two at some $P_i$ with positive $U_i$.
 The extension degree can also be even and greater than two,
 where no square root description of the whole field is available.
 

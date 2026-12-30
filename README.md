@@ -42,6 +42,7 @@ The global conjecture states that this equation has no solutions in positive red
 | [proofs/word-newton-area.md](proofs/word-newton-area.md) | A degree-independent bound on Newton polygon area from the square-value inequality |
 | [proofs/word-branch-triangles.md](proofs/word-branch-triangles.md) | Under (V) with sublinear excesses, a double cover requires a triple point on the torus or a triple edge root |
 | [proofs/word-branch-jets.md](proofs/word-branch-jets.md) | Local test after blowing up a triple point and the directions actually used at infinity, 2 and 5 |
+| [proofs/word-branch-pencil.md](proofs/word-branch-pencil.md) | Under (V) with sublinear excesses, exclude quadratic covers with $J_1,J_3>0$, $E_1=E_2$ and simple or absent contacts at the active sides by [projecting through an edge root](proofs/word-branch-axes.md) |
 | [proofs/word-branch-contacts.md](proofs/word-branch-contacts.md) | Double contacts at the three sides, [triangles](proofs/word-branch-conic.md), [parallelograms](proofs/word-branch-parallelograms.md) and [algebra checks](checks/word/branch_area.py) |
 | [docs/frontier.md](docs/frontier.md) | Three-tier open frontier map, six proven $r=24$ barriers, and paper outline |
 | [proofs/common.md](proofs/common.md) | Carrier partition, integer sphere recovery, prime-power complement divisibility, Gaussian norm, and height bounds |
