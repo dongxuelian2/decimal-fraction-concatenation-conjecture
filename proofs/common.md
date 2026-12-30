@@ -732,12 +732,13 @@ For a moving conic, the same two-row minors control the
   is at most $10^{(318/389)M+o(M)}$, counting all numerator multiples.
   At fixed denominators, identifying proportional numerator triples
   before summing gives [the bound $10^{M/2+o(M)}$](word-denominator-planes.md#result).
-* Fixing any two denominators gives finiteness in A1. Use
-  [C11](#c11), [the effective prefix bound](a1-effective-signs.md#result)
-  and [the middle gap](outer-denominators.md#result). For DD and
-  A1 the first two lengths alone give explicit bounds on all six
-  lengths. In DD the middle gap treats fixed outer denominators
-  with $s_3$ bounded.
+* **Any two denominator lengths in A1** give explicit bounds on
+  all six lengths. Use [C11](#c11), the
+  [prefix bound](a1-effective-signs.md#result) and the
+  [outer bound](outer-effective.md#result)
+  $m_2<10^{2000(m_1+m_3)}$. In DD either adjacent pair of
+  denominator lengths suffices. For the outer pair one has
+  $m_2<10^{5000(m_1+n_3)}$, still involving the last numerator.
 
 ### Consequences under the truncated inequality (V)
 

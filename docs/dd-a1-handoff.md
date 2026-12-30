@@ -20,7 +20,12 @@ Use [C11](../proofs/common.md#c11) for the remaining lengths. In A1 the
 [opposite-sign calculation](../proofs/a1-effective-signs.md#result)
 gives $g<10^8S$, $k<2g+10S$, $m_3\le g+6S+3$.
 The middle range uses a [rational certificate](../checks/a1/effective_signs.py)
-on 53 closed intervals. This leaves $S$ unbounded.
+on 53 closed intervals. The [outer bound](../proofs/outer-effective.md#result)
+gives $m_2<10^{2000(m_1+m_3)}$ in A1. With [C11](../proofs/common.md#c11)
+this makes **any two denominator lengths** sufficient for an
+effective upper bound on the four remaining lengths in A1.
+The DD bound $m_2<10^{5000(m_1+n_3)}$ still involves $n_3$.
+These results leave $S$ unbounded.
 Two unconditional results are the [DD bound](../proofs/dd-last-share.md#result)
 $\limsup n_3/S\le 6$ and the
 [count for fixed denominators](../proofs/word-separation.md#result)

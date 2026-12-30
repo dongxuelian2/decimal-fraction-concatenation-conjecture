@@ -10,6 +10,10 @@ on $s_3=n_3-m_3$. Both assertions are unconditional and ineffective.
 In particular, together with the [first two denominators](a1-two-denominators.md#theorem)
 and [last two denominators](common.md#c11) bounds, this gives
 finiteness for A1 on fixing any two denominators.
+For explicit bounds in both cases see
+[the effective argument](outer-effective.md#result). In A1
+it suffices to fix any two denominator **lengths** to have
+computable bounds for the other four lengths.
 
 We use the gap between the radius and the **middle** fraction.
 The other two terms of the denominator word supply a multiplier
